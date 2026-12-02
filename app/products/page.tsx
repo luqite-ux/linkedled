@@ -8,7 +8,7 @@ export const revalidate = 600
 export async function generateMetadata(): Promise<Metadata> {
   const custom = await siteContentMetadata('/products', 'en')
   return {
-    title: custom.title || 'Product Catalog | 89 Linear LED & Optoelectronic Glass Models',
+    title: custom.title || 'Linear LED, Luminaires & Optoelectronic Glass',
     description:
       custom.description ||
       'Browse 89 engineering specifications across LED silicone neon flex, transparent strips, flexible wall washers, COB strips, rigid linear bars, outdoor luminaires, and smart glass.',

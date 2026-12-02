@@ -10,7 +10,7 @@ export const revalidate = 600
 export async function generateMetadata(): Promise<Metadata> {
   const custom = await siteContentMetadata('/cases', 'en')
   return {
-    title: custom.title || 'Project Cases & OEM Sector Applications',
+    title: custom.title || 'Installed Facades & OEM Illumination Cases',
     description:
       custom.description ||
       'Architectural optoelectronic media facades, illuminated canopies, waterfront glazing, and OEM lighting programs for elevator, appliance, robotics, and automotive clients.',

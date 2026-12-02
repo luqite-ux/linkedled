@@ -9,7 +9,7 @@ export const revalidate = 600
 export async function generateMetadata(): Promise<Metadata> {
   const custom = await siteContentMetadata('/contact', 'en')
   return {
-    title: custom.title || 'Contact KunShan LinkedLED Engineering & RFQ Desk',
+    title: custom.title || 'Contact Kunshan Factory & Engineering RFQ Desk',
     description:
       custom.description ||
       'Send architectural CAD files, OEM specifications, or sample requests directly to KunShan LinkedLED Optoelectronics Co.,Ltd in Kunshan, China.',

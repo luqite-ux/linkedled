@@ -11,7 +11,7 @@ export const revalidate = 600
 export async function generateMetadata(): Promise<Metadata> {
   const custom = await siteContentMetadata('/about', 'en')
   return {
-    title: custom.title || 'About KunShan LinkedLED Factory, Lab & Certifications',
+    title: custom.title || 'Kunshan Factory, Optical Lab & Certifications',
     description:
       custom.description ||
       'Founded in 2015 in Kunshan, Jiangsu, LinkedLED operates a 2,000 m² facility with automated silicone extrusion lines, EVERFINE photometry, ISO 9001:2015, and IATF 16949.',

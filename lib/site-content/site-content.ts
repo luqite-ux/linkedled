@@ -46,13 +46,27 @@ export async function isPreviewSession(): Promise<boolean> {
   }
 }
 
+function clampTitle(raw: string, maxLen: number): string {
+  const clean = raw.replace(/\s+/g, ' ').trim()
+  if (clean.length <= maxLen) return clean
+  const cut = clean.slice(0, maxLen)
+  const sp = cut.lastIndexOf(' ')
+  return sp > Math.floor(maxLen * 0.6) ? cut.slice(0, sp) : cut
+}
+
 export async function siteContentMetadata(path: string, locale: string) {
   const snapshot = await getSiteContent(locale)
   const page = snapshot?.pages.find((p) => p.path === path)
   const seo = page?.modules.find((module) => module.type === 'seo')?.values
   const preview = await isPreviewSession()
+  const rawTitle = typeof seo?.title === 'string' && seo.title ? seo.title : ''
+  const titleVal = rawTitle
+    ? path === '/'
+      ? { absolute: clampTitle(rawTitle, 64) }
+      : clampTitle(rawTitle.replace(/\s*\|\s*LinkedLED$/i, ''), 50)
+    : undefined
   return {
-    ...(typeof seo?.title === 'string' && seo.title ? { title: seo.title } : {}),
+    ...(titleVal ? { title: titleVal } : {}),
     ...(typeof seo?.description === 'string' && seo.description ? { description: seo.description } : {}),
     robots: preview
       ? { index: false, follow: false }

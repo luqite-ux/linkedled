@@ -134,11 +134,11 @@ export const getTenantSiteData = unstable_cache(
       address: COMPANY.address,
       legalName: COMPANY.legalName,
       brandName: COMPANY.brandName,
-      siteTitle: 'LinkedLED | Architectural Linear LED & Smart Optoelectronic Glass',
+      siteTitle: 'LinkedLED | Architectural Linear LED & Smart Glass',
       siteTagline: 'Dual Extruded IP67 Silicone Neon & Laminated Optoelectronic Glass Since 2015',
       siteDescription:
         'KunShan LinkedLED Optoelectronics Co.,Ltd manufactures architectural LED silicone neon, transparent LED strips, outdoor luminaires, and laminated optoelectronic glass in Kunshan, China.',
-      seoTitle: 'LinkedLED | LED Silicone Neon & Smart Optoelectronic Glass OEM Manufacturer',
+      seoTitle: 'LinkedLED | Silicone Neon LED & Smart Glass OEM',
       seoDescription:
         'Source IP67 dual-color extruded silicone neon, high-density COB strips, architectural luminaires, and P4-P60 optoelectronic glass from KunShan LinkedLED.',
       seoKeywords: [

@@ -20,8 +20,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!product) {
     return { title: 'Product Not Found' }
   }
+  const baseName = (product.seoTitle || product.name).replace(/^LinkedLED\s+/i, '').replace(/\s*\|\s*LinkedLED$/i, '').trim()
+  const compactName = baseName.length > 50 ? baseName.slice(0, 50).replace(/\s+\S*$/, '') : baseName
   return {
-    title: product.seoTitle || `${product.name} (${product.sku})`,
+    title: compactName,
     description: product.seoDescription || product.summary.slice(0, 155),
     openGraph: {
       title: product.seoTitle || product.name,

@@ -47,6 +47,8 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
             <img
               src={images[activeImg]}
               alt={`${product.name} primary product image`}
+              loading="eager"
+              fetchPriority="high"
               className={cn(
                 'h-full w-full cursor-zoom-in',
                 images[activeImg].includes('/pdf-products/') ? 'object-contain' : 'object-cover',
@@ -77,7 +79,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
                   )}
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={src} alt={`${product.name} thumbnail ${i + 1}`} className="h-full w-full object-contain" />
+                  <img src={src} alt={`${product.name} thumbnail ${i + 1}`} loading="lazy" className="h-full w-full object-contain" />
                 </button>
               ))}
             </div>

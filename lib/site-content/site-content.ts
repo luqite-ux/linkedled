@@ -54,6 +54,8 @@ export async function siteContentMetadata(path: string, locale: string) {
   return {
     ...(typeof seo?.title === 'string' && seo.title ? { title: seo.title } : {}),
     ...(typeof seo?.description === 'string' && seo.description ? { description: seo.description } : {}),
-    ...(preview ? { robots: { index: false, follow: false } } : {}),
+    robots: preview
+      ? { index: false, follow: false }
+      : { index: true, follow: true, 'max-image-preview': 'large' as const },
   }
 }

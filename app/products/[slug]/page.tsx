@@ -28,7 +28,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: product.seoDescription || product.summary,
       images: [{ url: product.image }],
     },
-    ...(preview ? { robots: { index: false, follow: false } } : {}),
+    robots: preview
+      ? { index: false, follow: false }
+      : { index: true, follow: true, 'max-image-preview': 'large' },
   }
 }
 

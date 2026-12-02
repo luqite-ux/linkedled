@@ -85,6 +85,8 @@ export function HeroCarousel({
                   alt={s.alt}
                   width={3840}
                   height={1600}
+                  loading={i === 0 ? 'eager' : 'lazy'}
+                  fetchPriority={i === 0 ? 'high' : undefined}
                   className="h-full w-full object-cover"
                 />
                 {onDark ? (

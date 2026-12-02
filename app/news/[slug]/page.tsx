@@ -20,7 +20,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: article.seoTitle || article.title,
     description: article.seoDescription || article.excerpt,
-    ...(preview ? { robots: { index: false, follow: false } } : {}),
+    robots: preview
+      ? { index: false, follow: false }
+      : { index: true, follow: true, 'max-image-preview': 'large' },
   }
 }
 

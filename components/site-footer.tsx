@@ -50,6 +50,7 @@ export function SiteFooter({
               alt={`${brandName} brand logo`}
               width={474}
               height={383}
+              loading="lazy"
               className="h-14 w-auto object-contain"
             />
             <div>

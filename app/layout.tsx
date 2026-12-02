@@ -22,6 +22,11 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     description: tenant.seoDescription,
     keywords: tenant.seoKeywords,
+    robots: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+    },
     icons: {
       icon: [
         { url: '/favicon.ico', sizes: 'any' },

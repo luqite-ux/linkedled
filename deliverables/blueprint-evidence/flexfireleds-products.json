@@ -1,0 +1,115 @@
+{
+  "key": "flexfireleds-products",
+  "requestedUrl": "https://www.flexfireleds.com/categories/",
+  "checkedAt": "2026-12-02T21:45:50.825382+00:00",
+  "status": 200,
+  "finalUrl": "https://flexfireleds.com/categories",
+  "title": "Categories - Flexfire LEDs",
+  "dom": {
+    "bg": "rgb(255, 255, 255)",
+    "h1": "",
+    "h2s": [
+      "Categories",
+      "Refine by",
+      "An exclusive offer on your first order",
+      "Products",
+      "Products",
+      "Rooms",
+      "Rooms",
+      "Learn",
+      "Learn",
+      "Support",
+      "Support",
+      "Professionals",
+      "Professionals",
+      "Company"
+    ],
+    "navLinks": [
+      {
+        "text": "1-844-353-9347",
+        "href": "tel:1-844-353-9347"
+      },
+      {
+        "text": "Black Friday & Cyber Monday — Flash Sale Ends Soon! Claim My",
+        "href": "/sale"
+      },
+      {
+        "text": "Shop",
+        "href": "/products/"
+      },
+      {
+        "text": "Shop by Products",
+        "href": "/products/"
+      },
+      {
+        "text": "LED Strip Lights",
+        "href": "/categories/led-strip-lights"
+      },
+      {
+        "text": "LED Light Kits",
+        "href": "/categories/led-light-kits"
+      },
+      {
+        "text": "LED Fixtures & Bulbs",
+        "href": "/categories/light-fixtures/"
+      },
+      {
+        "text": "LED Specialty & Sign Lights",
+        "href": "/categories/led-signage/"
+      },
+      {
+        "text": "Leona® Smart Home",
+        "href": "/categories/controllers/leona-smart-home-system"
+      },
+      {
+        "text": "LED Controllers",
+        "href": "/categories/controllers/"
+      },
+      {
+        "text": "LED Power Supplies",
+        "href": "/categories/power-supplies/"
+      },
+      {
+        "text": "LED Mounting Channels",
+        "href": "/categories/mounting-channels"
+      },
+      {
+        "text": "LED Connectors",
+        "href": "/categories/connectors/"
+      },
+      {
+        "text": "Wire & Accessories",
+        "href": "/categories/connectors/"
+      },
+      {
+        "text": "Clearance Deals",
+        "href": "/categories/clearance"
+      },
+      {
+        "text": "Latest Releases",
+        "href": "/categories/led-strip-lights/diffused-led-strip-lights/"
+      },
+      {
+        "text": "White",
+        "href": "/categories/led-strip-lights/static-white"
+      },
+      {
+        "text": "Tunable White",
+        "href": "/categories/led-strip-lights/tunable-white"
+      },
+      {
+        "text": "Dim-to-Warm White",
+        "href": "/products/ultrabright-sienna-dim-to-warm-white-led-strip-light/"
+      }
+    ],
+    "imgs": 86,
+    "canvas": 0,
+    "fonts": [
+      "cofo-sans-variable, \"Helvetica Neue\", Arial, sans-serif",
+      "Arial, \"Helvetica Neue\", Helvetica, sans-serif"
+    ],
+    "textLen": 4158
+  },
+  "screenshotPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\blueprint-evidence\\flexfireleds-products.png",
+  "screenshotSha256": "7a8985011ca33f7ae38f1987c713fd06b3e98217ab1e2ad0be82717c179f8f72"
+}

@@ -1,0 +1,8 @@
+{
+  "unit_ids": [
+    "np-logo"
+  ],
+  "source_locator": "root/logo.png",
+  "basis": "nonproduct_source_context",
+  "observation": "Company emblem, not a standalone sellable product."
+}

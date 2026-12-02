@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "taskId": "42505c28-eac6-4bab-af0b-a4970b40419f",
+    "siteId": "e9d79b6c-4491-49ed-a681-c2179b19b78c",
+    "tenantId": null
+  },
+  "supportedLanguages": [
+    "en"
+  ],
+  "languageEvidence": {
+    "file": "deliverables/language-evidence.json",
+    "sha256": "8bbcf1424a67b004ee2c0aeacfd3c7f9b6283395f6012112171e13c0d1594ed0"
+  },
+  "sourceReviews": [
+    {
+      "sourceId": "src-excel",
+      "factIds": [
+        "fact-identity",
+        "fact-quality-news"
+      ],
+      "reason": "Core company info, phone, address, certs & FAQs verified."
+    },
+    {
+      "sourceId": "src-pptx2",
+      "factIds": [
+        "fact-catalog"
+      ],
+      "reason": "58 linear/neon/flex/COB/wall-washer SKUs verified."
+    },
+    {
+      "sourceId": "src-pdf",
+      "factIds": [
+        "fact-catalog"
+      ],
+      "reason": "21 outdoor luminaire datasheets verified."
+    },
+    {
+      "sourceId": "src-glass",
+      "factIds": [
+        "fact-catalog"
+      ],
+      "reason": "Optoelectronic Glass P4-P60 + Static datasheets verified."
+    },
+    {
+      "sourceId": "src-web",
+      "factIds": [
+        "fact-identity",
+        "fact-quality-news"
+      ],
+      "reason": "Legacy site company bio & install guides reviewed."
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-identity",
+      "category": "company_identity",
+      "statement": "KunShan LinkedLED Optoelectronics Co.,Ltd (founded Feb 2015, No. 38 Weijing Rd, Kunshan, +86 13817689826).",
+      "sourceIds": [
+        "src-excel",
+        "src-web"
+      ],
+      "decision": "adopt",
+      "source": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "No. 38 Weijing Road"
+      },
+      "routes": [
+        "/",
+        "/about",
+        "/contact"
+      ]
+    },
+    {
+      "id": "fact-catalog",
+      "category": "product_scope",
+      "statement": "89 industrial & architectural products spanning 58 flex/linear LED strips, 21 outdoor luminaires, and Smart Optoelectronic Glass P4-P60.",
+      "sourceIds": [
+        "src-pptx2",
+        "src-pdf",
+        "src-glass"
+      ],
+      "decision": "adopt",
+      "source": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "Product catalogs: 58 lighting SKUs"
+      },
+      "routes": [
+        "/",
+        "/products",
+        "/products/[slug]",
+        "/cases"
+      ]
+    },
+    {
+      "id": "fact-quality-news",
+      "category": "quality_and_updates",
+      "statement": "ISO9001:2015, IATF16949, IPMS, CE, RoHS, cUL systems plus technical buying/installation guides.",
+      "sourceIds": [
+        "src-excel",
+        "src-web"
+      ],
+      "decision": "adopt",
+      "source": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "ISO9001:2015"
+      },
+      "routes": [
+        "/",
+        "/about",
+        "/news"
+      ]
+    }
+  ]
+}

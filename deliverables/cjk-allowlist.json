@@ -1,0 +1,76 @@
+{
+  "entries": [
+    {
+      "sha256": "d0f295e920b87707276e8bf62e5b2b6257ef32f56ad7215c093c22e68ca14266",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Genuine suspended SMT/taping workshop zone placard (贴胶带区/贴片区) inside Kunshan factory photo (visually verified).",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "982607d226e41a2560ec2c2d94f310367dff1bd04ef446a7504284158aeb4d8b",
+      "classification": "IN_SCENE_CJK",
+      "reason": "Genuine physical brushed steel reception wall branding (昆山市翌兴通光电科技有限公司 / LINKEDLED) and mission plaques on reception wall (visually verified).",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "936d98f55df9ce244b69b57ad3221836fc27a2b3d3e48313374f462105476264",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on illuminated curtain-wall facade grille reflection ('飞，喋宇丶'); clean unlabelled photograph visually verified.",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "cef3430e6946337bacdbc1322b5539c92d47a14024810faacd6c90317903efc7",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on storefront window frame reflection below koi fish graphics ('0卜到/0一'); no text overlay present (visually verified).",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "69f08fc24d71ad1ccad27f95eb1abcf80f12e405934e7f53fc40ae9da44e800f",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on architectural courtyard chrome sculpture surface reflection ('．又冫'); no text overlay present (visually verified).",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "77c8fa8ece9338105be308f39df1ccbedbf590cfd2022b1709d9fbd91e639618",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on illuminated waterfront glass pixel grid and river reflection ('冖一0'); no text overlay present (visually verified).",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "32f3d6e80438b35cd90cc6f21e290fc6352047693b98c21097924606bc772b64",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on geometric etched emblem ('凹') inside glowing static glass panels; no Chinese text overlay present (visually verified).",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "79750319f9d06e89d25d28f573524df11cb07271ab7152878b65db8ec0a6b995",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on blue geometric W-shaped wall LED sculpture ('丶学'); no text overlay present (visually verified).",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "531a70ed7cb9023c917deb12b3a0c8ea98139bebc160d6bea8bb2558e99e8abc",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on 8mm COB copper solder pad micro-texture ('豢'); pure product photograph visually verified.",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "d8169033867dd5991b3ea238e516865984cba4c8c8cf253a121bd784fad2929b",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on transparent silicone rib shadow of SFL02 strip ('一丿《0'); pure product photograph visually verified.",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "f3fa380132fa0e9a589f210f5a09e7e972f5c47e8bf2d8cf40b48ec13569f52e",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on recessed LED lens row of luminaire 802739D; isolated white-background product render visually verified.",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    },
+    {
+      "sha256": "74ddc9393a4ada0975dbd2e2ec9e6f1faf03daaecf39a3e4d84ea5cd8a806da6",
+      "classification": "IN_SCENE_CJK",
+      "reason": "False-positive WinRT OCR artifact on bracket reflection of wall washer 804030; isolated white-background product render visually verified.",
+      "reviewed_at": "2026-12-02T22:03:00Z"
+    }
+  ]
+}

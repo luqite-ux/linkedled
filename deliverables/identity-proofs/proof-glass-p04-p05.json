@@ -1,0 +1,9 @@
+{
+  "unit_ids": [
+    "unit-glass-p04",
+    "unit-glass-p05-var"
+  ],
+  "source_locator": "P5.jpg / 光电玻璃产品介绍..pptx#slide-5",
+  "basis": "source_variant_table",
+  "observation": "P4 and P5 share identical SMD1515 16-bit IP30 85% transparent glass specs differing only in pixel pitch (4mm vs 5mm); P5.jpg shows third-party 诗昱科技 certificates so P5 data is cleanly presented inside Smart Optoelectronic Glass P4/P5 family without third-party cert leakage."
+}

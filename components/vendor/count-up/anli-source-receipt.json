@@ -1,0 +1,37 @@
+{
+  "id": "react-bits:count-up",
+  "version": "1.0.0+ec1fcf42d869648c0351a3f3466e71301866e4332a0f43022cbd12fd278c1e5d",
+  "sourceSha256": "aad5fe28effd91ee282d08f5f4f0dfff044f2a621d473a52bd0ad764f39f5340",
+  "sourceUrl": "https://reactbits.dev/r/CountUp-JS-CSS.json",
+  "packageHash": "ec1fcf42d869648c0351a3f3466e71301866e4332a0f43022cbd12fd278c1e5d",
+  "files": [
+    {
+      "path": "CountUp/CountUp.jsx",
+      "sha256": "7c3d3b6cdbd6957484fd7f3a2149d9cd56ad3e4df11437e09dcfa84225b648e3",
+      "type": "registry:component"
+    }
+  ],
+  "integrationFiles": [
+    {
+      "path": "ComponentExample.jsx",
+      "sha256": "7a6f447775a11c4aba4ceccff9df5e4be93a5136967f3c4455745492a866dd2e"
+    },
+    {
+      "path": "preview.css",
+      "sha256": "da714cf6c97808a30deeabfd00bae37ff103ea4cbcc004b1a7577b126260147c"
+    },
+    {
+      "path": "LICENSE.react-bits.md",
+      "sha256": "4bdd1fa59a6b7d5954bc3b213dbc34e455c635a94bbcecf9293553797d0fad02"
+    }
+  ],
+  "assets": [],
+  "patches": [],
+  "dependencies": [
+    "react@^19.1.0",
+    "react-dom@^19.1.0",
+    "motion@^12.23.12"
+  ],
+  "installationOnly": true,
+  "adoptionVerified": false
+}

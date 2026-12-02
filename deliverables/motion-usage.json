@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "queries": [
+    {
+      "query": "reveal",
+      "at": "2026-12-02T21:40:19.000Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-scroll-motion",
+        "original-image-motion",
+        "original-text-motion"
+      ]
+    }
+  ],
+  "decision": "none",
+  "items": [],
+  "reason": "Owner requested bespoke pure #ffffff light-mode Antigravity/OpenAI typography cadence paired with a custom procedural Three.js Extrusion & Smart Optoelectronic Glass Lab (Hybpack method); prebuilt #f2f1e9 Shadow DOM scroll shell is replaced with native IntersectionObserver once-only viewport reveals."
+}

@@ -1,0 +1,591 @@
+{
+  "schema_version": 1,
+  "rule_id": "VIS-IMAGE-CJK-OVERLAY",
+  "generated_at": "2026-12-02T22:03:25.850Z",
+  "engine": "windows-winrt-ocr:zh-Hans-CN",
+  "pass": true,
+  "inputs": {
+    "dirs": [
+      "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets"
+    ],
+    "files": [],
+    "sitemap": null,
+    "scanned_pages_count": 0,
+    "allowlist": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\cjk-allowlist.json",
+    "annotate_dir": null
+  },
+  "summary": {
+    "total_images": 105,
+    "clean_images": 93,
+    "allowlisted_in_scene_images": 12,
+    "flagged_cjk_images": 0,
+    "ocr_error_images": 0,
+    "download_errors": 0
+  },
+  "flagged_images": [],
+  "allowlisted_images": [
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-07-smt-line.png",
+      "sha256": "d0f295e920b87707276e8bf62e5b2b6257ef32f56ad7215c093c22e68ca14266",
+      "width": 1131,
+      "height": 508,
+      "pages": [],
+      "cjk_char_count": 5,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "贴胶带区过"
+      ],
+      "cjk_lines": [
+        {
+          "text": "贴胶带区过",
+          "cjk_count": 5,
+          "x": 580,
+          "y": 71,
+          "width": 92,
+          "height": 22,
+          "x_ratio": 0.5128,
+          "y_ratio": 0.1398,
+          "w_ratio": 0.0809,
+          "h_ratio": 0.0433
+        }
+      ],
+      "overlay_signals": [
+        "top_edge_cjk_band"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "d0f295e920b87707276e8bf62e5b2b6257ef32f56ad7215c093c22e68ca14266",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "Genuine suspended SMT/taping workshop zone placard (贴胶带区/贴片区) inside Kunshan factory photo (visually verified).",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-08-reception-lobby.png",
+      "sha256": "982607d226e41a2560ec2c2d94f310367dff1bd04ef446a7504284158aeb4d8b",
+      "width": 1150,
+      "height": 575,
+      "pages": [],
+      "cjk_char_count": 48,
+      "cjk_line_count": 8,
+      "cjk_texts": [
+        "思光",
+        "以的哮之为产昼以的、",
+        "为有户00",
+        "为發手LED领蠹的",
+        "的苤0念",
+        "诚儔专业专注创斤",
+        "以持续创新和卓越品质",
+        "成就客户价亻直！"
+      ],
+      "cjk_lines": [
+        {
+          "text": "思光",
+          "cjk_count": 2,
+          "x": 146,
+          "y": 168,
+          "width": 122,
+          "height": 43,
+          "x_ratio": 0.1265,
+          "y_ratio": 0.293,
+          "w_ratio": 0.1057,
+          "h_ratio": 0.0748
+        },
+        {
+          "text": "以的哮之为产昼以的、",
+          "cjk_count": 9,
+          "x": 743,
+          "y": 216,
+          "width": 80,
+          "height": 14,
+          "x_ratio": 0.6461,
+          "y_ratio": 0.3765,
+          "w_ratio": 0.0691,
+          "h_ratio": 0.0235
+        },
+        {
+          "text": "为有户00",
+          "cjk_count": 3,
+          "x": 742,
+          "y": 232,
+          "width": 36,
+          "height": 8,
+          "x_ratio": 0.6457,
+          "y_ratio": 0.4026,
+          "w_ratio": 0.0309,
+          "h_ratio": 0.0148
+        },
+        {
+          "text": "为發手LED领蠹的",
+          "cjk_count": 6,
+          "x": 749,
+          "y": 274,
+          "width": 70,
+          "height": 8,
+          "x_ratio": 0.6513,
+          "y_ratio": 0.4774,
+          "w_ratio": 0.0613,
+          "h_ratio": 0.0139
+        },
+        {
+          "text": "的苤0念",
+          "cjk_count": 3,
+          "x": 873,
+          "y": 276,
+          "width": 36,
+          "height": 8,
+          "x_ratio": 0.7591,
+          "y_ratio": 0.48,
+          "w_ratio": 0.0317,
+          "h_ratio": 0.013
+        },
+        {
+          "text": "诚儔专业专注创斤",
+          "cjk_count": 8,
+          "x": 962,
+          "y": 198,
+          "width": 144,
+          "height": 20,
+          "x_ratio": 0.837,
+          "y_ratio": 0.3443,
+          "w_ratio": 0.1252,
+          "h_ratio": 0.0357
+        },
+        {
+          "text": "以持续创新和卓越品质",
+          "cjk_count": 10,
+          "x": 963,
+          "y": 274,
+          "width": 156,
+          "height": 11,
+          "x_ratio": 0.8374,
+          "y_ratio": 0.4765,
+          "w_ratio": 0.1352,
+          "h_ratio": 0.0191
+        },
+        {
+          "text": "成就客户价亻直！",
+          "cjk_count": 7,
+          "x": 963,
+          "y": 289,
+          "width": 92,
+          "height": 12,
+          "x_ratio": 0.8374,
+          "y_ratio": 0.5026,
+          "w_ratio": 0.0804,
+          "h_ratio": 0.0209
+        }
+      ],
+      "overlay_signals": [
+        "dense_or_multi_block_cjk"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "982607d226e41a2560ec2c2d94f310367dff1bd04ef446a7504284158aeb4d8b",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "Genuine physical brushed steel reception wall branding (昆山市翌兴通光电科技有限公司 / LINKEDLED) and mission plaques on reception wall (visually verified).",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-case-facade-wide.jpg",
+      "sha256": "936d98f55df9ce244b69b57ad3221836fc27a2b3d3e48313374f462105476264",
+      "width": 4608,
+      "height": 2592,
+      "pages": [],
+      "cjk_char_count": 4,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "飞，喋宇丶"
+      ],
+      "cjk_lines": [
+        {
+          "text": "飞，喋宇丶",
+          "cjk_count": 4,
+          "x": 3306,
+          "y": 2167,
+          "width": 280,
+          "height": 35,
+          "x_ratio": 0.7174,
+          "y_ratio": 0.836,
+          "w_ratio": 0.0608,
+          "h_ratio": 0.0135
+        }
+      ],
+      "overlay_signals": [
+        "bottom_edge_cjk_band",
+        "possible_natural_scene_slot"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "936d98f55df9ce244b69b57ad3221836fc27a2b3d3e48313374f462105476264",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on illuminated curtain-wall facade grille reflection ('飞，喋宇丶'); clean unlabelled photograph visually verified.",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p08.jpg",
+      "sha256": "cef3430e6946337bacdbc1322b5539c92d47a14024810faacd6c90317903efc7",
+      "width": 2000,
+      "height": 2000,
+      "pages": [],
+      "cjk_char_count": 3,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "0卜到/0一"
+      ],
+      "cjk_lines": [
+        {
+          "text": "0卜到/0一",
+          "cjk_count": 3,
+          "x": 72,
+          "y": 1589,
+          "width": 806,
+          "height": 159,
+          "x_ratio": 0.036,
+          "y_ratio": 0.7945,
+          "w_ratio": 0.403,
+          "h_ratio": 0.0795
+        }
+      ],
+      "overlay_signals": [
+        "bottom_edge_cjk_band"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "cef3430e6946337bacdbc1322b5539c92d47a14024810faacd6c90317903efc7",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on storefront window frame reflection below koi fish graphics ('0卜到/0一'); no text overlay present (visually verified).",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p25.jpg",
+      "sha256": "69f08fc24d71ad1ccad27f95eb1abcf80f12e405934e7f53fc40ae9da44e800f",
+      "width": 2000,
+      "height": 2000,
+      "pages": [],
+      "cjk_char_count": 2,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "．又冫"
+      ],
+      "cjk_lines": [
+        {
+          "text": "．又冫",
+          "cjk_count": 2,
+          "x": 530,
+          "y": 1087,
+          "width": 37,
+          "height": 15,
+          "x_ratio": 0.265,
+          "y_ratio": 0.5435,
+          "w_ratio": 0.0185,
+          "h_ratio": 0.0075
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "69f08fc24d71ad1ccad27f95eb1abcf80f12e405934e7f53fc40ae9da44e800f",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on architectural courtyard chrome sculpture surface reflection ('．又冫'); no text overlay present (visually verified).",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p60.jpg",
+      "sha256": "77c8fa8ece9338105be308f39df1ccbedbf590cfd2022b1709d9fbd91e639618",
+      "width": 2000,
+      "height": 2000,
+      "pages": [],
+      "cjk_char_count": 5,
+      "cjk_line_count": 3,
+      "cjk_texts": [
+        "冖一0",
+        "冖了",
+        "0一"
+      ],
+      "cjk_lines": [
+        {
+          "text": "冖一0",
+          "cjk_count": 2,
+          "x": 1510,
+          "y": 436,
+          "width": 199,
+          "height": 39,
+          "x_ratio": 0.755,
+          "y_ratio": 0.218,
+          "w_ratio": 0.0995,
+          "h_ratio": 0.0195
+        },
+        {
+          "text": "冖了",
+          "cjk_count": 2,
+          "x": 740,
+          "y": 475,
+          "width": 188,
+          "height": 54,
+          "x_ratio": 0.37,
+          "y_ratio": 0.2375,
+          "w_ratio": 0.094,
+          "h_ratio": 0.027
+        },
+        {
+          "text": "0一",
+          "cjk_count": 1,
+          "x": 1279,
+          "y": 1595,
+          "width": 119,
+          "height": 50,
+          "x_ratio": 0.6395,
+          "y_ratio": 0.7975,
+          "w_ratio": 0.0595,
+          "h_ratio": 0.025
+        }
+      ],
+      "overlay_signals": [
+        "bottom_edge_cjk_band",
+        "dense_or_multi_block_cjk"
+      ],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "77c8fa8ece9338105be308f39df1ccbedbf590cfd2022b1709d9fbd91e639618",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on illuminated waterfront glass pixel grid and river reflection ('冖一0'); no text overlay present (visually verified).",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-static-etched-panels.jpg",
+      "sha256": "32f3d6e80438b35cd90cc6f21e290fc6352047693b98c21097924606bc772b64",
+      "width": 1850,
+      "height": 1155,
+      "pages": [],
+      "cjk_char_count": 1,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "凹"
+      ],
+      "cjk_lines": [
+        {
+          "text": "凹",
+          "cjk_count": 1,
+          "x": 329,
+          "y": 438,
+          "width": 218,
+          "height": 241,
+          "x_ratio": 0.1778,
+          "y_ratio": 0.3792,
+          "w_ratio": 0.1178,
+          "h_ratio": 0.2087
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "32f3d6e80438b35cd90cc6f21e290fc6352047693b98c21097924606bc772b64",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on geometric etched emblem ('凹') inside glowing static glass panels; no Chinese text overlay present (visually verified).",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-static-sculptural-wall.jpg",
+      "sha256": "79750319f9d06e89d25d28f573524df11cb07271ab7152878b65db8ec0a6b995",
+      "width": 4032,
+      "height": 3024,
+      "pages": [],
+      "cjk_char_count": 2,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "丶学"
+      ],
+      "cjk_lines": [
+        {
+          "text": "丶学",
+          "cjk_count": 2,
+          "x": 366,
+          "y": 2098,
+          "width": 81,
+          "height": 34,
+          "x_ratio": 0.0908,
+          "y_ratio": 0.6938,
+          "w_ratio": 0.0201,
+          "h_ratio": 0.0112
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "79750319f9d06e89d25d28f573524df11cb07271ab7152878b65db8ec0a6b995",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on blue geometric W-shaped wall LED sculpture ('丶学'); no text overlay present (visually verified).",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fcob08.jpg",
+      "sha256": "531a70ed7cb9023c917deb12b3a0c8ea98139bebc160d6bea8bb2558e99e8abc",
+      "width": 2000,
+      "height": 2000,
+      "pages": [],
+      "cjk_char_count": 1,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "豢"
+      ],
+      "cjk_lines": [
+        {
+          "text": "豢",
+          "cjk_count": 1,
+          "x": 642,
+          "y": 893,
+          "width": 146,
+          "height": 221,
+          "x_ratio": 0.321,
+          "y_ratio": 0.4465,
+          "w_ratio": 0.073,
+          "h_ratio": 0.1105
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "531a70ed7cb9023c917deb12b3a0c8ea98139bebc160d6bea8bb2558e99e8abc",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on 8mm COB copper solder pad micro-texture ('豢'); pure product photograph visually verified.",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sfl02.jpg",
+      "sha256": "d8169033867dd5991b3ea238e516865984cba4c8c8cf253a121bd784fad2929b",
+      "width": 2000,
+      "height": 2000,
+      "pages": [],
+      "cjk_char_count": 2,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "一丿《0"
+      ],
+      "cjk_lines": [
+        {
+          "text": "一丿《0",
+          "cjk_count": 2,
+          "x": 792,
+          "y": 960,
+          "width": 1120,
+          "height": 320,
+          "x_ratio": 0.396,
+          "y_ratio": 0.48,
+          "w_ratio": 0.56,
+          "h_ratio": 0.16
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "d8169033867dd5991b3ea238e516865984cba4c8c8cf253a121bd784fad2929b",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on transparent silicone rib shadow of SFL02 strip ('一丿《0'); pure product photograph visually verified.",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p15-802739d.jpg",
+      "sha256": "f3fa380132fa0e9a589f210f5a09e7e972f5c47e8bf2d8cf40b48ec13569f52e",
+      "width": 1200,
+      "height": 1200,
+      "pages": [],
+      "cjk_char_count": 2,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "乊乊000000000000"
+      ],
+      "cjk_lines": [
+        {
+          "text": "乊乊000000000000",
+          "cjk_count": 2,
+          "x": 345,
+          "y": 577,
+          "width": 779,
+          "height": 47,
+          "x_ratio": 0.2875,
+          "y_ratio": 0.4808,
+          "w_ratio": 0.6492,
+          "h_ratio": 0.0392
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "f3fa380132fa0e9a589f210f5a09e7e972f5c47e8bf2d8cf40b48ec13569f52e",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on recessed LED lens row of luminaire 802739D; isolated white-background product render visually verified.",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    },
+    {
+      "source": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p25-804030.jpg",
+      "sha256": "74ddc9393a4ada0975dbd2e2ec9e6f1faf03daaecf39a3e4d84ea5cd8a806da6",
+      "width": 1200,
+      "height": 1200,
+      "pages": [],
+      "cjk_char_count": 3,
+      "cjk_line_count": 1,
+      "cjk_texts": [
+        "\\辶廴心"
+      ],
+      "cjk_lines": [
+        {
+          "text": "\\辶廴心",
+          "cjk_count": 3,
+          "x": 84,
+          "y": 499,
+          "width": 551,
+          "height": 117,
+          "x_ratio": 0.07,
+          "y_ratio": 0.4158,
+          "w_ratio": 0.4592,
+          "h_ratio": 0.0975
+        }
+      ],
+      "overlay_signals": [],
+      "annotated_path": null,
+      "status": "ALLOW_IN_SCENE",
+      "allowlist_entry": {
+        "sha256": "74ddc9393a4ada0975dbd2e2ec9e6f1faf03daaecf39a3e4d84ea5cd8a806da6",
+        "url_or_path": null,
+        "classification": "IN_SCENE_CJK",
+        "reason": "False-positive WinRT OCR artifact on bracket reflection of wall washer 804030; isolated white-background product render visually verified.",
+        "reviewed_at": "2026-12-02T22:03:00Z"
+      }
+    }
+  ],
+  "ocr_errors": [],
+  "download_errors": []
+}

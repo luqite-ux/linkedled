@@ -1,0 +1,85 @@
+{
+  "key": "amg-navigation",
+  "requestedUrl": "https://architecturalmediaglass.com/about/",
+  "checkedAt": "2026-12-02T21:46:20.953111+00:00",
+  "status": 200,
+  "finalUrl": "https://architecturalmediaglass.com/about/",
+  "title": "About – Clear View LED Active Glass Products CVLEDGLASS",
+  "dom": {
+    "bg": "rgb(255, 255, 255)",
+    "h1": "",
+    "h2s": [
+      "About Us",
+      "Why The Architect’s Choose AMG",
+      "Our Process",
+      "Other Products",
+      "Click Here for Switchable Smart Film Products"
+    ],
+    "navLinks": [
+      {
+        "text": "Clear View LED Active Glass Products CVLEDGLASS",
+        "href": "https://architecturalmediaglass.com"
+      },
+      {
+        "text": "Home",
+        "href": "https://architecturalmediaglass.com/"
+      },
+      {
+        "text": "Products",
+        "href": "#"
+      },
+      {
+        "text": "Laminated Active LED Media Glass",
+        "href": "https://architecturalmediaglass.com/product-1/"
+      },
+      {
+        "text": "Applied Transparent LED Film",
+        "href": "https://architecturalmediaglass.com/product-2/"
+      },
+      {
+        "text": "Transparent LED Scrims and Drapery",
+        "href": "https://architecturalmediaglass.com/leddrapery/"
+      },
+      {
+        "text": "Specialty LED Products",
+        "href": "https://architecturalmediaglass.com/specialty-prodcuts/"
+      },
+      {
+        "text": "Applied LED Micro-Mesh",
+        "href": "https://architecturalmediaglass.com/product-5/"
+      },
+      {
+        "text": "Request a Sample",
+        "href": "https://architecturalmediaglass.com/sample-products-page/"
+      },
+      {
+        "text": "Gallery",
+        "href": "https://architecturalmediaglass.com/photos"
+      },
+      {
+        "text": "Photos",
+        "href": "https://architecturalmediaglass.com/photos/"
+      },
+      {
+        "text": "Videos",
+        "href": "https://architecturalmediaglass.com/videos/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://architecturalmediaglass.com/about/"
+      },
+      {
+        "text": "GET A QUOTE",
+        "href": "https://architecturalmediaglass.com/quote/"
+      }
+    ],
+    "imgs": 20,
+    "canvas": 0,
+    "fonts": [
+      "\"Instrument Sans\", sans-serif"
+    ],
+    "textLen": 4438
+  },
+  "screenshotPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\blueprint-evidence\\amg-navigation.png",
+  "screenshotSha256": "446ab4ff8920a920ad0d3cd2c996c0503e105a5b24f155434a5782847642537c"
+}

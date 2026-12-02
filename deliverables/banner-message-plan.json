@@ -1,0 +1,38 @@
+[
+  {
+    "banner_id": "banner-01",
+    "message_role": "architectural_brand_positioning",
+    "headline": "Architectural Linear LED & Smart Optoelectronic Glass",
+    "supporting_copy": "Kunshan OEM engineering partner delivering IP67 extruded silicone neon, aerospace aluminum luminaires, and laminated media glass since 2015.",
+    "primary_cta_label": "Explore Product Catalog",
+    "primary_cta_target": "/products",
+    "evidence_refs": [
+      "deliverables/prepared-assets/banners/banner-01.jpg",
+      "Excel 企业资料"
+    ]
+  },
+  {
+    "banner_id": "banner-02",
+    "message_role": "automated_manufacturing_capacity",
+    "headline": "Dual Automated Extrusion Lines & EVERFINE Photometry",
+    "supporting_copy": "50,000 meters monthly silicone strip throughput across four dedicated workshops with <5 SDCM optical binning and 15-day standard dispatch.",
+    "primary_cta_label": "Tour Factory & Lab",
+    "primary_cta_target": "/about",
+    "evidence_refs": [
+      "deliverables/prepared-assets/banners/banner-02.jpg",
+      "Excel 产能数据"
+    ]
+  },
+  {
+    "banner_id": "banner-03",
+    "message_role": "custom_oem_engineering_solutions",
+    "headline": "Custom Wavelengths, Profiles & Laminated Facade Modules",
+    "supporting_copy": "Trusted by appliance, elevator, automotive, and European OEM integrators from 4.5mm micro-neon up to 3,500mm curtain glass.",
+    "primary_cta_label": "Configure 3D & Request Quote",
+    "primary_cta_target": "#quote",
+    "evidence_refs": [
+      "deliverables/prepared-assets/banners/banner-03.jpg",
+      "PPTX2 Slides 4-41 + PPTX1 P4-P60"
+    ]
+  }
+]

@@ -1,0 +1,987 @@
+{
+  "customer": "昆山市翌兴通光电科技有限公司",
+  "review_basis": "Comprehensive audit of Excel sheet, PPTX2 41 slides, 58 2000-square product files, 42-page Xinming PDF catalog, PPTX1 17 glass slides & 14 glass photos.",
+  "units": [
+    {
+      "id": "unit-fcob10",
+      "label": "LinkedLED FCOB10 10 mm width COB LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-35",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fcob10.jpg"
+      ],
+      "fingerprint": "sha256:003fbd7900ff3f037d9186934cf320eecc9dd19eb994b3a77a0e1609359fd51f"
+    },
+    {
+      "id": "unit-fcob12",
+      "label": "LinkedLED FCOB12 12 mm width COB LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-35",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fcob12.jpg"
+      ],
+      "fingerprint": "sha256:55c011cad440e67e3abcc45b00f987186f3d3da5a5fa5d5dfcf9585f1ca07bf2"
+    },
+    {
+      "id": "unit-fcob05",
+      "label": "LinkedLED FCOB05 5 mm width COB LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-36",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fcob05.jpg"
+      ],
+      "fingerprint": "sha256:66b3aeb149487dd160e40f33e210865dd69c8bb8a34a81f1fb335e66c88cbb08"
+    },
+    {
+      "id": "unit-fcob08",
+      "label": "LinkedLED FCOB08 8 mm width COB LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-36",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fcob08.jpg"
+      ],
+      "fingerprint": "sha256:531a70ed7cb9023c917deb12b3a0c8ea98139bebc160d6bea8bb2558e99e8abc"
+    },
+    {
+      "id": "unit-fcob12rgbw",
+      "label": "LinkedLED FCOB12RGBW 12 mm width COB LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-37",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fcob12rgbw.jpg"
+      ],
+      "fingerprint": "sha256:87ed9e34ed0050c753fb29308cfd533a4ad966a27c10645a9f40c5dc17954af6"
+    },
+    {
+      "id": "unit-fcob12spirgb",
+      "label": "LinkedLED FCOB12SPIRGB 12 mm width COB LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-37",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fcob12spirgb.jpg"
+      ],
+      "fingerprint": "sha256:56270074062b0ea54b85404cd1f9715eaf82654dbaa61088d2b5bd85ab0c69e7"
+    },
+    {
+      "id": "unit-fww2213",
+      "label": "LinkedLED FWW2213 22 x 13 mm Flexible LED Wall Washer",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-26",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fww2213.jpg"
+      ],
+      "fingerprint": "sha256:8e5e0b6af20a4d11d56b476412ecb8654324f35b6969413f9bffcaf22ae4656b"
+    },
+    {
+      "id": "unit-fww2311",
+      "label": "LinkedLED FWW2311 23 x 11 mm Flexible LED Wall Washer",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-26",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fww2311.jpg"
+      ],
+      "fingerprint": "sha256:41c64d47bf4625bd0ee1c9a4845624fdc371e4cbf4920392eb05a1c893e8e0bd"
+    },
+    {
+      "id": "unit-fww2323",
+      "label": "LinkedLED FWW2323 23 x 23 mm Flexible LED Wall Washer",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-27",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fww2323.jpg"
+      ],
+      "fingerprint": "sha256:f19b987caa63950da15ef7cf75642103a50672e6c794ea47146ecb091242987f"
+    },
+    {
+      "id": "unit-fww3d-20x20",
+      "label": "LinkedLED FWW3D-20x20 20 x 20 mm Flexible LED Wall Washer",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-27",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fww3d-20x20.jpg"
+      ],
+      "fingerprint": "sha256:8686e303b46e512b4d1a0ed282b48cb9e931f1ae290f17e49198979e7b365733"
+    },
+    {
+      "id": "unit-fww3d-25x27",
+      "label": "LinkedLED FWW3D-25x27 25 x 27 mm Flexible LED Wall Washer",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-28",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fww3d-25x27.jpg"
+      ],
+      "fingerprint": "sha256:30286d665ddb836d8cc3da3bd2772cdce48a5a563309e10979c6e9beddea3ed8"
+    },
+    {
+      "id": "unit-fww3d-35x30",
+      "label": "LinkedLED FWW3D-35x30 35 x 30 mm Flexible LED Wall Washer",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-28",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/fww3d-35x30.jpg"
+      ],
+      "fingerprint": "sha256:f4047bfce499f433248f408b17759b1f6f726fe91baed91f708c972fe89143d8"
+    },
+    {
+      "id": "unit-tfl01-cc",
+      "label": "LinkedLED TFL01-CC 10 x 5 mm Transparent Silicone Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-7",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/tfl01-cc.jpg"
+      ],
+      "fingerprint": "sha256:c6d8ea989a4c026a68e52889c9b865da69db40fcc8c55b9c9ca8fd33f8e9b4ca"
+    },
+    {
+      "id": "unit-tfl01-higheff",
+      "label": "LinkedLED TFL01-HighEff 10 x 5 mm Transparent Silicone Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-7",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/tfl01-higheff.jpg"
+      ],
+      "fingerprint": "sha256:7403414e2b253036a2d1c49e97e1b31c34e300f43a3f812608ecf11a902e3d0d"
+    },
+    {
+      "id": "unit-tfl01",
+      "label": "LinkedLED TFL01 10 x 5 mm Transparent Silicone Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-8",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/tfl01.jpg"
+      ],
+      "fingerprint": "sha256:3e03f3a5554b04e707fda8fc0ec16dd2a0660e644389172887ebdd97d909bce0"
+    },
+    {
+      "id": "unit-tfl02",
+      "label": "LinkedLED TFL02 12 x 5 mm Transparent Silicone Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-8",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/tfl02.jpg"
+      ],
+      "fingerprint": "sha256:afff9328bb833d8454ee0a6071110d04bcdff3d773f6c6d225da7d34d321359f"
+    },
+    {
+      "id": "unit-sfl01",
+      "label": "LinkedLED SFL01 10 x 5 mm Transparent Silicone Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-9",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sfl01.jpg"
+      ],
+      "fingerprint": "sha256:39a7c1785673ee352cea01a53c8557c92e0dd8c2a6f5c2296f2b35276c2fd14d"
+    },
+    {
+      "id": "unit-tfl03",
+      "label": "LinkedLED TFL03 14 x 5.5 mm Transparent Silicone Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-9",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/tfl03.jpg"
+      ],
+      "fingerprint": "sha256:50f06bcb5a825585414773ebf7d0bd014b87934bd738f7745404685eaacd64f0"
+    },
+    {
+      "id": "unit-sfl02",
+      "label": "LinkedLED SFL02 12 x 5 mm Transparent Silicone Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-10",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sfl02.jpg"
+      ],
+      "fingerprint": "sha256:d8169033867dd5991b3ea238e516865984cba4c8c8cf253a121bd784fad2929b"
+    },
+    {
+      "id": "unit-sfl03",
+      "label": "LinkedLED SFL03 5 x 3 mm Transparent Silicone Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-10",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sfl03.jpg"
+      ],
+      "fingerprint": "sha256:6559d28e2f134bd72affaa64f162f4fbeb28df966f83d7c38d0f3a087b858e2b"
+    },
+    {
+      "id": "unit-pll0805",
+      "label": "LinkedLED PLL0805 8 x 5 mm Silicone Linear Profile Light",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-39",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/pll0805.jpg"
+      ],
+      "fingerprint": "sha256:7c7ae237d62a336464fcb8a90f39a5f05cf14b2b2e5557e34512980fd7a1f096"
+    },
+    {
+      "id": "unit-pll1010",
+      "label": "LinkedLED PLL1010 10 x 10 mm Silicone Linear Profile Light",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-39",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/pll1010.jpg"
+      ],
+      "fingerprint": "sha256:de866326af603b849e75cf71a6b6dfc82a322f0a109ee9f40420d24995bde98a"
+    },
+    {
+      "id": "unit-pll1616",
+      "label": "LinkedLED PLL1616 16 x 16 mm Silicone Linear Profile Light",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-40",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/pll1616.jpg"
+      ],
+      "fingerprint": "sha256:e684fde19419ca047a772e35423fc377aae45039dfd614b179659da72d1ba7ea"
+    },
+    {
+      "id": "unit-pll1708",
+      "label": "LinkedLED PLL1708 17 x 8 mm Silicone Linear Profile Light",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-40",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/pll1708.jpg"
+      ],
+      "fingerprint": "sha256:f656f0a490db173b941f16b42739b625f368dccc0d345eea1bf6aeceeeabe073"
+    },
+    {
+      "id": "unit-pll1715",
+      "label": "LinkedLED PLL1715 17 x 15 mm Silicone Linear Profile Light",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-41",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/pll1715.jpg"
+      ],
+      "fingerprint": "sha256:f5bcca2dbedac7ee223d343eef09553dfc4554ba8e090e1c9b1b354b264a3771"
+    },
+    {
+      "id": "unit-pll3030",
+      "label": "LinkedLED PLL3030 30 x 30 mm Silicone Linear Profile Light",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-41",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/pll3030.jpg"
+      ],
+      "fingerprint": "sha256:eb65d118dcedd095be6e0fed4f60982f57b9416be57d6f4ebc79157deaaed120"
+    },
+    {
+      "id": "unit-sf05-120",
+      "label": "LinkedLED SF05-120 5 mm width Bare SMD LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-30",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sf05-120.jpg"
+      ],
+      "fingerprint": "sha256:e24789d23357b9e854ade95cd6f3fa40585079f726a6e5a82f81da7cf914d95d"
+    },
+    {
+      "id": "unit-sf05-60",
+      "label": "LinkedLED SF05-60 5 mm width Bare SMD LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-30",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sf05-60.jpg"
+      ],
+      "fingerprint": "sha256:f1326ff7f31915c182c471b9526c4e55a5e9d8361bac3fa5f453f095ccde3969"
+    },
+    {
+      "id": "unit-sf08-120",
+      "label": "LinkedLED SF08-120 8 mm width Bare SMD LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-31",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sf08-120.jpg"
+      ],
+      "fingerprint": "sha256:40aef9b7223b184b6c1daf92c36040b09b71da452a9c94062219edc58bed526c"
+    },
+    {
+      "id": "unit-sf08-60",
+      "label": "LinkedLED SF08-60 8 mm width Bare SMD LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-31",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sf08-60.jpg"
+      ],
+      "fingerprint": "sha256:9d2756de69de9f93980cce791cfdc8521d1c5e185c6b894b574321bb3124a366"
+    },
+    {
+      "id": "unit-sf10-120",
+      "label": "LinkedLED SF10-120 10 mm width Bare SMD LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-32",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sf10-120.jpg"
+      ],
+      "fingerprint": "sha256:2aad850f094136a4b4c34c23bdf4eb927e57e0b92852df1fb58624b339688e85"
+    },
+    {
+      "id": "unit-sf10-60",
+      "label": "LinkedLED SF10-60 10 mm width Bare SMD LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-32",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sf10-60.jpg"
+      ],
+      "fingerprint": "sha256:c78a48e57c57bf891f4c8ea83fe3c33163475bfe3da98301a8f0114c9536f3f4"
+    },
+    {
+      "id": "unit-sf12-60-rgb",
+      "label": "LinkedLED SF12-60-RGB 12 mm width Bare SMD LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-33",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sf12-60-rgb.jpg"
+      ],
+      "fingerprint": "sha256:393bc06dc99715546b44161bbcf495eed0dea4cc8c07463fb640c333dad904e5"
+    },
+    {
+      "id": "unit-sf12-60-rgbw",
+      "label": "LinkedLED SF12-60-RGBW 12 mm width Bare SMD LED Strip",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-33",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/sf12-60-rgbw.jpg"
+      ],
+      "fingerprint": "sha256:2fb6ce381db715850072a739800a36e68cd2482549a8e03f2c665d2547e616dd"
+    },
+    {
+      "id": "unit-nfl01",
+      "label": "LinkedLED NFL01 6 x 12 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-13",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl01.jpg"
+      ],
+      "fingerprint": "sha256:1339843819188b9cd98aa7dea9d851a17ac058d88dfc2df672de00cb5885a102"
+    },
+    {
+      "id": "unit-nfl02",
+      "label": "LinkedLED NFL02 8 x 16 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-13",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl02.jpg"
+      ],
+      "fingerprint": "sha256:9e57d8ac877f70abdc70ca867a475746a4e022265a3672cfef31b142522dd6db"
+    },
+    {
+      "id": "unit-nfl03",
+      "label": "LinkedLED NFL03 10 x 23 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-14",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl03.jpg"
+      ],
+      "fingerprint": "sha256:34f12b3340c88fa6e5a81ee7c2222b5f7c374c410144120fd7d849a0ebfc5949"
+    },
+    {
+      "id": "unit-nfl04",
+      "label": "LinkedLED NFL04 16 x 15 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-14",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl04.jpg"
+      ],
+      "fingerprint": "sha256:0063e430517be014da46244c9ac159ea0000e11677976e3165c4716d5f9c5274"
+    },
+    {
+      "id": "unit-nfl06",
+      "label": "LinkedLED NFL06 6 x 13.5 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-15",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl06.jpg"
+      ],
+      "fingerprint": "sha256:6c57ef35db21c18aac8ee4338d0466421075b96ec6026a0a6d5f0e202ff5d2f1"
+    },
+    {
+      "id": "unit-nfl08",
+      "label": "LinkedLED NFL08 4.5 x 10 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-15",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl08.jpg"
+      ],
+      "fingerprint": "sha256:fea7244c34b70bb478cdcc693f7ad8b2b4513257f4b286248378e6d86f2df835"
+    },
+    {
+      "id": "unit-nfl09",
+      "label": "LinkedLED NFL09 10 x 10 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-16",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl09.jpg"
+      ],
+      "fingerprint": "sha256:8882db2381926bd53358a8ca6fa71e6e580aaede4d65042ec95adb9c8e0f8e58"
+    },
+    {
+      "id": "unit-nfl10",
+      "label": "LinkedLED NFL10 10 x 12 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-16",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl10.jpg"
+      ],
+      "fingerprint": "sha256:232fa1b26057486b8dd58e9e92c889869a0bf1e362760113c84e52d7bf3563a2"
+    },
+    {
+      "id": "unit-nfl11",
+      "label": "LinkedLED NFL11 3 x 9 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-17",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl11.jpg"
+      ],
+      "fingerprint": "sha256:6fdb3a5a6ba7229037a2c4e1e611d7db9e5571eb2a739be474d2322c1e912785"
+    },
+    {
+      "id": "unit-nfl12",
+      "label": "LinkedLED NFL12 Ø20 mm (360° omni-directional) Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-17",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl12.jpg"
+      ],
+      "fingerprint": "sha256:5f1e9c0b66e769e5926b439240c1910e3e0e4b73b85de82191514cea82509a88"
+    },
+    {
+      "id": "unit-nfl13",
+      "label": "LinkedLED NFL13 16 x 16 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-18",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl13.jpg"
+      ],
+      "fingerprint": "sha256:365271275851ff16ab4926732684290ced061d994bcf0168a4fed53f25cd3dd6"
+    },
+    {
+      "id": "unit-nfl14",
+      "label": "LinkedLED NFL14 12 x 20 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-18",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl14.jpg"
+      ],
+      "fingerprint": "sha256:b6409d9b2717bc06ea45e8f497feb8292c755f11d8236f04134b006f481fd256"
+    },
+    {
+      "id": "unit-nfl15",
+      "label": "LinkedLED NFL15 14 x 14 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-19",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl15.jpg"
+      ],
+      "fingerprint": "sha256:65ddf33e0c7b9aedc8dd9a03d0ba2c49fa9e7e0b3550bf876fc9e43113373a63"
+    },
+    {
+      "id": "unit-nfl16",
+      "label": "LinkedLED NFL16 3 x 12 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-19",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl16.jpg"
+      ],
+      "fingerprint": "sha256:b56d6407bb9ef1ead2506a241fac0979d7729d907f1860e03b529eabd56a25bd"
+    },
+    {
+      "id": "unit-nfl17",
+      "label": "LinkedLED NFL17 12 x 12 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-20",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl17.jpg"
+      ],
+      "fingerprint": "sha256:b816f0049cb996f437e518850ff9d06cbfb73af598de6c1f4f95e4e93c7cd535"
+    },
+    {
+      "id": "unit-nfl18",
+      "label": "LinkedLED NFL18 3 x 6 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-20",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl18.jpg"
+      ],
+      "fingerprint": "sha256:f126ab64555c1fdd4bfa8b74ce9030a9bcfdc6510399a4d076e2eb6a69e31da1"
+    },
+    {
+      "id": "unit-nfl19",
+      "label": "LinkedLED NFL19 20 x 14 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-21",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl19.jpg"
+      ],
+      "fingerprint": "sha256:3e5285bd17747656697171c80689f6d9c8d84954677e76e8e19e8149ecefe2df"
+    },
+    {
+      "id": "unit-nfl20",
+      "label": "LinkedLED NFL20 20 x 20 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-21",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl20.jpg"
+      ],
+      "fingerprint": "sha256:699cf59b949d533c341ce230703de7ee4a1dadac242b59e6de4cb3051d108ae6"
+    },
+    {
+      "id": "unit-nfl21",
+      "label": "LinkedLED NFL21 30 x 20 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-22",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl21.jpg"
+      ],
+      "fingerprint": "sha256:f961b77c168dbd2e6a75419073b55f136e3d6d1283266b12fa60eb8998c6f5c0"
+    },
+    {
+      "id": "unit-nfl22",
+      "label": "LinkedLED NFL22 50 x 25 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-22",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl22.jpg"
+      ],
+      "fingerprint": "sha256:be984f4857acc8c3f0bfb19e2675261dc539ccb1f7632e0172f637686dbc250a"
+    },
+    {
+      "id": "unit-nfl13-tr",
+      "label": "LinkedLED NFL13-TR 16 x 16 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-23",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl13-tr.jpg"
+      ],
+      "fingerprint": "sha256:20be4ce57360f73486ca9dccba1b5d9196bb7e653d51462e7f7f3d2bc97b721e"
+    },
+    {
+      "id": "unit-nfl29",
+      "label": "LinkedLED NFL29 6 x 6 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-23",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl29.jpg"
+      ],
+      "fingerprint": "sha256:6790e49ed0e94a10ba63d46cda3401760539860d7fb4d151f95b7a25b65c0d5e"
+    },
+    {
+      "id": "unit-nfl28",
+      "label": "LinkedLED NFL28 16 x 16 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-24",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl28.jpg"
+      ],
+      "fingerprint": "sha256:c9285e26882f0fa9b64badf6110a1885fb3ed6e109ebc42a5c349b84f906b1a0"
+    },
+    {
+      "id": "unit-nfl31",
+      "label": "LinkedLED NFL31 30 x 25 mm Silicone Neon Flex",
+      "source_locator": "线性照明方案集成商20250605(2).pptx#slide-24",
+      "assets": [
+        "deliverables/prepared-assets/lighting-2000/nfl31.jpg"
+      ],
+      "fingerprint": "sha256:46124d1bb936bd3eba6903e90454fad9215529236dc2f4502c62bdd49e803058"
+    },
+    {
+      "id": "unit-800165d",
+      "label": "LinkedLED Anodized Louver Architectural Linear Light 800165D",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-1-2",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p01-800165d.jpg"
+      ],
+      "fingerprint": "sha256:04dd413db5488efc74ad382cf538472f1354b43cecf874bea38c858903044824"
+    },
+    {
+      "id": "unit-809800",
+      "label": "LinkedLED Slim Micro Linear Facade Bar 809800",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-3-4",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p03-809800.jpg"
+      ],
+      "fingerprint": "sha256:2afa247991822110c9b91ec505d63f4b1c6767ab2aecbee35ef34bb1c353fef9"
+    },
+    {
+      "id": "unit-800d30c",
+      "label": "LinkedLED Diffused Opal Dome Linear Bar 800D30C",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-5-6",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p05-800d30c.jpg"
+      ],
+      "fingerprint": "sha256:0375c3327585ae1d7165fcc3e4ceb3b169d2df992aa2b277b0a9a2c8171633a9"
+    },
+    {
+      "id": "unit-802047",
+      "label": "LinkedLED Architectural Flat Linear Light 802047",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-7-8",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p07-802047.jpg"
+      ],
+      "fingerprint": "sha256:a257ed2364eda6632e3558060fe42627b4b0fa1e5d9b17add60f5ba79804cdc7"
+    },
+    {
+      "id": "unit-802845",
+      "label": "LinkedLED High-Profile Linear Facade Bar 802845",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-9-10",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p09-802845.jpg"
+      ],
+      "fingerprint": "sha256:8452c1fd63d5d3b523bdc4439fd975f4ed3047d8cbeeb5fbc6eac8a7aeb44019"
+    },
+    {
+      "id": "unit-803840",
+      "label": "LinkedLED Wide-Aperture Architectural Linear Bar 803840",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-11-12",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p11-803840.jpg"
+      ],
+      "fingerprint": "sha256:8f3073fcc0ee76078058adb63a18402a736b912e08eb2f2b81f345296f2fb33d"
+    },
+    {
+      "id": "unit-802735",
+      "label": "LinkedLED Asymmetric Glass-Top Linear Bar 802735",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-13-14",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p13-802735.jpg"
+      ],
+      "fingerprint": "sha256:da9cf38215cdaa3d76ae32f4e75555ef5f4398da296a009965361cdcc1324f2c"
+    },
+    {
+      "id": "unit-802739d",
+      "label": "LinkedLED Anti-Glare Deep-Baffle Linear Light 802739D",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-15-16",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p15-802739d.jpg"
+      ],
+      "fingerprint": "sha256:f3fa380132fa0e9a589f210f5a09e7e972f5c47e8bf2d8cf40b48ec13569f52e"
+    },
+    {
+      "id": "unit-802928",
+      "label": "LinkedLED Optical Lens Linear Grazer 802928",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-17-18",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p17-802928.jpg"
+      ],
+      "fingerprint": "sha256:3973ac2fc9929378f33a9e5386ad1c984ce678d7717880469be6b130de458a23"
+    },
+    {
+      "id": "unit-803142",
+      "label": "LinkedLED IP67 High-Output Linear Grazer 803142",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-19-20",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p19-803142.jpg"
+      ],
+      "fingerprint": "sha256:25e581ade2a8f9aeff97800428463b031574bd01bcb2956586fecbf33c9aa618"
+    },
+    {
+      "id": "unit-803623",
+      "label": "LinkedLED Architectural IP67 Wall Washer 803623",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-21-22",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p21-803623.jpg"
+      ],
+      "fingerprint": "sha256:00880cd6c294f1b619c7b6571067f1345c9a1c1b6931b12b4d9cb73e4ab39fa8"
+    },
+    {
+      "id": "unit-803825",
+      "label": "LinkedLED Compact Facade Wall Washer 803825",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-23-24",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p23-803825.jpg"
+      ],
+      "fingerprint": "sha256:899c6cc1c3b96822748e82ade62f546c0480f70c4e56dbe0a5ea922eb2cc2ece"
+    },
+    {
+      "id": "unit-804030",
+      "label": "LinkedLED High-Power Architectural Wall Washer 804030",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-25-26",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p25-804030.jpg"
+      ],
+      "fingerprint": "sha256:74ddc9393a4ada0975dbd2e2ec9e6f1faf03daaecf39a3e4d84ea5cd8a806da6"
+    },
+    {
+      "id": "unit-970130",
+      "label": "LinkedLED Stainless Inground Uplight 970130",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-27-28",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p27-970130.jpg"
+      ],
+      "fingerprint": "sha256:accbfc06472b4dfacedd020450646300b81435490ff267bc1c293aded2c2edaf"
+    },
+    {
+      "id": "unit-970100",
+      "label": "LinkedLED Medium Inground Uplight 970100",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-29-30",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p29-970100.jpg"
+      ],
+      "fingerprint": "sha256:cf2f7420258a4f1480519780d4f607ec7742667185509c61a4b7f3544bf578f6"
+    },
+    {
+      "id": "unit-950090",
+      "label": "LinkedLED Heavy-Duty Facade Inground Light 950090",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-31-32",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p31-950090.jpg"
+      ],
+      "fingerprint": "sha256:4c37a8d3c27c5c49c1035715107bbd65768aac8bca53a3add9da4828d28e272d"
+    },
+    {
+      "id": "unit-960670",
+      "label": "LinkedLED Mini Architectural Point Pixel 960670",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-33-34",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p33-960670.jpg"
+      ],
+      "fingerprint": "sha256:afe14b77178a3ed737f828a2d9850f708e3359cd4a70042796e144c5f86477e7"
+    },
+    {
+      "id": "unit-950115",
+      "label": "LinkedLED Square Architectural Floodlight 950115",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-35-36",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p35-950115.jpg"
+      ],
+      "fingerprint": "sha256:be0dc056cea4dbc32ed70917e91d00ed8e2f84c8b2674436bd9fa6199ec0933e"
+    },
+    {
+      "id": "unit-950180",
+      "label": "LinkedLED Round Architectural Spotlight 950180",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-37-38",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p37-950180.jpg"
+      ],
+      "fingerprint": "sha256:301061ccb9442439d2f6b4402dd0dc4cb2ef945475f092753a4741237b0075bc"
+    },
+    {
+      "id": "unit-4-0230",
+      "label": "LinkedLED IP68 Submersible Pool Light 4.0230",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-39-40",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p39-4.0230.jpg"
+      ],
+      "fingerprint": "sha256:16f86f50cd72bdc42006322375509d4a9a5837b2b1c7393634be8271610c8053"
+    },
+    {
+      "id": "unit-100600",
+      "label": "LinkedLED Landscape Faux-Stone Path Light 100600",
+      "source_locator": "鑫鸣图册 20261118V1.pdf#page-41-42",
+      "assets": [
+        "deliverables/prepared-assets/pdf-products/pdf-p41-100600.jpg"
+      ],
+      "fingerprint": "sha256:1d7ffbd9351624a0c4c3796018187aabaef755ef43de991f645afbd7b0daa1bb"
+    },
+    {
+      "id": "unit-glass-p04",
+      "label": "LinkedLED Smart Optoelectronic Glass P4 (with P5 Fineline Option)",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 4–5 (P4 & P5))",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p04.jpg"
+      ],
+      "fingerprint": "sha256:c560d6396e873f5d04b9090b8bd4ab047e53afa3703062f60dccf640802aa692"
+    },
+    {
+      "id": "unit-glass-p04-excl-1",
+      "label": "P5.jpg",
+      "source_locator": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\光电玻璃产品\\P5.jpg",
+      "assets": [
+        "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\光电玻璃产品\\P5.jpg"
+      ],
+      "fingerprint": "sha256:be0056ee3c674b976534a3beb9f01c5400c3cbcc3f0a05b2845e47795568e464"
+    },
+    {
+      "id": "unit-glass-p06",
+      "label": "LinkedLED Smart Optoelectronic Glass P6",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 6)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p06.jpg"
+      ],
+      "fingerprint": "sha256:33fe27c6e3ca43f7f0fe27bd985ccc451fe5cdec7b3afa24be7dc1b64e330002"
+    },
+    {
+      "id": "unit-glass-p08",
+      "label": "LinkedLED Smart Optoelectronic Glass P8",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 7)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p08.jpg"
+      ],
+      "fingerprint": "sha256:cef3430e6946337bacdbc1322b5539c92d47a14024810faacd6c90317903efc7"
+    },
+    {
+      "id": "unit-glass-p10",
+      "label": "LinkedLED Smart Optoelectronic Glass P10",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 8)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p10.jpg"
+      ],
+      "fingerprint": "sha256:a0408cb9592a228a43b00f8b5a6296aec6130b2f44236de2eda94d4e0d480d37"
+    },
+    {
+      "id": "unit-glass-p10-excl-1",
+      "label": "P10.jpg",
+      "source_locator": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\光电玻璃产品\\P10.jpg",
+      "assets": [
+        "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\光电玻璃产品\\P10.jpg"
+      ],
+      "fingerprint": "sha256:cb5d0a2f6aee1f4a185c88f90b9a6a3fc092b73729da02457107158063cf1c81"
+    },
+    {
+      "id": "unit-glass-p16",
+      "label": "LinkedLED Smart Optoelectronic Glass P16 (with P20 Option)",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 9–10 (P16 & P20))",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p16.jpg"
+      ],
+      "fingerprint": "sha256:884f063529e6194d23e25d6e4db74458483d1622a08be2053cc35ad668c7aca8"
+    },
+    {
+      "id": "unit-glass-p16-day",
+      "label": "glass-p16-day",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 9–10 (P16 & P20))",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p16-day.jpg"
+      ],
+      "fingerprint": "sha256:c8b2d5c4d6c3685ebc9bf79408edc3897e7ea6f0647b2e963d7de27225bc03ee"
+    },
+    {
+      "id": "unit-glass-p16-excl-1",
+      "label": "P20.jpg",
+      "source_locator": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\光电玻璃产品\\P20.jpg",
+      "assets": [
+        "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\光电玻璃产品\\P20.jpg"
+      ],
+      "fingerprint": "sha256:70e9ce62ff9af1a056c139db7b4da408a79793f24b372a063484657513bb954c"
+    },
+    {
+      "id": "unit-glass-p25",
+      "label": "LinkedLED Smart Optoelectronic Glass P25",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 11)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p25.jpg"
+      ],
+      "fingerprint": "sha256:69f08fc24d71ad1ccad27f95eb1abcf80f12e405934e7f53fc40ae9da44e800f"
+    },
+    {
+      "id": "unit-glass-p30",
+      "label": "LinkedLED Smart Optoelectronic Glass P30",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 12)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p30.jpg"
+      ],
+      "fingerprint": "sha256:a52d98a2a1bd1169a7c7f08aa01e8178638f80eb63ef21e3606a8c675e2480af"
+    },
+    {
+      "id": "unit-glass-p50",
+      "label": "LinkedLED Smart Optoelectronic Glass P50 (with P40 Option)",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 13–14 (P40 & P50))",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p50.jpg"
+      ],
+      "fingerprint": "sha256:148397cb20bd55718dc481c97bb864c4874f9f082b9324cd7a8804d88e158ac0"
+    },
+    {
+      "id": "unit-glass-facade-wide",
+      "label": "glass-facade-wide",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 13–14 (P40 & P50))",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-case-facade-wide.jpg"
+      ],
+      "fingerprint": "sha256:936d98f55df9ce244b69b57ad3221836fc27a2b3d3e48313374f462105476264"
+    },
+    {
+      "id": "unit-glass-p50-excl-1",
+      "label": "P40.jpg",
+      "source_locator": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\光电玻璃产品\\P40.jpg",
+      "assets": [
+        "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\光电玻璃产品\\P40.jpg"
+      ],
+      "fingerprint": "sha256:c741e276a0e0606686d727b726dfccdbe865f80150c0878167e5ab928445be0a"
+    },
+    {
+      "id": "unit-glass-p60",
+      "label": "LinkedLED Smart Optoelectronic Glass P60",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 15)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-p60.jpg"
+      ],
+      "fingerprint": "sha256:77c8fa8ece9338105be308f39df1ccbedbf590cfd2022b1709d9fbd91e639618"
+    },
+    {
+      "id": "unit-glass-static",
+      "label": "LinkedLED Static Etched & Sculptural Optoelectronic Glass",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 16)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-static-bund-balustrade.jpg"
+      ],
+      "fingerprint": "sha256:aa861ca9bed3d8d4561db59529ae127fc4787cda1dfcdae208fa1509e96fcd80"
+    },
+    {
+      "id": "unit-glass-static-wall",
+      "label": "glass-static-wall",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 16)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-static-sculptural-wall.jpg"
+      ],
+      "fingerprint": "sha256:79750319f9d06e89d25d28f573524df11cb07271ab7152878b65db8ec0a6b995"
+    },
+    {
+      "id": "unit-glass-static-etched",
+      "label": "glass-static-etched",
+      "source_locator": "光电玻璃产品介绍..pptx (Slide 16)",
+      "assets": [
+        "deliverables/prepared-assets/glass/glass-static-etched-panels.jpg"
+      ],
+      "fingerprint": "sha256:32f3d6e80438b35cd90cc6f21e290fc6352047693b98c21097924606bc772b64"
+    },
+    {
+      "id": "np-logo",
+      "label": "Official logo.png",
+      "source_locator": "root/logo.png",
+      "assets": [
+        "deliverables/prepared-assets/brand/logo.png"
+      ],
+      "fingerprint": "sha256:338e5e49e203de2c4a19e390492cc91731bb12c62cc9b98e1bc0af0725f17f62"
+    },
+    {
+      "id": "np-banner-1",
+      "label": "Banner 1",
+      "source_locator": "banner/1.jpg",
+      "assets": [
+        "deliverables/prepared-assets/banners/banner-01.jpg"
+      ],
+      "fingerprint": "sha256:2119a10afabc5e9d6e6a6831781bf10ecc08ddbdbaea92b4ff001c5fd2e5384c"
+    },
+    {
+      "id": "np-banner-2",
+      "label": "Banner 2",
+      "source_locator": "banner/2.jpg",
+      "assets": [
+        "deliverables/prepared-assets/banners/banner-02.jpg"
+      ],
+      "fingerprint": "sha256:d4bf8a8d7d24e9c2e65fd3f1edca22524b52f9b6cecb2af7e6217f722a22a858"
+    },
+    {
+      "id": "np-banner-3",
+      "label": "Banner 3",
+      "source_locator": "banner/3.jpg",
+      "assets": [
+        "deliverables/prepared-assets/banners/banner-03.jpg"
+      ],
+      "fingerprint": "sha256:15c214e0f67c074a7221c49e7fd33d0ae08a126e3a3e62508c6f0fd47e5e5386"
+    },
+    {
+      "id": "np-fac-1",
+      "label": "Building 6 Exterior Entrance",
+      "source_locator": "Excel embedded facility photo 1",
+      "assets": [
+        "deliverables/prepared-assets/facility/facility-01-building-exterior.png"
+      ],
+      "fingerprint": "sha256:0b6d8d674f2b08cd79f3c449620c1d9fc56096417800999f24199a93991b0bb5"
+    },
+    {
+      "id": "np-fac-2",
+      "label": "Silicone Extrusion Line",
+      "source_locator": "Excel embedded facility photo 2",
+      "assets": [
+        "deliverables/prepared-assets/facility/facility-02-extrusion-line.png"
+      ],
+      "fingerprint": "sha256:a0f4d411ba6596958eb451bd4537b5b99cc685c6fc1086099a2d1533c101ebaa"
+    },
+    {
+      "id": "np-fac-3",
+      "label": "Curing & Aging Racks",
+      "source_locator": "Excel embedded facility photo 3",
+      "assets": [
+        "deliverables/prepared-assets/facility/facility-03-curing-racks.png"
+      ],
+      "fingerprint": "sha256:cf3657265d91c17cd213b7a72124c374df7a8325ec8bad9e333730635c5d231c"
+    },
+    {
+      "id": "np-fac-4",
+      "label": "Material & Reel Warehouse",
+      "source_locator": "Excel embedded facility photo 4",
+      "assets": [
+        "deliverables/prepared-assets/facility/facility-04-warehouse.png"
+      ],
+      "fingerprint": "sha256:672479e2235d29aa8ce0129b4f0b8fe26756cf78a54869785741cce59f5ebad2"
+    },
+    {
+      "id": "np-fac-5",
+      "label": "Soldering & Assembly Line",
+      "source_locator": "Excel embedded facility photo 5",
+      "assets": [
+        "deliverables/prepared-assets/facility/facility-05-soldering-station.png"
+      ],
+      "fingerprint": "sha256:fbc6fae3d17ecbcc6d6e642d8afe941fc05681a51e8cbb7317040ecee2e808d9"
+    },
+    {
+      "id": "np-fac-6",
+      "label": "EVERFINE Integrating Sphere Lab",
+      "source_locator": "Excel embedded facility photo 6",
+      "assets": [
+        "deliverables/prepared-assets/facility/facility-06-integrating-sphere.png"
+      ],
+      "fingerprint": "sha256:e0b8d4c3edaeb80592833b04309f4328b8408843ba2fe62bb6a1422e9c691704"
+    },
+    {
+      "id": "np-fac-7",
+      "label": "SMT Placement Line",
+      "source_locator": "Excel embedded facility photo 7",
+      "assets": [
+        "deliverables/prepared-assets/facility/facility-07-smt-line.png"
+      ],
+      "fingerprint": "sha256:d0f295e920b87707276e8bf62e5b2b6257ef32f56ad7215c093c22e68ca14266"
+    },
+    {
+      "id": "np-fac-8",
+      "label": "LinkedLED Reception Lobby",
+      "source_locator": "Excel embedded facility photo 8",
+      "assets": [
+        "deliverables/prepared-assets/facility/facility-08-reception-lobby.png"
+      ],
+      "fingerprint": "sha256:982607d226e41a2560ec2c2d94f310367dff1bd04ef446a7504284158aeb4d8b"
+    }
+  ]
+}

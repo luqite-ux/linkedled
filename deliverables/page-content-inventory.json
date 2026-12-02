@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "scope": "new-site",
+  "identity": {
+    "taskId": "42505c28-eac6-4bab-af0b-a4970b40419f",
+    "siteId": "e9d79b6c-4491-49ed-a681-c2179b19b78c",
+    "tenantId": null
+  },
+  "scopeEvidence": {
+    "file": "deliverables/scope-inventory-evidence.txt",
+    "sha256": "5dca698d3065298141019066f647b83028ce1f9f7850b728ab573a3e96d124a1"
+  },
+  "routes": [
+    {
+      "route": "/",
+      "type": "home",
+      "published": true,
+      "states": [
+        "desktop_default",
+        "mobile_390"
+      ]
+    },
+    {
+      "route": "/products",
+      "type": "catalog",
+      "published": true,
+      "states": [
+        "desktop_default",
+        "mobile_390"
+      ]
+    },
+    {
+      "route": "/products/[slug]",
+      "type": "product",
+      "published": true,
+      "states": [
+        "desktop_default",
+        "mobile_390"
+      ]
+    },
+    {
+      "route": "/cases",
+      "type": "case",
+      "published": true,
+      "states": [
+        "desktop_default",
+        "mobile_390"
+      ]
+    },
+    {
+      "route": "/about",
+      "type": "about",
+      "published": true,
+      "states": [
+        "desktop_default",
+        "mobile_390"
+      ]
+    },
+    {
+      "route": "/news",
+      "type": "news",
+      "published": true,
+      "states": [
+        "desktop_default",
+        "mobile_390"
+      ]
+    },
+    {
+      "route": "/contact",
+      "type": "contact",
+      "published": true,
+      "states": [
+        "desktop_default",
+        "mobile_390"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-excel",
+      "locator": "企业资料&产品&FAQ问题收集表填写(5).xlsx"
+    },
+    {
+      "id": "src-pptx2",
+      "locator": "线性照明方案集成商20250605(2).pptx + 照明产品图_2000方图 (4)"
+    },
+    {
+      "id": "src-pdf",
+      "locator": "鑫鸣图册 20261118V1.pdf (42 pages)"
+    },
+    {
+      "id": "src-glass",
+      "locator": "光电玻璃产品介绍..pptx + 光电玻璃产品"
+    },
+    {
+      "id": "src-web",
+      "locator": "https://linkedled.com/?i=1"
+    }
+  ],
+  "factReview": {
+    "file": "deliverables/fact-review.json",
+    "sha256": "34fbd9a9dc0e7fbe6588a148a4534e91c0b63ec3025ab1d40421b620d259bc2f"
+  },
+  "channels": {
+    "links": [],
+    "email": null,
+    "review": {
+      "file": "deliverables/social-review.json",
+      "sha256": "2ce55692d70b7d7e97ba2e1a4b4322409ce87a42802599570d5b64ce86f31d27"
+    }
+  },
+  "faqItems": [
+    {
+      "id": "faq-01",
+      "question": "What specifications and models are available?",
+      "answer": "89 models across silicone neon, transparent strips, COB, bare SMD, rigid linear bars, outdoor luminaires, and Smart Optoelectronic Glass.",
+      "sourceIds": [
+        "src-excel"
+      ],
+      "sourceEvidence": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "Product catalogs: 58 lighting SKUs"
+      }
+    },
+    {
+      "id": "faq-02",
+      "question": "What is the minimum order quantity (MOQ)?",
+      "answer": "100 meters per standard LED strip model; project orders for architectural luminaires and optoelectronic glass confirmed per specification.",
+      "sourceIds": [
+        "src-excel"
+      ],
+      "sourceEvidence": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "What is the minimum order quantity (MOQ)? 100M."
+      }
+    },
+    {
+      "id": "faq-03",
+      "question": "What is the sample lead time?",
+      "answer": "Standard engineering sample requests dispatch within 7 days, with freight covered by the buyer.",
+      "sourceIds": [
+        "src-excel"
+      ],
+      "sourceEvidence": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "What is the sample lead time? Within 7 days."
+      }
+    },
+    {
+      "id": "faq-04",
+      "question": "What is the bulk production lead time?",
+      "answer": "Standard mass production lead time is 15 days backed by 50,000 meters/month extrusion capacity.",
+      "sourceIds": [
+        "src-excel"
+      ],
+      "sourceEvidence": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "Bulk production lead time? 15 days."
+      }
+    },
+    {
+      "id": "faq-05",
+      "question": "Do you support OEM/ODM and third-party inspection?",
+      "answer": "Yes. Both OEM/ODM customization and third-party pre-shipment quality inspection are supported.",
+      "sourceIds": [
+        "src-excel"
+      ],
+      "sourceEvidence": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "OEM/ODM supported. Third-party inspection supported."
+      }
+    }
+  ],
+  "sectionReview": {
+    "file": "deliverables/section-review.json",
+    "sha256": "f2a2f33f388ff921f34fe46ecc8f2a269d44da83f41bda6286d59168c9791635"
+  }
+}

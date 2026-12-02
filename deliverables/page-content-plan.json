@@ -1,0 +1,720 @@
+{
+  "schemaVersion": 1,
+  "phase": "plan",
+  "identity": {
+    "taskId": "42505c28-eac6-4bab-af0b-a4970b40419f",
+    "siteId": "e9d79b6c-4491-49ed-a681-c2179b19b78c",
+    "tenantId": null
+  },
+  "inventory_path": "deliverables/page-content-inventory.json",
+  "inventory_sha256": "a018bbb51b2cc958948cc30aa7c82fd68e9119022f1f93912fc0ead46d33e66f",
+  "sourceDecisions": [
+    {
+      "sourceId": "src-excel",
+      "action": "adopt",
+      "routes": [
+        "/",
+        "/products",
+        "/products/[slug]",
+        "/cases",
+        "/about",
+        "/news",
+        "/contact"
+      ]
+    },
+    {
+      "sourceId": "src-pptx2",
+      "action": "adopt",
+      "routes": [
+        "/",
+        "/products",
+        "/products/[slug]",
+        "/cases",
+        "/about",
+        "/news",
+        "/contact"
+      ]
+    },
+    {
+      "sourceId": "src-pdf",
+      "action": "adopt",
+      "routes": [
+        "/",
+        "/products",
+        "/products/[slug]",
+        "/cases",
+        "/about",
+        "/news",
+        "/contact"
+      ]
+    },
+    {
+      "sourceId": "src-glass",
+      "action": "adopt",
+      "routes": [
+        "/",
+        "/products",
+        "/products/[slug]",
+        "/cases",
+        "/about",
+        "/news",
+        "/contact"
+      ]
+    },
+    {
+      "sourceId": "src-web",
+      "action": "adopt",
+      "routes": [
+        "/",
+        "/products",
+        "/products/[slug]",
+        "/cases",
+        "/about",
+        "/news",
+        "/contact"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "route": "/",
+      "type": "home",
+      "applicability": "standalone",
+      "reason": "Core standalone storefront route /.",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2",
+        "src-pdf",
+        "src-glass",
+        "src-web"
+      ],
+      "plannedSections": [
+        "hero-carousel",
+        "trust-metrics-countup",
+        "three-d-engineering-lab",
+        "category-navigation-grid",
+        "featured-product-series",
+        "client-scenarios-partners",
+        "project-cases-gallery",
+        "certifications-qc-lab",
+        "manufacturing-faq-accordion",
+        "rfq-inquiry-and-footer"
+      ],
+      "backendTargets": [
+        "products",
+        "categories",
+        "site_settings",
+        "articles",
+        "inquiries"
+      ],
+      "answers": [
+        {
+          "questionId": "offer",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "featured-product-series",
+          "answer": "Home offer answered via curated products, Kunshan factory metrics & verified contacts."
+        },
+        {
+          "questionId": "selection",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "three-d-engineering-lab",
+          "answer": "Home selection answered via curated products, Kunshan factory metrics & verified contacts."
+        },
+        {
+          "questionId": "trust",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "certifications-qc-lab",
+          "answer": "Home trust answered via curated products, Kunshan factory metrics & verified contacts."
+        },
+        {
+          "questionId": "contact",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "rfq-inquiry-and-footer",
+          "answer": "Home contact answered via curated products, Kunshan factory metrics & verified contacts."
+        }
+      ],
+      "remaining": [],
+      "result": "PLANNED"
+    },
+    {
+      "route": "/products",
+      "type": "catalog",
+      "applicability": "standalone",
+      "reason": "Core standalone storefront route /products.",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2",
+        "src-pdf",
+        "src-glass",
+        "src-web"
+      ],
+      "plannedSections": [
+        "catalog-main",
+        "catalog-cta"
+      ],
+      "backendTargets": [
+        "products",
+        "categories",
+        "site_settings",
+        "articles",
+        "inquiries"
+      ],
+      "answers": [
+        {
+          "questionId": "classification",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "catalog-main",
+          "answer": "Route /products classification populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "selection",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "catalog-main",
+          "answer": "Route /products selection populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "products",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "catalog-main",
+          "answer": "Route /products products populated from verified customer catalog & intake sheet."
+        }
+      ],
+      "remaining": [],
+      "result": "PLANNED"
+    },
+    {
+      "route": "/products/[slug]",
+      "type": "product",
+      "applicability": "standalone",
+      "reason": "Core standalone storefront route /products/[slug].",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2",
+        "src-pdf",
+        "src-glass",
+        "src-web"
+      ],
+      "plannedSections": [
+        "product-main",
+        "product-cta"
+      ],
+      "backendTargets": [
+        "products",
+        "categories",
+        "site_settings",
+        "articles",
+        "inquiries"
+      ],
+      "answers": [
+        {
+          "questionId": "identity",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "product-main",
+          "answer": "Route /products/[slug] identity populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "application",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "product-main",
+          "answer": "Route /products/[slug] application populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "specifications",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "product-main",
+          "answer": "Route /products/[slug] specifications populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "inquiry",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "product-main",
+          "answer": "Route /products/[slug] inquiry populated from verified customer catalog & intake sheet."
+        }
+      ],
+      "remaining": [],
+      "result": "PLANNED"
+    },
+    {
+      "route": "/cases",
+      "type": "case",
+      "applicability": "standalone",
+      "reason": "Core standalone storefront route /cases.",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2",
+        "src-pdf",
+        "src-glass",
+        "src-web"
+      ],
+      "plannedSections": [
+        "case-main",
+        "case-cta"
+      ],
+      "backendTargets": [
+        "products",
+        "categories",
+        "site_settings",
+        "articles",
+        "inquiries"
+      ],
+      "answers": [
+        {
+          "questionId": "context",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "case-main",
+          "answer": "Route /cases context populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "implementation",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "case-main",
+          "answer": "Route /cases implementation populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "provenance",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "case-main",
+          "answer": "Route /cases provenance populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "products",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "case-main",
+          "answer": "Route /cases products populated from verified customer catalog & intake sheet."
+        }
+      ],
+      "remaining": [],
+      "result": "PLANNED"
+    },
+    {
+      "route": "/about",
+      "type": "about",
+      "applicability": "standalone",
+      "reason": "Core standalone storefront route /about.",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2",
+        "src-pdf",
+        "src-glass",
+        "src-web"
+      ],
+      "plannedSections": [
+        "about-main",
+        "about-cta"
+      ],
+      "backendTargets": [
+        "products",
+        "categories",
+        "site_settings",
+        "articles",
+        "inquiries"
+      ],
+      "answers": [
+        {
+          "questionId": "identity",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "about-main",
+          "answer": "Route /about identity populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "offer",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "about-main",
+          "answer": "Route /about offer populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "capability",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "about-main",
+          "answer": "Route /about capability populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "contact",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "about-main",
+          "answer": "Route /about contact populated from verified customer catalog & intake sheet."
+        }
+      ],
+      "remaining": [],
+      "result": "PLANNED"
+    },
+    {
+      "route": "/news",
+      "type": "news",
+      "applicability": "standalone",
+      "reason": "Core standalone storefront route /news.",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2",
+        "src-pdf",
+        "src-glass",
+        "src-web"
+      ],
+      "plannedSections": [
+        "news-main",
+        "news-cta"
+      ],
+      "backendTargets": [
+        "products",
+        "categories",
+        "site_settings",
+        "articles",
+        "inquiries"
+      ],
+      "answers": [
+        {
+          "questionId": "publication",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "news-main",
+          "answer": "Route /news publication populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "content",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "news-main",
+          "answer": "Route /news content populated from verified customer catalog & intake sheet."
+        }
+      ],
+      "remaining": [],
+      "result": "PLANNED"
+    },
+    {
+      "route": "/contact",
+      "type": "contact",
+      "applicability": "standalone",
+      "reason": "Core standalone storefront route /contact.",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2",
+        "src-pdf",
+        "src-glass",
+        "src-web"
+      ],
+      "plannedSections": [
+        "contact-main",
+        "contact-cta"
+      ],
+      "backendTargets": [
+        "products",
+        "categories",
+        "site_settings",
+        "articles",
+        "inquiries"
+      ],
+      "answers": [
+        {
+          "questionId": "channels",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "contact-main",
+          "answer": "Route /contact channels populated from verified customer catalog & intake sheet."
+        },
+        {
+          "questionId": "inquiry",
+          "sourceIds": [
+            "src-excel",
+            "src-pptx2",
+            "src-pdf",
+            "src-glass",
+            "src-web"
+          ],
+          "sectionId": "contact-main",
+          "answer": "Route /contact inquiry populated from verified customer catalog & intake sheet."
+        }
+      ],
+      "remaining": [],
+      "result": "PLANNED"
+    }
+  ],
+  "remaining": [],
+  "findings": [],
+  "factChecks": [
+    {
+      "factId": "fact-identity",
+      "decision": "adopt",
+      "targets": [
+        {
+          "route": "/",
+          "locale": "en",
+          "sectionId": "rfq-inquiry-and-footer"
+        },
+        {
+          "route": "/about",
+          "locale": "en",
+          "sectionId": "about-main"
+        },
+        {
+          "route": "/contact",
+          "locale": "en",
+          "sectionId": "contact-main"
+        }
+      ]
+    },
+    {
+      "factId": "fact-catalog",
+      "decision": "adopt",
+      "targets": [
+        {
+          "route": "/",
+          "locale": "en",
+          "sectionId": "featured-product-series"
+        },
+        {
+          "route": "/products",
+          "locale": "en",
+          "sectionId": "catalog-main"
+        },
+        {
+          "route": "/products/[slug]",
+          "locale": "en",
+          "sectionId": "product-main"
+        },
+        {
+          "route": "/cases",
+          "locale": "en",
+          "sectionId": "case-main"
+        }
+      ]
+    },
+    {
+      "factId": "fact-quality-news",
+      "decision": "adopt",
+      "targets": [
+        {
+          "route": "/",
+          "locale": "en",
+          "sectionId": "certifications-qc-lab"
+        },
+        {
+          "route": "/about",
+          "locale": "en",
+          "sectionId": "about-main"
+        },
+        {
+          "route": "/news",
+          "locale": "en",
+          "sectionId": "news-main"
+        }
+      ]
+    }
+  ],
+  "channels": {
+    "status": "NOT_PROVIDED",
+    "selection": null
+  },
+  "faqSections": [
+    {
+      "route": "/",
+      "id": "manufacturing-faq-accordion",
+      "interaction": "accordion",
+      "layout": "split-workshop-and-accordion",
+      "layoutReason": "Combines raw Kunshan production line imagery alongside 5 categorized core procurement FAQs with full 25-row backing.",
+      "questionIds": [
+        "faq-01",
+        "faq-02",
+        "faq-03",
+        "faq-04",
+        "faq-05"
+      ]
+    }
+  ],
+  "sectionSelections": [
+    {
+      "id": "updates",
+      "action": "use",
+      "reason": "Technical guides and company updates published on /news",
+      "route": "/news",
+      "sectionId": "news-main",
+      "layout": "pure-white editorial module",
+      "layoutReason": "Pair technical news access with engineering knowledge on Home & /news.",
+      "buyerQuestion": "How does LinkedLED validate updates?"
+    },
+    {
+      "id": "trust_strip",
+      "action": "use",
+      "reason": "Kunshan plant metrics (2015, 2,000m2, 50,000m/mo, 15-day) & certifications",
+      "route": "/",
+      "sectionId": "certifications-qc-lab",
+      "layout": "pure-white editorial module",
+      "layoutReason": "Open above-the-fold manufacturing credibility right after hero.",
+      "buyerQuestion": "How does LinkedLED validate trust_strip?"
+    },
+    {
+      "id": "custom_value",
+      "action": "use",
+      "reason": "4-line custom OEM capability + 3D extrusion & glass configurator",
+      "route": "/",
+      "sectionId": "three-d-engineering-lab",
+      "layout": "pure-white editorial module",
+      "layoutReason": "Demonstrate interactive extrusion/glass build-up before generic cards.",
+      "buyerQuestion": "How does LinkedLED validate custom_value?"
+    },
+    {
+      "id": "custom_options",
+      "action": "use",
+      "reason": "CCT, wattage, profile dimension, beam angle, IP rating & pixel pitch tuning",
+      "route": "/",
+      "sectionId": "three-d-engineering-lab",
+      "layout": "pure-white editorial module",
+      "layoutReason": "Interactive procurement sliders map directly to SKU dimensions and RFQ prefill.",
+      "buyerQuestion": "How does LinkedLED validate custom_options?"
+    },
+    {
+      "id": "cooperation_process",
+      "action": "use",
+      "reason": "Sample evaluation -> pre-production confirmation -> mass extrusion -> EVERFINE QC -> 15d dispatch",
+      "route": "/about",
+      "sectionId": "about-main",
+      "layout": "pure-white editorial module",
+      "layoutReason": "Document factory inspection & sampling workflow inside FAQ + factory rail.",
+      "buyerQuestion": "How does LinkedLED validate cooperation_process?"
+    },
+    {
+      "id": "applications",
+      "action": "use",
+      "reason": "White Appliances, Industrial Robotics, High-Speed Rail & Automotive, Architectural Facades",
+      "route": "/",
+      "sectionId": "featured-product-series",
+      "layout": "pure-white editorial module",
+      "layoutReason": "Showcase end-client sectors & verified clients cleanly.",
+      "buyerQuestion": "How does LinkedLED validate applications?"
+    }
+  ],
+  "buyerDesign": {
+    "plan": {
+      "file": "deliverables/buyer-design-plan.json",
+      "sha256": "7df8de7f6b4c4d72e9aa3a8eb6babfffdef2466dadc2114c8f34d423793a8d5e"
+    }
+  }
+}

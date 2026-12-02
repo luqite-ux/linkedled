@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "templateFamily": "industrial-materials",
+  "navigation": [
+    {
+      "label": "Home",
+      "route": "/",
+      "level": 1,
+      "source": "Standard B2B IA",
+      "referencePeer": "led-linear.com"
+    },
+    {
+      "label": "Products",
+      "route": "/products",
+      "level": 1,
+      "source": "58 Linear SKUs + 21 PDF Luminaires + 10 Glass Series",
+      "referencePeer": "led-linear.com"
+    },
+    {
+      "label": "Cases",
+      "route": "/cases",
+      "level": 1,
+      "source": "Optoelectronic Glass Facades + Industrial Scenarios",
+      "referencePeer": "architecturalmediaglass.com"
+    },
+    {
+      "label": "About",
+      "route": "/about",
+      "level": 1,
+      "source": "Kunshan Factory, Lab, Quality Standards & Certifications",
+      "referencePeer": "flexfireleds.com"
+    },
+    {
+      "label": "News",
+      "route": "/news",
+      "level": 1,
+      "source": "Technical Guides & Company Updates",
+      "referencePeer": "led-linear.com"
+    },
+    {
+      "label": "Contact",
+      "route": "/contact",
+      "level": 1,
+      "source": "Weijing Rd No. 38 + Dedicated CAPTCHA RFQ",
+      "referencePeer": "thomsaglass.com"
+    }
+  ],
+  "productTaxonomy": [
+    {
+      "customerProduct": "LED Silicone Neon Flex",
+      "category": "silicone-neon-flex",
+      "route": "/products?category=silicone-neon-flex",
+      "source": "霓虹灯带系列"
+    },
+    {
+      "customerProduct": "Transparent Silicone LED Strips",
+      "category": "transparent-silicone-strips",
+      "route": "/products?category=transparent-silicone-strips",
+      "source": "硅胶柔性灯带系列"
+    },
+    {
+      "customerProduct": "Flexible Silicone Wall Washers",
+      "category": "flexible-wall-washers",
+      "route": "/products?category=flexible-wall-washers",
+      "source": "柔性洗墙灯系列"
+    },
+    {
+      "customerProduct": "High-Density COB LED Strips",
+      "category": "cob-led-strips",
+      "route": "/products?category=cob-led-strips",
+      "source": "COB灯带系列"
+    },
+    {
+      "customerProduct": "Flexible Bare LED Strips",
+      "category": "bare-smd-strips",
+      "route": "/products?category=bare-smd-strips",
+      "source": "软灯带系列"
+    },
+    {
+      "customerProduct": "Extruded Silicone Linear Profiles",
+      "category": "silicone-linear-profiles",
+      "route": "/products?category=silicone-linear-profiles",
+      "source": "硅胶线性灯系列"
+    },
+    {
+      "customerProduct": "Architectural Linear Luminaires",
+      "category": "architectural-linear-bars",
+      "route": "/products?category=architectural-linear-bars",
+      "source": "户外线条灯系列"
+    },
+    {
+      "customerProduct": "Outdoor Wall Washers, Inground & Flood Luminaires",
+      "category": "outdoor-architectural-luminaires",
+      "route": "/products?category=outdoor-architectural-luminaires",
+      "source": "户外洗墙与景观亮化灯具"
+    },
+    {
+      "customerProduct": "Smart & Static Optoelectronic Glass",
+      "category": "optoelectronic-glass",
+      "route": "/products?category=optoelectronic-glass",
+      "source": "智能与静态光电玻璃"
+    }
+  ],
+  "homepageSections": [
+    {
+      "sectionId": "hero-carousel",
+      "type": "hero",
+      "informationGain": "Immediate 3-slide visual showcase pairing LinkedLED customer banners with verified per-slide contrast placement.",
+      "purpose": "Present LinkedLED's core linear LED manufacturing, Kunshan production floor, and optoelectronic glass portfolio above the fold.",
+      "factSource": "banner/1.jpg..3.jpg + Excel 企业资料",
+      "contentType": "Negative-space adaptive 3-slide carousel",
+      "desktopStrategy": "3840x1600 wide aspect ratio carousel with Left white ink on Slides 1 & 3, Right dark ink on Slide 2",
+      "mobile390Strategy": "Top clean 2.4:1 full-bleed banner visual followed immediately below by crisp pure-white card copy block & CTAs",
+      "componentDecision": "Custom React + Tailwind accessible carousel",
+      "referencePeers": [
+        "led-linear.com",
+        "thomsaglass.com"
+      ]
+    },
+    {
+      "sectionId": "trust-metrics-countup",
+      "type": "kpi-strip",
+      "informationGain": "Quantifies verified Kunshan factory age, workshop floor area, monthly strip extrusion capacity, and 15-day lead time.",
+      "purpose": "Anchor overseas B2B buyer confidence with verified manufacturing capacity metrics from Excel.",
+      "factSource": "Excel 企业资料 + Business License (USCC 91320583330887732F)",
+      "contentType": "4-column crisp editorial metric row on pure #ffffff canvas",
+      "desktopStrategy": "4 balanced hairline-bordered metric columns animated on view via react-bits:count-up",
+      "mobile390Strategy": "2x2 responsive metric grid with instant reduced-motion fallback",
+      "componentDecision": "anli_library: react-bits:count-up",
+      "referencePeers": [
+        "flexfireleds.com"
+      ]
+    },
+    {
+      "sectionId": "three-d-engineering-lab",
+      "type": "interactive-3d",
+      "informationGain": "Pure procedural Three.js live cross-section & process configurator driving geometry, optical beam emission, and RFQ prefill.",
+      "purpose": "Implement Hybpack-style business-bound Three.js interaction showing 4-step Silicone Extrusion vs Laminated Optoelectronic Glass structure with real procurement controls.",
+      "factSource": "PPTX2 NFL/TFL/FWW specs + PPTX1 P4-P60 glass lamination structure + Excel 2 auto extrusion lines",
+      "contentType": "Pure procedural Three.js WebGL lab + dual parameter controls + Quote prefill button",
+      "desktopStrategy": "Split light-studio #ffffff Three.js canvas feathered with CSS radial mask-image + 4-step process bar + Model/Pitch & CCT selectors on right",
+      "mobile390Strategy": "Compact 340px feathered WebGL viewport atop full-width parameter controls & static SVG engineering fallback",
+      "componentDecision": "Custom pure procedural Three.js component + WebGL/reduced-motion fallback",
+      "referencePeers": [
+        "architecturalmediaglass.com",
+        "flexfireleds.com"
+      ]
+    },
+    {
+      "sectionId": "category-navigation-grid",
+      "type": "categories",
+      "informationGain": "Direct access to all 9 structured lighting & glass families across 89 curated models.",
+      "purpose": "Let lighting specifiers and OEM buyers jump cleanly into Silicone Neon, Transparent Strips, Wall Washers, COB, Bare, Profiles, Outdoor Luminaires, or Optoelectronic Glass.",
+      "factSource": "catalog-master-89.json (9 categories)",
+      "contentType": "Clean pure #ffffff bordered 3x3 editorial category grid with live SKU counts",
+      "desktopStrategy": "3-column pure #ffffff hairline cards with 1:1 white-padded thumbnails",
+      "mobile390Strategy": "Single-column or clean 2-column stacked cards with 0 overflow",
+      "componentDecision": "Custom React category grid",
+      "referencePeers": [
+        "led-linear.com",
+        "flexfireleds.com"
+      ]
+    },
+    {
+      "sectionId": "featured-product-series",
+      "type": "products-showcase",
+      "informationGain": "Curated cross-section of top SKUs with verified W/m, IP65/IP67/IP68, lumen/transparency, and dimension tags.",
+      "purpose": "Showcase depth across all 3 business pillars (Flex Silicone, Rigid Luminaires, Smart Glass) using 1:1 uniform aspect framing.",
+      "factSource": "PPTX2 slides 7-41, PDF pages 1-42, PPTX1 slides 4-16",
+      "contentType": "Interactive category-tabbed product cards with full-bleed white 1:1 product imagery",
+      "desktopStrategy": "Filter tabs + 4-column uniform equal-height pure #ffffff cards with Quick Inquiry trigger",
+      "mobile390Strategy": "Horizontal pill filter bar + stacked 1-column cards with exact 1:1 images",
+      "componentDecision": "Custom filterable product catalog preview",
+      "referencePeers": [
+        "flexfireleds.com",
+        "led-linear.com"
+      ]
+    },
+    {
+      "sectionId": "client-scenarios-partners",
+      "type": "applications-and-partners",
+      "informationGain": "Documents real verified domestic end-clients (Mitsubishi Elevator, Konka Electric, Changzhou Xingyu) and OEM/ODM export applications.",
+      "purpose": "Demonstrate proven production across White Appliances, Industrial Robotics, High-Speed Rail & Automotive, and Architectural Facades.",
+      "factSource": "Excel 公司/工厂简介 + PPTX2 Slide 2",
+      "contentType": "Structured industry sector cards + verified OEM partner strip",
+      "desktopStrategy": "4-sector engineering scenario cards paired with clean typographic OEM partner badge bar (no fabricated logos)",
+      "mobile390Strategy": "Stacked scenario accordion/cards with clear verified client names",
+      "componentDecision": "Custom scenario & verified partner section",
+      "referencePeers": [
+        "led-linear.com",
+        "thomsaglass.com"
+      ]
+    },
+    {
+      "sectionId": "project-cases-gallery",
+      "type": "cases",
+      "informationGain": "Real architectural glass facades, illuminated pavilions, Riverfront balustrades, and retail installations.",
+      "purpose": "Fulfill dedicated Cases module requirement using curated watermark-free project photographs.",
+      "factSource": "光电玻璃产品 P4, P8, P10(2), P16(2), P25, P50, P60 + PPTX1 image21-22",
+      "contentType": "Clean architectural installation case grid linking to /cases",
+      "desktopStrategy": "Editorial 3-column architectural case showcase with project environment specs (pitch/transmittance/IP)",
+      "mobile390Strategy": "Full-bleed 16:10 case cards with clean below-image captions",
+      "componentDecision": "Custom architectural cases module",
+      "referencePeers": [
+        "architecturalmediaglass.com",
+        "thomsaglass.com"
+      ]
+    },
+    {
+      "sectionId": "certifications-qc-lab",
+      "type": "certifications",
+      "informationGain": "Displays every single claimed quality system and product standard individually alongside EVERFINE optical testing proof.",
+      "purpose": "Present ISO 9001:2015, IATF 16949, IPMS GB/T 29490, High-Tech Enterprise, CE, RoHS, and cUL/UL individually without fabricating certificate scans, paired with Kunshan photometry lab visuals.",
+      "factSource": "Excel 企业资料 + PPTX2 Slide 2 + Excel 08_image7.png (EVERFINE sphere)",
+      "contentType": "7 individual crisp standard & qualification cards + EVERFINE integrating sphere lab showcase",
+      "desktopStrategy": "Asymmetric 7-card compliance matrix alongside EVERFINE 2m sphere photometry card + verification note",
+      "mobile390Strategy": "Compact 1-column individual certification cards + full-width photometry lab photo",
+      "componentDecision": "Custom React individual certification cards + IntersectionObserver reveal",
+      "referencePeers": [
+        "flexfireleds.com",
+        "thomsaglass.com"
+      ]
+    },
+    {
+      "sectionId": "manufacturing-faq-accordion",
+      "type": "manufacturing-and-faq",
+      "informationGain": "Combines raw Kunshan workshop photos (Extrusion, SMT, Curing, Warehouse) with 25 verified procurement FAQs (zero warranty claims).",
+      "purpose": "Answer B2B MOQ (100m), sample lead time (7d), bulk production lead time (15d), third-party inspection, and customization workflows.",
+      "factSource": "Excel FAQ问题 (25 safe rows) + Excel 02, 04..10 facility photos",
+      "contentType": "Workshop facility photo rail + categorized accessible FAQ accordion",
+      "desktopStrategy": "2-column split: Workshop gallery left / Sticky FAQ accordion right",
+      "mobile390Strategy": "Workshop horizontal strip + stacked FAQ accordion",
+      "componentDecision": "Custom accessible FAQ accordion",
+      "referencePeers": [
+        "flexfireleds.com"
+      ]
+    },
+    {
+      "sectionId": "rfq-inquiry-and-footer",
+      "type": "contact-rfq",
+      "informationGain": "Direct #quote conversion endpoint accepting prefilled parameters from Three.js configurator and PDPs with dedicated captchaScope.",
+      "purpose": "Capture qualified B2B project RFQs securely and anchor official legal copyright & Kunshan headquarters details.",
+      "factSource": "Excel 企业资料 (+86 13817689826, No. 38 Weijing Road)",
+      "contentType": "Prefillable RFQ inquiry form + 4-digit server-verified image CAPTCHA",
+      "desktopStrategy": "Split contact matrix left / crisp bordered RFQ form with visible 4-digit image CAPTCHA right",
+      "mobile390Strategy": "Single-column stacked contact summary + form with 44px touch inputs",
+      "componentDecision": "Custom RFQ component + server HMAC CAPTCHA endpoint",
+      "referencePeers": [
+        "thomsaglass.com",
+        "architecturalmediaglass.com"
+      ]
+    }
+  ]
+}

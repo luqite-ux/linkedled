@@ -1,0 +1,43 @@
+{
+  "key": "led-linear-home",
+  "requestedUrl": "https://www.led-linear.com/",
+  "checkedAt": "2026-12-02T21:45:09.531219+00:00",
+  "status": 200,
+  "finalUrl": "https://www.led-linear.com/",
+  "title": "LED Linear™",
+  "dom": {
+    "bg": "rgb(51, 51, 51)",
+    "h1": "THIS WEBSEITE USES COOKIES",
+    "h2s": [
+      "About us",
+      "Company",
+      "Products",
+      "New Products",
+      "Outdoor Luminaires",
+      "Flexible light lines",
+      "Rigid light lines",
+      "In-ground",
+      "Grazer",
+      "Under water",
+      "Indoor Luminaires",
+      "Allrounder",
+      "General lighting & task lighting",
+      "In-ground"
+    ],
+    "navLinks": [
+      {
+        "text": "FLANNELS FLAGSHIP STORE",
+        "href": "/gallery/flannels-flagship-store"
+      }
+    ],
+    "imgs": 134,
+    "canvas": 0,
+    "fonts": [
+      "\"Roboto Condensed\", sans-serif",
+      "Cholla, sans-serif"
+    ],
+    "textLen": 8879
+  },
+  "screenshotPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\blueprint-evidence\\led-linear-home.png",
+  "screenshotSha256": "d7526c1edced26c6a202a6b273640608915834ca00b8613aa049a7df1575f9c7"
+}

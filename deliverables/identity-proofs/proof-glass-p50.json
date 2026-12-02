@@ -1,0 +1,10 @@
+{
+  "unit_ids": [
+    "unit-glass-p50",
+    "unit-glass-facade-wide",
+    "unit-glass-p50-excl-1"
+  ],
+  "source_locator": "光电玻璃产品介绍..pptx (Slide 13–14 (P40 & P50))",
+  "basis": "source_variant_table",
+  "observation": "Primary SKU unit unit-glass-p50 covering LinkedLED Smart Optoelectronic Glass P50 (with P40 Option). Twilight facade wide frame extracted from PPTX1 image18 matching P50.jpg. Excluded P40 photo carrying 山东健康 signage overlay; P40 pitch datasheet is integrated under P40/P50 series."
+}

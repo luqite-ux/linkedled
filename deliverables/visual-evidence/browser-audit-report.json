@@ -1,0 +1,365 @@
+{
+  "baseUrl": "http://127.0.0.1:3842",
+  "routes": [
+    {
+      "route": "/",
+      "viewport": "desktop_1440",
+      "overflowPx": 0,
+      "imgCount": 31,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/products",
+      "viewport": "desktop_1440",
+      "overflowPx": 0,
+      "imgCount": 91,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": [
+        "http://127.0.0.1:3842/contact?_rsc=tXyZJ52UQVBCVsD3 (net::ERR_ABORTED)"
+      ]
+    },
+    {
+      "route": "/products/nfl13",
+      "viewport": "desktop_1440",
+      "overflowPx": 0,
+      "imgCount": 4,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/products/glass-p10",
+      "viewport": "desktop_1440",
+      "overflowPx": 0,
+      "imgCount": 4,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/cases",
+      "viewport": "desktop_1440",
+      "overflowPx": 0,
+      "imgCount": 18,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/about",
+      "viewport": "desktop_1440",
+      "overflowPx": 0,
+      "imgCount": 8,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/news",
+      "viewport": "desktop_1440",
+      "overflowPx": 0,
+      "imgCount": 2,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "desktop_1440",
+      "overflowPx": 0,
+      "imgCount": 3,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/",
+      "viewport": "mobile_390",
+      "overflowPx": 0,
+      "imgCount": 31,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/products",
+      "viewport": "mobile_390",
+      "overflowPx": 0,
+      "imgCount": 91,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": [
+        "https://www.google-analytics.com/g/collect?v=2&tid=G-WFD1WGML9D&gtm=45je6c11v9261119323za208zd9261119323xf1&_p=1796252004189&gcd=13l3l3l3l1l1&npa=0&dma=0&cid=794340572.1796252007&frm=0&ngs=1&pscdl=noapi&rcb=5&sr=390x844&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119404697~120213116~120385422~123785233~124324575~124324583&sid=1796252007&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2F&dt=LinkedLED%20%7C%20LED%20Silicone%20Neon%20%26%20Smart%20Optoelectronic%20Glass%20OEM%20Manufacturer&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=4312 (net::ERR_ABORTED)"
+      ]
+    },
+    {
+      "route": "/products/nfl13",
+      "viewport": "mobile_390",
+      "overflowPx": 0,
+      "imgCount": 4,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/cases",
+      "viewport": "mobile_390",
+      "overflowPx": 0,
+      "imgCount": 18,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/about",
+      "viewport": "mobile_390",
+      "overflowPx": 0,
+      "imgCount": 8,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/news",
+      "viewport": "mobile_390",
+      "overflowPx": 0,
+      "imgCount": 2,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    },
+    {
+      "route": "/contact",
+      "viewport": "mobile_390",
+      "overflowPx": 0,
+      "imgCount": 3,
+      "brokenImgs": [],
+      "wrappedNav": [],
+      "bodyBg": "rgb(255, 255, 255)",
+      "cjkHits": [],
+      "warrantyHits": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedReqs": []
+    }
+  ],
+  "motionLifecycle": {
+    "totalRevealSections": 9,
+    "belowFoldStillPendingAfter16sIdle": 8,
+    "remainingHiddenAfterScroll": 0,
+    "beforeScrollSample": [
+      {
+        "idx": 0,
+        "id": null,
+        "top": 666,
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 1,
+        "id": "three-lab",
+        "top": 957,
+        "state": "pending",
+        "opacity": "0"
+      },
+      {
+        "idx": 2,
+        "id": null,
+        "top": 2050,
+        "state": "pending",
+        "opacity": "0"
+      },
+      {
+        "idx": 3,
+        "id": null,
+        "top": 2831,
+        "state": "pending",
+        "opacity": "0"
+      },
+      {
+        "idx": 4,
+        "id": null,
+        "top": 4434,
+        "state": "pending",
+        "opacity": "0"
+      },
+      {
+        "idx": 5,
+        "id": null,
+        "top": 5358,
+        "state": "pending",
+        "opacity": "0"
+      },
+      {
+        "idx": 6,
+        "id": null,
+        "top": 6200,
+        "state": "pending",
+        "opacity": "0"
+      },
+      {
+        "idx": 7,
+        "id": null,
+        "top": 7210,
+        "state": "pending",
+        "opacity": "0"
+      },
+      {
+        "idx": 8,
+        "id": "quote",
+        "top": 9020,
+        "state": "pending",
+        "opacity": "0"
+      }
+    ],
+    "afterScrollSample": [
+      {
+        "idx": 0,
+        "id": null,
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 1,
+        "id": "three-lab",
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 2,
+        "id": null,
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 3,
+        "id": null,
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 4,
+        "id": null,
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 5,
+        "id": null,
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 6,
+        "id": null,
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 7,
+        "id": null,
+        "state": "revealed",
+        "opacity": "1"
+      },
+      {
+        "idx": 8,
+        "id": "quote",
+        "state": "revealed",
+        "opacity": "1"
+      }
+    ]
+  },
+  "threeJs": {
+    "canvasMounted": true,
+    "canvasBox": {
+      "x": 153,
+      "y": 461.875,
+      "width": 648,
+      "height": 410
+    },
+    "prefilledRfqText": "Optoelectronic Glass P25 Facade (Pitch 25mm, 98% Transparency, 4,000 nits) · Spectrum: RGB Pixel",
+    "prefillContainsGlassP25RGB": true,
+    "webglFallbackVisible": true,
+    "reducedMotionAllSectionsVisible": true,
+    "reducedMotionLabFallbackVisible": true
+  },
+  "catalogAndCaptcha": {
+    "productsTotalSeen": 89,
+    "filterToLinearBarMatches": true,
+    "search802845CardCount": 1,
+    "contactCaptchaLoaded": true
+  }
+}

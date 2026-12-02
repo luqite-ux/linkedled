@@ -1,0 +1,38 @@
+{
+  "key": "led-linear-products",
+  "requestedUrl": "https://www.led-linear.com/products",
+  "checkedAt": "2026-12-02T21:45:23.450911+00:00",
+  "status": 200,
+  "finalUrl": "https://www.led-linear.com/products-a-z",
+  "title": "Products A-Z: LED Linear™",
+  "dom": {
+    "bg": "rgb(51, 51, 51)",
+    "h1": "LED LINEAR™ PRODUCTS A-Z",
+    "h2s": [
+      "About us",
+      "Company",
+      "Products",
+      "New Products",
+      "Outdoor Luminaires",
+      "Flexible light lines",
+      "Rigid light lines",
+      "In-ground",
+      "Grazer",
+      "Under water",
+      "Indoor Luminaires",
+      "Allrounder",
+      "General lighting & task lighting",
+      "In-ground"
+    ],
+    "navLinks": [],
+    "imgs": 105,
+    "canvas": 0,
+    "fonts": [
+      "\"Roboto Condensed\", sans-serif",
+      "Cholla, sans-serif"
+    ],
+    "textLen": 3751
+  },
+  "screenshotPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\blueprint-evidence\\led-linear-products.png",
+  "screenshotSha256": "88bf158b77960391e851d229de692fa6ad5b2e968e3b7c60cda25f278f7b2a21"
+}

@@ -1,0 +1,54 @@
+{
+  "context": {
+    "projectId": "project-6872bf15-ef43-4846-85ff-86f04d03256d",
+    "runId": "run-277a6625-e8ff-4a94-89ee-1fb9b3d4ae2f",
+    "purpose": "build"
+  },
+  "localRequestId": "query-54d09305-193a-4440-a26b-dcfedfbcf1fe",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "10",
+    "query": "LED silicone neon strip linear lighting optoelectronic glass"
+  },
+  "at": "2026-12-02T21:40:18.217Z",
+  "status": 200,
+  "response": {
+    "total": 0,
+    "limit": 10,
+    "items": [],
+    "meta": {
+      "searchVersion": "fuzzy-v2",
+      "normalizedIndustry": null,
+      "normalizedRegion": null,
+      "normalizedSort": "relevance",
+      "concepts": [
+        "lighting",
+        "led",
+        "silicone",
+        "neon",
+        "strip",
+        "linear",
+        "optoelectronic",
+        "glass"
+      ],
+      "rawTerms": [
+        "led",
+        "silicone",
+        "neon",
+        "strip",
+        "linear",
+        "optoelectronic",
+        "glass"
+      ],
+      "ignoredGenericTerms": true,
+      "matchDetails": [],
+      "experimental": true,
+      "requestId": "query-54d09305-193a-4440-a26b-dcfedfbcf1fe",
+      "traceStatus": "recorded",
+      "responseHash": "dd0d61360f56de5b4645c6c9463e8a940a59de45f3661a7eedb73ca1bea60544",
+      "contextStatus": "linked",
+      "transport": "mcp"
+    }
+  }
+}

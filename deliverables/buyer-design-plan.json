@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "taskId": "42505c28-eac6-4bab-af0b-a4970b40419f",
+    "siteId": "e9d79b6c-4491-49ed-a681-c2179b19b78c",
+    "tenantId": null
+  },
+  "business": {
+    "offer": "Architectural Linear LED, Silicone Neon & Smart Optoelectronic Glass OEM/ODM manufacturing",
+    "role": "Direct Kunshan factory & engineering integrator since 2015",
+    "sourceIds": [
+      "src-excel",
+      "src-pptx2",
+      "src-pdf",
+      "src-glass",
+      "src-web"
+    ]
+  },
+  "buyers": [
+    {
+      "id": "buyer-lighting",
+      "role": "Architectural & Industrial Lighting Specifier",
+      "basis": "supported",
+      "reason": "Excel & PPTX2 target architectural facade, appliance & rail buyers.",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2"
+      ]
+    },
+    {
+      "id": "buyer-facade",
+      "role": "Curtain-Wall & Commercial Glass Contractor",
+      "basis": "supported",
+      "reason": "PPTX1 specifies P4-P60 outdoor curtain-wall installations.",
+      "sourceIds": [
+        "src-glass"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-capacity",
+      "statement": "50,000 meters/month silicone extrusion throughput with 15-day standard bulk dispatch.",
+      "sourceIds": [
+        "src-excel"
+      ],
+      "proof": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "50,000m/mo, 15d lead time"
+      }
+    },
+    {
+      "id": "claim-catalog",
+      "statement": "89 verified lighting & optoelectronic glass products spanning IP20 to IP68 ratings.",
+      "sourceIds": [
+        "src-pptx2",
+        "src-pdf",
+        "src-glass"
+      ],
+      "proof": {
+        "file": "deliverables/page-content-source-excerpt.txt",
+        "sha256": "e9926d1722f03d5d65dab93fdba79cb29d993022f415f4d44c70cfd4323e36cb",
+        "excerpt": "58 lighting SKUs"
+      }
+    }
+  ],
+  "journeys": [
+    {
+      "id": "journey-primary",
+      "buyerId": "buyer-lighting",
+      "priority": "primary",
+      "question": "Can I configure profile specs and request a direct OEM factory quote?",
+      "questionId": "contact",
+      "route": "/",
+      "sectionId": "rfq-inquiry-and-footer",
+      "claimIds": [
+        "claim-capacity",
+        "claim-catalog"
+      ],
+      "cta": {
+        "label": "Configure 3D & Request Quote",
+        "target": "/contact"
+      }
+    },
+    {
+      "id": "journey-catalog",
+      "buyerId": "buyer-facade",
+      "priority": "secondary",
+      "question": "Where can I compare full specifications across LED series & P4-P60 glass?",
+      "questionId": "classification",
+      "route": "/products",
+      "sectionId": "catalog-main",
+      "claimIds": [
+        "claim-catalog"
+      ],
+      "cta": {
+        "label": "Explore Product Catalog",
+        "target": "/products"
+      }
+    }
+  ],
+  "visual": {
+    "direction": "Bright pure #ffffff optical engineering laboratory aesthetic inspired by antigravity.google & openai editorial rhythm + hybpack 3D interactive showcase.",
+    "typography": "Clean geometric sans (Plus Jakarta Sans / Inter) + monospaced JetBrains Mono metric badges.",
+    "palette": "Pure white #ffffff surfaces, slate ink #0f172a/#475569, emerald optical accent #059669.",
+    "imagery": "Uniform 1:1 pure white studio cutouts for LED bars/strips, sharp 2.4:1 hero banners honoring negative space, unbranded facade photography.",
+    "rhythm": "Alternating wide hero -> compact metric count-up -> split Three.js interactive lab -> structured grids -> clean FAQ/RFQ.",
+    "mobile": "390px single-column readable stacking, zero text clipping over hero images, >=44px touch targets.",
+    "constraints": [
+      "Zero dark/blue section backgrounds",
+      "Zero fabricated certificates or client logos",
+      "Zero warranty/guarantee terminology"
+    ],
+    "references": [
+      {
+        "adopt": "Four overseas peers A-Z fixture taxonomy + transparency pitch tables + antigravity whitespace",
+        "reject": "Cookie banners & outdated WP visual chrome",
+        "evidence": {
+          "file": "deliverables/ref-evidence-summary.txt",
+          "sha256": "d5f4889a495fd733e04b372ac31444f06cbc77db0721fcd957bfc2a7a5d16097"
+        }
+      }
+    ]
+  },
+  "optionalUnknowns": [
+    {
+      "topic": "Formal Production Domain & Delivery Email",
+      "handling": "Owner confirmed deferred until final verification; platform Production verified first without inventing fake addresses."
+    },
+    {
+      "topic": "Standalone Scanned Certificate Files",
+      "handling": "Displayed transparently via 7 individual standard qualification cards; never fabricated."
+    }
+  ]
+}

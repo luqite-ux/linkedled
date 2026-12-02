@@ -1,0 +1,22 @@
+{
+  "customer": "昆山市翌兴通光电科技有限公司",
+  "logo": "deliverables/prepared-assets/brand/logo.png",
+  "banners": [
+    "deliverables/prepared-assets/banners/banner-01.jpg",
+    "deliverables/prepared-assets/banners/banner-02.jpg",
+    "deliverables/prepared-assets/banners/banner-03.jpg"
+  ],
+  "representative_products": [
+    "deliverables/prepared-assets/lighting-2000/nfl13.jpg",
+    "deliverables/prepared-assets/lighting-2000/tfl01-higheff.jpg",
+    "deliverables/prepared-assets/lighting-2000/fww3d-35x30.jpg",
+    "deliverables/prepared-assets/lighting-2000/fcob12rgbw.jpg",
+    "deliverables/prepared-assets/pdf-products/pdf-p09-802845.jpg",
+    "deliverables/prepared-assets/pdf-products/pdf-p27-970130.jpg",
+    "deliverables/prepared-assets/pdf-products/pdf-p35-950115.jpg",
+    "deliverables/prepared-assets/glass/glass-p10.jpg",
+    "deliverables/prepared-assets/glass/glass-p16.jpg",
+    "deliverables/prepared-assets/facility/facility-02-extrusion-line.png",
+    "deliverables/prepared-assets/facility/facility-06-integrating-sphere.png"
+  ]
+}

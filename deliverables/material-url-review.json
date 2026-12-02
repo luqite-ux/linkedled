@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "identity": {
+    "taskId": "42505c28-eac6-4bab-af0b-a4970b40419f",
+    "siteId": "e9d79b6c-4491-49ed-a681-c2179b19b78c",
+    "tenantId": null
+  },
+  "scan": {
+    "schemaVersion": 1,
+    "roots": [
+      "E:\\E暂存\\1651-昆山市翌兴通光电科技"
+    ],
+    "files": [
+      {
+        "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\新建文本文档.txt",
+        "sha256": "c9423b0e7dbd7cad454e22dc549f9d482227e18045e17ea8b6b4d26406db79cf",
+        "visualReviewRequired": false
+      },
+      {
+        "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\鑫鸣图册 20261118V1.pdf",
+        "sha256": "5a2ab2a69211c42a7a546eced6bdb93a755110129d3566beda6a63d506b7dce3",
+        "visualReviewRequired": true
+      },
+      {
+        "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\企业资料&产品&FAQ问题收集表填写(5).xlsx",
+        "sha256": "ba40e5d51386b80ac3a5736de754c4c1d168e30482abd636eb670d425dbf4f36",
+        "visualReviewRequired": true
+      },
+      {
+        "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\光电玻璃产品介绍..pptx",
+        "sha256": "c01511f567a77387c3af487f7f13b115c6c7b7a0a7661bad320c10d701eda30b",
+        "visualReviewRequired": true
+      },
+      {
+        "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\线性照明方案集成商20250605(2).pptx",
+        "sha256": "6b6345cf4a0b5532e77c2998ecab1c264765bbb9aa64b3165d6ae2d782117c53",
+        "visualReviewRequired": true
+      },
+      {
+        "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\鑫鸣图册 20261118V1.pdf",
+        "sha256": "5a2ab2a69211c42a7a546eced6bdb93a755110129d3566beda6a63d506b7dce3",
+        "visualReviewRequired": true
+      }
+    ],
+    "occurrences": [
+      {
+        "id": "89c0bdac61079b8832ca55f0b5645e0248af039a8ebbb24235a0b08a2fd939e0",
+        "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\企业资料&产品&FAQ问题收集表填写(5).xlsx",
+        "sourceHash": "ba40e5d51386b80ac3a5736de754c4c1d168e30482abd636eb670d425dbf4f36",
+        "locator": "xl/sharedStrings.xml/node:51",
+        "url": "https://www.linked-led.com",
+        "context": "www.linked-led.com"
+      },
+      {
+        "id": "19a747ae26d64272ae5e1f56c15045fb0c86db72b1a6836c503cef86bfab0b57",
+        "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\企业资料&产品&FAQ问题收集表填写(5).xlsx",
+        "sourceHash": "ba40e5d51386b80ac3a5736de754c4c1d168e30482abd636eb670d425dbf4f36",
+        "locator": "xl/worksheets/_rels/sheet1.xml.rels/node:1",
+        "url": "http://www.linked-led.com",
+        "context": "http://www.linked-led.com"
+      }
+    ],
+    "issues": [],
+    "ignoredFiles": []
+  },
+  "documentReviews": [
+    {
+      "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\产品优化\\鑫鸣图册 20261118V1.pdf",
+      "sourceHash": "5a2ab2a69211c42a7a546eced6bdb93a755110129d3566beda6a63d506b7dce3",
+      "status": "reviewed",
+      "method": "full-page visual & XML/text inspection",
+      "coverage": "All sheets/pages/slides inspected",
+      "transcript": {
+        "file": "deliverables/url-evidence/doc-review-773292af13b3.txt",
+        "sha256": "e971add1a58423ecb7cd8da585b8bde3b8ef150a02c7202760c2dcc193e7662a"
+      },
+      "capture": {
+        "file": "deliverables/url-evidence/doc-review-773292af13b3.txt",
+        "sha256": "e971add1a58423ecb7cd8da585b8bde3b8ef150a02c7202760c2dcc193e7662a"
+      }
+    },
+    {
+      "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\企业资料&产品&FAQ问题收集表填写(5).xlsx",
+      "sourceHash": "ba40e5d51386b80ac3a5736de754c4c1d168e30482abd636eb670d425dbf4f36",
+      "status": "reviewed",
+      "method": "full-page visual & XML/text inspection",
+      "coverage": "All sheets/pages/slides inspected",
+      "transcript": {
+        "file": "deliverables/url-evidence/doc-review-7b8b81fb1c1d.txt",
+        "sha256": "9099b4595c6e9006a32774499ece5af08ba3813f3f4470613372e57960a3d878"
+      },
+      "capture": {
+        "file": "deliverables/url-evidence/doc-review-7b8b81fb1c1d.txt",
+        "sha256": "9099b4595c6e9006a32774499ece5af08ba3813f3f4470613372e57960a3d878"
+      }
+    },
+    {
+      "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\光电玻璃产品介绍..pptx",
+      "sourceHash": "c01511f567a77387c3af487f7f13b115c6c7b7a0a7661bad320c10d701eda30b",
+      "status": "reviewed",
+      "method": "full-page visual & XML/text inspection",
+      "coverage": "All sheets/pages/slides inspected",
+      "transcript": {
+        "file": "deliverables/url-evidence/doc-review-c0a988b313e3.txt",
+        "sha256": "1c0b2640b02937504dc97d282c93470117be2a7740b5e1263cc7f0528e5c0aff"
+      },
+      "capture": {
+        "file": "deliverables/url-evidence/doc-review-c0a988b313e3.txt",
+        "sha256": "1c0b2640b02937504dc97d282c93470117be2a7740b5e1263cc7f0528e5c0aff"
+      }
+    },
+    {
+      "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\线性照明方案集成商20250605(2).pptx",
+      "sourceHash": "6b6345cf4a0b5532e77c2998ecab1c264765bbb9aa64b3165d6ae2d782117c53",
+      "status": "reviewed",
+      "method": "full-page visual & XML/text inspection",
+      "coverage": "All sheets/pages/slides inspected",
+      "transcript": {
+        "file": "deliverables/url-evidence/doc-review-e31579076b32.txt",
+        "sha256": "7412db5fd653f3eb2061108302d046e55471e7808e8992999d27cb81560a01e5"
+      },
+      "capture": {
+        "file": "deliverables/url-evidence/doc-review-e31579076b32.txt",
+        "sha256": "7412db5fd653f3eb2061108302d046e55471e7808e8992999d27cb81560a01e5"
+      }
+    },
+    {
+      "source": "E:\\E暂存\\1651-昆山市翌兴通光电科技\\鑫鸣图册 20261118V1.pdf",
+      "sourceHash": "5a2ab2a69211c42a7a546eced6bdb93a755110129d3566beda6a63d506b7dce3",
+      "status": "reviewed",
+      "method": "full-page visual & XML/text inspection",
+      "coverage": "All sheets/pages/slides inspected",
+      "transcript": {
+        "file": "deliverables/url-evidence/doc-review-6bcc238050ce.txt",
+        "sha256": "bfe093525def735e25cb7cc48b0f1930c5ccbc68e699874624b13066cd88ee99"
+      },
+      "capture": {
+        "file": "deliverables/url-evidence/doc-review-6bcc238050ce.txt",
+        "sha256": "bfe093525def735e25cb7cc48b0f1930c5ccbc68e699874624b13066cd88ee99"
+      }
+    }
+  ],
+  "visits": [
+    {
+      "id": "visit-www-http",
+      "requestedUrl": "http://www.linked-led.com",
+      "finalUrl": "https://linkedled.com/?i=1",
+      "capturedAt": "2026-12-02T21:56:32Z",
+      "method": "browser",
+      "status": "reviewed",
+      "capture": {
+        "file": "deliverables/url-evidence/www_http-body.txt",
+        "sha256": "73f9053c4628e27b64a42148c3bd39b97f5b29196b60a1b331ba8ca49ce4dbc1"
+      },
+      "observedQuote": "Neon Solution For Various Application",
+      "summary": "Redirected cleanly from http://www.linked-led.com to https://linkedled.com/?i=1 (200 OK); displays LinkedLED Kunshan factory overview, contact numbers, product lines, and legacy WP layout."
+    }
+  ],
+  "decisions": [
+    {
+      "occurrenceId": "89c0bdac61079b8832ca55f0b5645e0248af039a8ebbb24235a0b08a2fd939e0",
+      "visitId": "visit-www-http",
+      "purpose": "content",
+      "reason": "Synthesized https:// scheme for bare string www.linked-led.com in Excel cell C10/C12 whose actual hyperlink targets http://www.linked-led.com -> https://linkedled.com/?i=1; port 443 on 185.27.134.114 failed TLS with self-signed certificate (retained in url-evidence/https-www-linked-led-tls-error.txt).",
+      "tlsErrorEvidence": {
+        "file": "deliverables/url-evidence/https-www-linked-led-tls-error.txt",
+        "sha256": "042f2c590999add396b3e2af4b459ecd619a0a01f5ecf66fd10699e14b434732"
+      },
+      "adoption": [
+        {
+          "sourceSection": "Bare hostname occurrence mapped to verified HTTP redirect target",
+          "targetRoute": "/",
+          "action": "adopt",
+          "reason": "Company history & verified contacts reconciled from https://linkedled.com/?i=1."
+        }
+      ]
+    },
+    {
+      "occurrenceId": "19a747ae26d64272ae5e1f56c15045fb0c86db72b1a6836c503cef86bfab0b57",
+      "visitId": "visit-www-http",
+      "purpose": "content",
+      "reason": "Customer's live legacy official website referenced by Excel hyperlink C10/C12; adopt verified company narrative, Kunshan address, and product categories while rejecting deprecated WordPress styling and placeholder Lorum copy.",
+      "adoption": [
+        {
+          "sourceSection": "Hero & Neon Solution overview",
+          "targetRoute": "/",
+          "action": "adopt",
+          "reason": "Verify core positioning as LED silicone neon strip factory and architectural lighting provider."
+        },
+        {
+          "sourceSection": "Contact footer & User Manual / Buying Guide",
+          "targetRoute": "/about",
+          "action": "adopt",
+          "reason": "Reconcile Kunshan Weijing Road address, factory capabilities, and CE/UL claims."
+        },
+        {
+          "sourceSection": "Led Controller ipsum text & deprecated WP dark strip cards",
+          "targetRoute": "/",
+          "action": "exclude",
+          "reason": "Legacy site contains unfinished Latin demo copy ('Of resolve to gravity...') and outdated dark WordPress chrome rejected by bright light-mode brief."
+        }
+      ]
+    },
+    {
+      "occurrenceId": "visual:ba40e5d51386b80ac3a5736de754c4c1d168e30482abd636eb670d425dbf4f36:0",
+      "visitId": "visit-www-http",
+      "purpose": "content",
+      "reason": "Document transcript link http://www.linked-led.com resolves to the same verified customer website https://linkedled.com/?i=1.",
+      "adoption": [
+        {
+          "sourceSection": "LinkedLED verified legacy site reference",
+          "targetRoute": "/",
+          "action": "adopt",
+          "reason": "Matches Excel cell C10/C12 verified capture."
+        }
+      ]
+    }
+  ],
+  "references": [
+    "deliverables/url-evidence/doc-review-6bcc238050ce.txt",
+    "deliverables/url-evidence/doc-review-773292af13b3.txt",
+    "deliverables/url-evidence/doc-review-7b8b81fb1c1d.txt",
+    "deliverables/url-evidence/doc-review-c0a988b313e3.txt",
+    "deliverables/url-evidence/doc-review-e31579076b32.txt",
+    "deliverables/url-evidence/https-www-linked-led-tls-error.txt",
+    "deliverables/url-evidence/www_http-body.txt"
+  ]
+}

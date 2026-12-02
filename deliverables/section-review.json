@@ -1,0 +1,62 @@
+{
+  "identity": {
+    "taskId": "42505c28-eac6-4bab-af0b-a4970b40419f",
+    "siteId": "e9d79b6c-4491-49ed-a681-c2179b19b78c",
+    "tenantId": null
+  },
+  "sourceIds": [
+    "src-excel",
+    "src-pptx2",
+    "src-pdf",
+    "src-glass",
+    "src-web"
+  ],
+  "families": [
+    {
+      "id": "updates",
+      "sourceIds": [
+        "src-web"
+      ],
+      "reason": "Technical guides and company updates published on /news"
+    },
+    {
+      "id": "trust_strip",
+      "sourceIds": [
+        "src-excel"
+      ],
+      "reason": "Kunshan plant metrics (2015, 2,000m2, 50,000m/mo, 15-day) & certifications"
+    },
+    {
+      "id": "custom_value",
+      "sourceIds": [
+        "src-excel",
+        "src-pptx2"
+      ],
+      "reason": "4-line custom OEM capability + 3D extrusion & glass configurator"
+    },
+    {
+      "id": "custom_options",
+      "sourceIds": [
+        "src-pptx2",
+        "src-pdf",
+        "src-glass"
+      ],
+      "reason": "CCT, wattage, profile dimension, beam angle, IP rating & pixel pitch tuning"
+    },
+    {
+      "id": "cooperation_process",
+      "sourceIds": [
+        "src-excel"
+      ],
+      "reason": "Sample evaluation -> pre-production confirmation -> mass extrusion -> EVERFINE QC -> 15d dispatch"
+    },
+    {
+      "id": "applications",
+      "sourceIds": [
+        "src-excel",
+        "src-glass"
+      ],
+      "reason": "White Appliances, Industrial Robotics, High-Speed Rail & Automotive, Architectural Facades"
+    }
+  ]
+}

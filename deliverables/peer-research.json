@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "customerIndustry": "Architectural Linear LED, Silicone Neon Extrusion, Outdoor Luminaires & Smart Optoelectronic Glass",
+  "products": [
+    "LED Silicone Neon Flex (NFL01-NFL31)",
+    "Transparent Silicone Flexible Strips (TFL/SFL)",
+    "Flexible & Rigid Architectural Wall Washers",
+    "High-Density COB & Bare LED Strips",
+    "Outdoor Inground, Flood, Point, Pool & Stone Luminaires",
+    "Smart Optoelectronic Glass (P4-P60) & Static Optoelectronic Glass"
+  ],
+  "targetBuyers": [
+    "European & North American Architectural Lighting Specifiers",
+    "Commercial Facade Contractors & Curtain-Wall Engineers",
+    "White Appliance & Elevator / Transit OEM Lighting Buyers",
+    "Industrial Robotics & Equipment Integrators"
+  ],
+  "designStyleReferences": [
+    {
+      "url": "https://antigravity.google/",
+      "takeaway": "Pure #ffffff studio surface rhythm, hair-thin 1px dividers, tight typographic hierarchy, clean grid breathing room without gray/blue slab bloat."
+    },
+    {
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "takeaway": "Editorial clarity, spacious single-column reading focus paired with precision data summaries and neutral monochrome restraint."
+    },
+    {
+      "url": "https://www.hybpack.com/",
+      "takeaway": "Business-bound procedural Three.js 3D showcase featuring step progress bar, real-time procurement parameter selection updating the 3D scene, light background blending, and smooth scroll prefill into RFQ."
+    }
+  ],
+  "peers": [
+    {
+      "url": "https://www.led-linear.com",
+      "normalizedDomain": "led-linear.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "Germany",
+        "whyCompetitor": "Leading German manufacturer of architectural linear LED luminaires and flexible light lines with IP67 encapsulation.",
+        "sourceUrl": "https://www.led-linear.com/products-a-z"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.led-linear.com/",
+          "observation": "Hero showcase followed by Indoor/Outdoor luminaire segmentation and engineering capabilities.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/led-linear-home.json",
+            "sha256": "b80e6c8a76f547268f3d4edef4bc564d4459b08efbb7775e39218c4a01d02449"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.led-linear.com/gallery",
+          "observation": "Project gallery filterable by architectural facade, hospitality, and bridge lighting.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/led-linear-navigation.json",
+            "sha256": "99eec39d9118469798b00724b7c74ec4f24864c02c6a2c75878dd4c0e19b7661"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.led-linear.com/products-a-z",
+          "observation": "Clear A-Z architectural product taxonomy grouping flexible light lines, rigid profiles, inground, grazer, and underwater fixtures.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/led-linear-products.json",
+            "sha256": "e114e0578e27b23f4201f69d07d491fca7a0b18cd6a2c14ea5b61de7986f62b1"
+          }
+        }
+      ],
+      "homeSections": [
+        "Hero Architectural Showcase",
+        "Product Portfolio Split",
+        "Project Applications Gallery",
+        "Technical Resources & Contact"
+      ],
+      "navigation": [
+        "Products A-Z",
+        "Projects / Gallery",
+        "Technology",
+        "About / Contact"
+      ],
+      "productTaxonomy": [
+        "Flexible Light Lines",
+        "Rigid Linear Luminaires",
+        "Wallwashers / Grazers",
+        "Inground & Underwater"
+      ],
+      "adopt": [
+        "Separate Flexible Light Lines vs Rigid Architectural Aluminum Luminaires at L1 taxonomy level",
+        "Include ingress protection (IP65/IP67/IP68) and CRI/CCT specs directly in product cards"
+      ],
+      "reject": [
+        "Heavy dark architectural gallery chrome that dims bright studio spec cards",
+        "Cookie-wall obstructing initial home viewport"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.led-linear.com/products-a-z",
+          "observation": "Live capture saved in deliverables/blueprint-evidence/led-linear-products.png"
+        }
+      ]
+    },
+    {
+      "url": "https://www.flexfireleds.com",
+      "normalizedDomain": "flexfireleds.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "United States",
+        "whyCompetitor": "Major US OEM supplier of industrial-grade silicone neon flex, COB LED strips, and high-CRI architectural linear lighting.",
+        "sourceUrl": "https://www.flexfireleds.com/categories"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.flexfireleds.com/",
+          "observation": "Clean white commerce & specification layout pairing strip families with brightness/CCT selectors.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/flexfireleds-home.json",
+            "sha256": "f93f0764ea13d82c0c44f47843944c9b796e5233320e743fe72a4195ce7d3877"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.flexfireleds.com/about/",
+          "observation": "Manufacturer capability statement emphasizing strict color binning (<5 SDCM), UL/CE compliance, and batch consistency.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/flexfireleds-navigation.json",
+            "sha256": "2dc9f0801da704fa72039eb5b53f8bf3a56666b541877d462216b0b4350e0bde"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.flexfireleds.com/categories",
+          "observation": "Structured strip categories separating COB, Bare SMD, Neon Flex, and Aluminum Channels.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/flexfireleds-products.json",
+            "sha256": "e08afe726c5f29f8ecfd8824454ceea0e3429c49e2555d7bd9a2219d80f59667"
+          }
+        }
+      ],
+      "homeSections": [
+        "Value Prop Hero",
+        "Strip Series Grid",
+        "SDCM Color & CRI Education",
+        "Commercial Support"
+      ],
+      "navigation": [
+        "Categories",
+        "Projects",
+        "Specs & Support",
+        "About"
+      ],
+      "productTaxonomy": [
+        "LED Silicone Neon",
+        "High-Density COB Strips",
+        "Flexible Bare SMD Strips"
+      ],
+      "adopt": [
+        "Expose cross-section dimensions (W x H mm), input voltage (12V/24V), W/m range, SDCM < 5, and cut-unit lengths right in product grids",
+        "Dedicated procurement FAQ explaining MOQ, lead times, and sample policy"
+      ],
+      "reject": [
+        "Retail e-commerce shopping cart checkout UI (LinkedLED is OEM/ODM B2B inquiry driven)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.flexfireleds.com/categories",
+          "observation": "Live capture saved in deliverables/blueprint-evidence/flexfireleds-products.png"
+        }
+      ]
+    },
+    {
+      "url": "https://architecturalmediaglass.com",
+      "normalizedDomain": "architecturalmediaglass.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "United States",
+        "whyCompetitor": "US specialist in transparent laminated LED media curtain-wall glass engineered for commercial facades.",
+        "sourceUrl": "https://architecturalmediaglass.com/product-1/"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://architecturalmediaglass.com/",
+          "observation": "Clean editorial hero highlighting transparent daylight glass transforming into illuminated architectural media walls.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/amg-home.json",
+            "sha256": "b37e01dfede18ca2f827c199e3a16d6656ed5f429aaf2c4b86b7d61e0e0dafa1"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://architecturalmediaglass.com/about/",
+          "observation": "B2B engineering narrative pairing laminated glass structural specs with facade case photography.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/amg-navigation.json",
+            "sha256": "a8d28307f286fcc985dba118d770017cd58343aaaf9085fe23628635193989d1"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://architecturalmediaglass.com/product-1/",
+          "observation": "Pixel pitch breakdown correlating openness/transparency %, nits brightness, and max panel dimensions.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/amg-products.json",
+            "sha256": "b492a2156da4736db035a076fe097488a39fc25ae2c34a361fa04a589f3d1788"
+          }
+        }
+      ],
+      "homeSections": [
+        "Day-to-Night Transparency Value Prop",
+        "Technical Specification Grid",
+        "Case Applications",
+        "Spec Request CTA"
+      ],
+      "navigation": [
+        "Home",
+        "Products",
+        "About",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Transparent LED Media Glass (P4-P60)",
+        "Static Architectural Art Glass"
+      ],
+      "adopt": [
+        "Present Optoelectronic Glass with side-by-side Transmittance (85%-99%), Pixel Pitch (P4-P60), Brightness (cd/m2), and Max Panel Size (2400x3500mm)",
+        "Dedicated daytime-vs-illuminated project application case visuals"
+      ],
+      "reject": [
+        "Generic single-product landing flow lacking catalog search & parameter filtering"
+      ],
+      "evidence": [
+        {
+          "url": "https://architecturalmediaglass.com/product-1/",
+          "observation": "Live capture saved in deliverables/blueprint-evidence/amg-products.png"
+        }
+      ]
+    },
+    {
+      "url": "https://www.thomsaglass.com",
+      "normalizedDomain": "thomsaglass.com",
+      "source": "web",
+      "overseasEvidence": {
+        "country": "Netherlands",
+        "whyCompetitor": "European manufacturer of laminated LED architectural & safety glass systems for commercial facades and public transit.",
+        "sourceUrl": "https://www.thomsaglass.com/en/products"
+      },
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.thomsaglass.com/en",
+          "observation": "Minimalist crisp European architectural layout with project photography and clear engineering navigation.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/thomsaglass-home.json",
+            "sha256": "a676b1a118f7501864348103a90ed7be72a33bc5b974eb608ddbb4da07a00a97"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.thomsaglass.com/en/about",
+          "observation": "Concise factory & engineering engineering verification timeline.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/thomsaglass-navigation.json",
+            "sha256": "21b4c5c9ee0c890eb76c0c5bd040d72c321be48033fd1400bcb50d39b6fdc8ab"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.thomsaglass.com/en/products",
+          "observation": "Tempered safety lamination (6/8 + PVB + 6/8 or insulated IGU) specifications alongside optical openness data.",
+          "checkedAt": "2026-12-02T21:45:00Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/thomsaglass-products.json",
+            "sha256": "7a937e375502d1714a7c2cc3cb5141e14afb4db5332fdf52dd64f916b60a4185"
+          }
+        }
+      ],
+      "homeSections": [
+        "Architectural Clarity Hero",
+        "Engineered Glass Categories",
+        "Project Realizations",
+        "Contact Specifiers"
+      ],
+      "navigation": [
+        "Products",
+        "Projects",
+        "About",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Laminated LED Curtain Glass",
+        "Insulated IGU Media Glass"
+      ],
+      "adopt": [
+        "Minimalist European white canvas typography with architectural spacing matching Antigravity/OpenAI discipline",
+        "Specify glass build-up thickness (6/8+2.28+6/8) clearly"
+      ],
+      "reject": [
+        "Minimal spec tables without downloadable/searchable SKU matrix"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.thomsaglass.com/en/products",
+          "observation": "Live capture saved in deliverables/blueprint-evidence/thomsaglass-products.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-01",
+    "category": "Products & Specifications",
+    "question": "What specifications and models are available?",
+    "answer": "89 standard series covering 58 flexible silicone neon, transparent, COB, bare, wall-washer and profile LED strips, 21 rigid architectural luminaires, and Smart/Static Optoelectronic Glass (P4-P60)."
+  },
+  {
+    "id": "faq-02",
+    "category": "Products & Specifications",
+    "question": "Do you support customized size, material, color temperature, or optical process?",
+    "answer": "Yes. Custom lengths, exit cable orientations (straight, side, bottom), CRI 80/90/98, CCT tuning, and custom glass lamination stack-ups are supported across two dedicated custom production lines."
+  },
+  {
+    "id": "faq-03",
+    "category": "Sample & Prototyping",
+    "question": "Can engineering evaluation samples be supplied and shipped?",
+    "answer": "Yes. Small standard sample kits can be provided free of charge for evaluation with international courier freight covered by the customer; standard sample lead time is within 7 days."
+  },
+  {
+    "id": "faq-04",
+    "category": "Quality & Testing",
+    "question": "Do you provide technical datasheets, photometric reports, and outbound QC inspection?",
+    "answer": "Yes. IES/photometric integration data measured via EVERFINE 2m sphere, technical datasheets, factory inspection reports, and third-party pre-shipment inspection support are available."
+  },
+  {
+    "id": "faq-05",
+    "category": "MOQ & Production",
+    "question": "What is your MOQ and standard mass production lead time?",
+    "answer": "Standard strip MOQ starts at 100 meters per specification, backed by 50,000 meters/month output capacity, tiered volume pricing, real-time order progress updates, and a typical 15-day production lead time."
+  }
+]

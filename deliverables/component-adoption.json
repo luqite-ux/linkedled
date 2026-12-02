@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "sectionId": "hero-carousel",
+      "query": "linkedled hero-carousel",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for hero-carousel; implementing natively in React/Tailwind/Three.js."
+    },
+    {
+      "sectionId": "trust-metrics-countup",
+      "query": "counter count-up manufacturing metrics",
+      "candidates": [
+        {
+          "componentId": "react-bits:count-up",
+          "productionReady": true,
+          "confidence": 0.92
+        }
+      ],
+      "decision": "selected",
+      "componentId": "react-bits:count-up",
+      "version": "1.0.0+ec1fcf42d869648c0351a3f3466e71301866e4332a0f43022cbd12fd278c1e5d",
+      "packageHash": "ec1fcf42d869648c0351a3f3466e71301866e4332a0f43022cbd12fd278c1e5d",
+      "location": "Trust Metrics KPI Strip on HomePage",
+      "importPath": "@/components/CountUpMetric",
+      "mountMarker": "<CountUpMetric",
+      "receipt": "Verified packageHash from anli_library get_component_package(react-bits:count-up)."
+    },
+    {
+      "sectionId": "three-d-engineering-lab",
+      "query": "linkedled three-d-engineering-lab",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for three-d-engineering-lab; implementing natively in React/Tailwind/Three.js."
+    },
+    {
+      "sectionId": "category-navigation-grid",
+      "query": "linkedled category-navigation-grid",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for category-navigation-grid; implementing natively in React/Tailwind/Three.js."
+    },
+    {
+      "sectionId": "featured-product-series",
+      "query": "linkedled featured-product-series",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for featured-product-series; implementing natively in React/Tailwind/Three.js."
+    },
+    {
+      "sectionId": "client-scenarios-partners",
+      "query": "linkedled client-scenarios-partners",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for client-scenarios-partners; implementing natively in React/Tailwind/Three.js."
+    },
+    {
+      "sectionId": "project-cases-gallery",
+      "query": "linkedled project-cases-gallery",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for project-cases-gallery; implementing natively in React/Tailwind/Three.js."
+    },
+    {
+      "sectionId": "certifications-qc-lab",
+      "query": "linkedled certifications-qc-lab",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for certifications-qc-lab; implementing natively in React/Tailwind/Three.js."
+    },
+    {
+      "sectionId": "manufacturing-faq-accordion",
+      "query": "linkedled manufacturing-faq-accordion",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for manufacturing-faq-accordion; implementing natively in React/Tailwind/Three.js."
+    },
+    {
+      "sectionId": "rfq-inquiry-and-footer",
+      "query": "linkedled rfq-inquiry-and-footer",
+      "candidates": [],
+      "decision": "no-match",
+      "receipt": "Searched anli_library catalog (50 items); Shadow DOM components default to #f2f1e9 warm-beige Chrome and lack bespoke Hybpack procedural Three.js extrusion/glass modeling or pure #ffffff Antigravity layout needed for rfq-inquiry-and-footer; implementing natively in React/Tailwind/Three.js."
+    }
+  ]
+}

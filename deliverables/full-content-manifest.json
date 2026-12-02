@@ -1,0 +1,31 @@
+{
+  "customer": "昆山市翌兴通光电科技有限公司",
+  "categories_count": 9,
+  "products_count": 89,
+  "clean_sanitized_faq_count": 25,
+  "excluded_faq_rows": [
+    7,
+    27
+  ],
+  "certifications_structured": [
+    "ISO 9001:2015",
+    "IATF 16949",
+    "IPMS (GB/T 29490)",
+    "High-Tech Enterprise",
+    "CE",
+    "RoHS",
+    "cUL / UL"
+  ],
+  "partner_brands": [
+    "Mitsubishi Elevator (Domestic End-Client)",
+    "Konka Electric (Domestic End-Client)",
+    "Changzhou Xingyu (Domestic End-Client)",
+    "European Brand ODM/OEM Partner"
+  ],
+  "industry_scenarios": [
+    "White Appliances",
+    "Industrial Robotics",
+    "High-Speed Rail & Automotive",
+    "Architectural Curtain Walls & Commercial Lighting"
+  ]
+}

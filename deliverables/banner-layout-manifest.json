@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "customer": "昆山市翌兴通光电科技有限公司",
+  "banner_aspect_ratio": "3840x1600 (2.4:1)",
+  "slides": [
+    {
+      "banner_id": "banner-01",
+      "asset": "deliverables/prepared-assets/banners/banner-01.jpg",
+      "safe_zone": "left",
+      "theme": "dark-emerald",
+      "text_color": "#ffffff",
+      "mobile_behavior": "above-copy-clean-2.4-crop"
+    },
+    {
+      "banner_id": "banner-02",
+      "asset": "deliverables/prepared-assets/banners/banner-02.jpg",
+      "safe_zone": "right",
+      "theme": "bright-white",
+      "text_color": "#0f172a",
+      "mobile_behavior": "above-copy-clean-2.4-crop"
+    },
+    {
+      "banner_id": "banner-03",
+      "asset": "deliverables/prepared-assets/banners/banner-03.jpg",
+      "safe_zone": "left",
+      "theme": "deep-emerald",
+      "text_color": "#ffffff",
+      "mobile_behavior": "above-copy-clean-2.4-crop"
+    }
+  ]
+}

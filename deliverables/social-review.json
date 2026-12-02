@@ -1,0 +1,17 @@
+{
+  "identity": {
+    "taskId": "42505c28-eac6-4bab-af0b-a4970b40419f",
+    "siteId": "e9d79b6c-4491-49ed-a681-c2179b19b78c",
+    "tenantId": null
+  },
+  "reviewed": true,
+  "sourceIds": [
+    "src-excel",
+    "src-pptx2",
+    "src-pdf",
+    "src-glass",
+    "src-web"
+  ],
+  "socialLinks": [],
+  "email": null
+}

@@ -1,0 +1,9 @@
+{
+  "unit_ids": [
+    "unit-glass-p04",
+    "unit-glass-p04-excl-1"
+  ],
+  "source_locator": "光电玻璃产品介绍..pptx (Slide 4–5 (P4 & P5))",
+  "basis": "source_variant_table",
+  "observation": "Primary SKU unit unit-glass-p04 covering LinkedLED Smart Optoelectronic Glass P4 (with P5 Fineline Option). Excluded P5 source photo because wall plaques show unrelated third-party exhibitor branding; P5 pitch datasheet is merged cleanly under P4/P5 family."
+}

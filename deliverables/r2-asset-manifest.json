@@ -1,0 +1,1086 @@
+{
+  "assets": {
+    "brand/logo.png": {
+      "key": "site-assets/linkedled/assets/brand/logo.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/brand/logo.png",
+      "sha256": "338e5e49e203de2c4a19e390492cc91731bb12c62cc9b98e1bc0af0725f17f62",
+      "bytes": 28224,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "brand/logo.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\brand\\logo.png"
+    },
+    "facility/facility-02-extrusion-line.png": {
+      "key": "site-assets/linkedled/assets/facility/facility-02-extrusion-line.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/facility/facility-02-extrusion-line.png",
+      "sha256": "a0f4d411ba6596958eb451bd4537b5b99cc685c6fc1086099a2d1533c101ebaa",
+      "bytes": 1282930,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "facility/facility-02-extrusion-line.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-02-extrusion-line.png"
+    },
+    "facility/facility-04-warehouse.png": {
+      "key": "site-assets/linkedled/assets/facility/facility-04-warehouse.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/facility/facility-04-warehouse.png",
+      "sha256": "672479e2235d29aa8ce0129b4f0b8fe26756cf78a54869785741cce59f5ebad2",
+      "bytes": 848865,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "facility/facility-04-warehouse.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-04-warehouse.png"
+    },
+    "facility/facility-01-building-exterior.png": {
+      "key": "site-assets/linkedled/assets/facility/facility-01-building-exterior.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/facility/facility-01-building-exterior.png",
+      "sha256": "0b6d8d674f2b08cd79f3c449620c1d9fc56096417800999f24199a93991b0bb5",
+      "bytes": 1316749,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "facility/facility-01-building-exterior.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-01-building-exterior.png"
+    },
+    "banners/banner-02.jpg": {
+      "key": "site-assets/linkedled/assets/banners/banner-02.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/banners/banner-02.jpg",
+      "sha256": "d4bf8a8d7d24e9c2e65fd3f1edca22524b52f9b6cecb2af7e6217f722a22a858",
+      "bytes": 2497714,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "banners/banner-02.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\banners\\banner-02.jpg"
+    },
+    "facility/facility-05-soldering-station.png": {
+      "key": "site-assets/linkedled/assets/facility/facility-05-soldering-station.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/facility/facility-05-soldering-station.png",
+      "sha256": "fbc6fae3d17ecbcc6d6e642d8afe941fc05681a51e8cbb7317040ecee2e808d9",
+      "bytes": 849863,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "facility/facility-05-soldering-station.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-05-soldering-station.png"
+    },
+    "facility/facility-06-integrating-sphere.png": {
+      "key": "site-assets/linkedled/assets/facility/facility-06-integrating-sphere.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/facility/facility-06-integrating-sphere.png",
+      "sha256": "e0b8d4c3edaeb80592833b04309f4328b8408843ba2fe62bb6a1422e9c691704",
+      "bytes": 669797,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "facility/facility-06-integrating-sphere.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-06-integrating-sphere.png"
+    },
+    "banners/banner-03.jpg": {
+      "key": "site-assets/linkedled/assets/banners/banner-03.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/banners/banner-03.jpg",
+      "sha256": "15c214e0f67c074a7221c49e7fd33d0ae08a126e3a3e62508c6f0fd47e5e5386",
+      "bytes": 2093005,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "banners/banner-03.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\banners\\banner-03.jpg"
+    },
+    "facility/facility-07-smt-line.png": {
+      "key": "site-assets/linkedled/assets/facility/facility-07-smt-line.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/facility/facility-07-smt-line.png",
+      "sha256": "d0f295e920b87707276e8bf62e5b2b6257ef32f56ad7215c093c22e68ca14266",
+      "bytes": 679232,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "facility/facility-07-smt-line.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-07-smt-line.png"
+    },
+    "facility/facility-08-reception-lobby.png": {
+      "key": "site-assets/linkedled/assets/facility/facility-08-reception-lobby.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/facility/facility-08-reception-lobby.png",
+      "sha256": "982607d226e41a2560ec2c2d94f310367dff1bd04ef446a7504284158aeb4d8b",
+      "bytes": 561456,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "facility/facility-08-reception-lobby.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-08-reception-lobby.png"
+    },
+    "banners/banner-01.jpg": {
+      "key": "site-assets/linkedled/assets/banners/banner-01.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/banners/banner-01.jpg",
+      "sha256": "2119a10afabc5e9d6e6a6831781bf10ecc08ddbdbaea92b4ff001c5fd2e5384c",
+      "bytes": 2458813,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "banners/banner-01.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\banners\\banner-01.jpg"
+    },
+    "facility/facility-03-curing-racks.png": {
+      "key": "site-assets/linkedled/assets/facility/facility-03-curing-racks.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/facility/facility-03-curing-racks.png",
+      "sha256": "cf3657265d91c17cd213b7a72124c374df7a8325ec8bad9e333730635c5d231c",
+      "bytes": 535214,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "facility/facility-03-curing-racks.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\facility\\facility-03-curing-racks.png"
+    },
+    "glass/glass-case-facade-wide.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-case-facade-wide.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-case-facade-wide.jpg",
+      "sha256": "936d98f55df9ce244b69b57ad3221836fc27a2b3d3e48313374f462105476264",
+      "bytes": 1625767,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-case-facade-wide.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-case-facade-wide.jpg"
+    },
+    "glass/glass-p04.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p04.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p04.jpg",
+      "sha256": "c560d6396e873f5d04b9090b8bd4ab047e53afa3703062f60dccf640802aa692",
+      "bytes": 826991,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p04.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p04.jpg"
+    },
+    "glass/glass-p06.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p06.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p06.jpg",
+      "sha256": "33fe27c6e3ca43f7f0fe27bd985ccc451fe5cdec7b3afa24be7dc1b64e330002",
+      "bytes": 1008368,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p06.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p06.jpg"
+    },
+    "glass/glass-p08.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p08.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p08.jpg",
+      "sha256": "cef3430e6946337bacdbc1322b5539c92d47a14024810faacd6c90317903efc7",
+      "bytes": 831648,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p08.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p08.jpg"
+    },
+    "glass/glass-p16-day.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p16-day.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p16-day.jpg",
+      "sha256": "c8b2d5c4d6c3685ebc9bf79408edc3897e7ea6f0647b2e963d7de27225bc03ee",
+      "bytes": 1023955,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p16-day.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p16-day.jpg"
+    },
+    "glass/glass-p16.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p16.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p16.jpg",
+      "sha256": "884f063529e6194d23e25d6e4db74458483d1622a08be2053cc35ad668c7aca8",
+      "bytes": 962935,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p16.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p16.jpg"
+    },
+    "glass/glass-p10.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p10.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p10.jpg",
+      "sha256": "a0408cb9592a228a43b00f8b5a6296aec6130b2f44236de2eda94d4e0d480d37",
+      "bytes": 996809,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p10.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p10.jpg"
+    },
+    "glass/glass-p25.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p25.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p25.jpg",
+      "sha256": "69f08fc24d71ad1ccad27f95eb1abcf80f12e405934e7f53fc40ae9da44e800f",
+      "bytes": 806055,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p25.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p25.jpg"
+    },
+    "glass/glass-p30.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p30.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p30.jpg",
+      "sha256": "a52d98a2a1bd1169a7c7f08aa01e8178638f80eb63ef21e3606a8c675e2480af",
+      "bytes": 978166,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p30.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p30.jpg"
+    },
+    "glass/glass-p60.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p60.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p60.jpg",
+      "sha256": "77c8fa8ece9338105be308f39df1ccbedbf590cfd2022b1709d9fbd91e639618",
+      "bytes": 791135,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p60.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p60.jpg"
+    },
+    "lighting-2000/fcob05.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fcob05.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fcob05.jpg",
+      "sha256": "66b3aeb149487dd160e40f33e210865dd69c8bb8a34a81f1fb335e66c88cbb08",
+      "bytes": 864546,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fcob05.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fcob05.jpg"
+    },
+    "glass/glass-p50.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-p50.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p50.jpg",
+      "sha256": "148397cb20bd55718dc481c97bb864c4874f9f082b9324cd7a8804d88e158ac0",
+      "bytes": 754336,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-p50.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-p50.jpg"
+    },
+    "glass/glass-static-bund-balustrade.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-static-bund-balustrade.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-static-bund-balustrade.jpg",
+      "sha256": "aa861ca9bed3d8d4561db59529ae127fc4787cda1dfcdae208fa1509e96fcd80",
+      "bytes": 10025753,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-static-bund-balustrade.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-static-bund-balustrade.jpg"
+    },
+    "lighting-2000/fcob08.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fcob08.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fcob08.jpg",
+      "sha256": "531a70ed7cb9023c917deb12b3a0c8ea98139bebc160d6bea8bb2558e99e8abc",
+      "bytes": 957720,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fcob08.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fcob08.jpg"
+    },
+    "glass/glass-static-sculptural-wall.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-static-sculptural-wall.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-static-sculptural-wall.jpg",
+      "sha256": "79750319f9d06e89d25d28f573524df11cb07271ab7152878b65db8ec0a6b995",
+      "bytes": 5585885,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-static-sculptural-wall.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-static-sculptural-wall.jpg"
+    },
+    "glass/glass-static-etched-panels.jpg": {
+      "key": "site-assets/linkedled/assets/glass/glass-static-etched-panels.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-static-etched-panels.jpg",
+      "sha256": "32f3d6e80438b35cd90cc6f21e290fc6352047693b98c21097924606bc772b64",
+      "bytes": 1227550,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "glass/glass-static-etched-panels.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\glass\\glass-static-etched-panels.jpg"
+    },
+    "lighting-2000/fcob10.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fcob10.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fcob10.jpg",
+      "sha256": "003fbd7900ff3f037d9186934cf320eecc9dd19eb994b3a77a0e1609359fd51f",
+      "bytes": 515896,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fcob10.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fcob10.jpg"
+    },
+    "lighting-2000/fcob12.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fcob12.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fcob12.jpg",
+      "sha256": "55c011cad440e67e3abcc45b00f987186f3d3da5a5fa5d5dfcf9585f1ca07bf2",
+      "bytes": 802504,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fcob12.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fcob12.jpg"
+    },
+    "lighting-2000/fcob12rgbw.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fcob12rgbw.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fcob12rgbw.jpg",
+      "sha256": "87ed9e34ed0050c753fb29308cfd533a4ad966a27c10645a9f40c5dc17954af6",
+      "bytes": 773241,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fcob12rgbw.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fcob12rgbw.jpg"
+    },
+    "lighting-2000/fcob12spirgb.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fcob12spirgb.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fcob12spirgb.jpg",
+      "sha256": "56270074062b0ea54b85404cd1f9715eaf82654dbaa61088d2b5bd85ab0c69e7",
+      "bytes": 764316,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fcob12spirgb.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fcob12spirgb.jpg"
+    },
+    "lighting-2000/fww3d-20x20.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fww3d-20x20.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fww3d-20x20.jpg",
+      "sha256": "8686e303b46e512b4d1a0ed282b48cb9e931f1ae290f17e49198979e7b365733",
+      "bytes": 470118,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fww3d-20x20.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fww3d-20x20.jpg"
+    },
+    "lighting-2000/fww2311.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fww2311.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fww2311.jpg",
+      "sha256": "41c64d47bf4625bd0ee1c9a4845624fdc371e4cbf4920392eb05a1c893e8e0bd",
+      "bytes": 721740,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fww2311.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fww2311.jpg"
+    },
+    "lighting-2000/fww2323.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fww2323.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fww2323.jpg",
+      "sha256": "f19b987caa63950da15ef7cf75642103a50672e6c794ea47146ecb091242987f",
+      "bytes": 648999,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fww2323.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fww2323.jpg"
+    },
+    "lighting-2000/fww2213.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fww2213.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fww2213.jpg",
+      "sha256": "8e5e0b6af20a4d11d56b476412ecb8654324f35b6969413f9bffcaf22ae4656b",
+      "bytes": 896056,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fww2213.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fww2213.jpg"
+    },
+    "lighting-2000/fww3d-25x27.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fww3d-25x27.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fww3d-25x27.jpg",
+      "sha256": "30286d665ddb836d8cc3da3bd2772cdce48a5a563309e10979c6e9beddea3ed8",
+      "bytes": 644931,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fww3d-25x27.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fww3d-25x27.jpg"
+    },
+    "lighting-2000/nfl02.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl02.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl02.jpg",
+      "sha256": "9e57d8ac877f70abdc70ca867a475746a4e022265a3672cfef31b142522dd6db",
+      "bytes": 454041,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl02.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl02.jpg"
+    },
+    "lighting-2000/nfl01.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl01.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl01.jpg",
+      "sha256": "1339843819188b9cd98aa7dea9d851a17ac058d88dfc2df672de00cb5885a102",
+      "bytes": 275925,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl01.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl01.jpg"
+    },
+    "lighting-2000/fww3d-35x30.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/fww3d-35x30.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/fww3d-35x30.jpg",
+      "sha256": "f4047bfce499f433248f408b17759b1f6f726fe91baed91f708c972fe89143d8",
+      "bytes": 428081,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/fww3d-35x30.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\fww3d-35x30.jpg"
+    },
+    "lighting-2000/nfl06.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl06.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl06.jpg",
+      "sha256": "6c57ef35db21c18aac8ee4338d0466421075b96ec6026a0a6d5f0e202ff5d2f1",
+      "bytes": 454106,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl06.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl06.jpg"
+    },
+    "lighting-2000/nfl08.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl08.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl08.jpg",
+      "sha256": "fea7244c34b70bb478cdcc693f7ad8b2b4513257f4b286248378e6d86f2df835",
+      "bytes": 441482,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl08.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl08.jpg"
+    },
+    "lighting-2000/nfl04.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl04.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl04.jpg",
+      "sha256": "0063e430517be014da46244c9ac159ea0000e11677976e3165c4716d5f9c5274",
+      "bytes": 409491,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl04.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl04.jpg"
+    },
+    "lighting-2000/nfl09.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl09.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl09.jpg",
+      "sha256": "8882db2381926bd53358a8ca6fa71e6e580aaede4d65042ec95adb9c8e0f8e58",
+      "bytes": 443071,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl09.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl09.jpg"
+    },
+    "lighting-2000/nfl03.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl03.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl03.jpg",
+      "sha256": "34f12b3340c88fa6e5a81ee7c2222b5f7c374c410144120fd7d849a0ebfc5949",
+      "bytes": 364148,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl03.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl03.jpg"
+    },
+    "lighting-2000/nfl10.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl10.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl10.jpg",
+      "sha256": "232fa1b26057486b8dd58e9e92c889869a0bf1e362760113c84e52d7bf3563a2",
+      "bytes": 431704,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl10.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl10.jpg"
+    },
+    "lighting-2000/nfl11.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl11.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl11.jpg",
+      "sha256": "6fdb3a5a6ba7229037a2c4e1e611d7db9e5571eb2a739be474d2322c1e912785",
+      "bytes": 489030,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl11.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl11.jpg"
+    },
+    "lighting-2000/nfl12.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl12.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl12.jpg",
+      "sha256": "5f1e9c0b66e769e5926b439240c1910e3e0e4b73b85de82191514cea82509a88",
+      "bytes": 469554,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl12.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl12.jpg"
+    },
+    "lighting-2000/nfl13-tr.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl13-tr.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl13-tr.jpg",
+      "sha256": "20be4ce57360f73486ca9dccba1b5d9196bb7e653d51462e7f7f3d2bc97b721e",
+      "bytes": 443612,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl13-tr.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl13-tr.jpg"
+    },
+    "lighting-2000/nfl15.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl15.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl15.jpg",
+      "sha256": "65ddf33e0c7b9aedc8dd9a03d0ba2c49fa9e7e0b3550bf876fc9e43113373a63",
+      "bytes": 565295,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl15.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl15.jpg"
+    },
+    "lighting-2000/nfl13.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl13.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl13.jpg",
+      "sha256": "365271275851ff16ab4926732684290ced061d994bcf0168a4fed53f25cd3dd6",
+      "bytes": 444611,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl13.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl13.jpg"
+    },
+    "lighting-2000/nfl16.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl16.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl16.jpg",
+      "sha256": "b56d6407bb9ef1ead2506a241fac0979d7729d907f1860e03b529eabd56a25bd",
+      "bytes": 436134,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl16.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl16.jpg"
+    },
+    "lighting-2000/nfl14.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl14.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl14.jpg",
+      "sha256": "b6409d9b2717bc06ea45e8f497feb8292c755f11d8236f04134b006f481fd256",
+      "bytes": 478549,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl14.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl14.jpg"
+    },
+    "lighting-2000/nfl17.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl17.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl17.jpg",
+      "sha256": "b816f0049cb996f437e518850ff9d06cbfb73af598de6c1f4f95e4e93c7cd535",
+      "bytes": 465477,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl17.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl17.jpg"
+    },
+    "lighting-2000/nfl19.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl19.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl19.jpg",
+      "sha256": "3e5285bd17747656697171c80689f6d9c8d84954677e76e8e19e8149ecefe2df",
+      "bytes": 461154,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl19.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl19.jpg"
+    },
+    "lighting-2000/nfl20.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl20.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl20.jpg",
+      "sha256": "699cf59b949d533c341ce230703de7ee4a1dadac242b59e6de4cb3051d108ae6",
+      "bytes": 469240,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl20.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl20.jpg"
+    },
+    "lighting-2000/nfl18.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl18.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl18.jpg",
+      "sha256": "f126ab64555c1fdd4bfa8b74ce9030a9bcfdc6510399a4d076e2eb6a69e31da1",
+      "bytes": 430021,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl18.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl18.jpg"
+    },
+    "lighting-2000/nfl21.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl21.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl21.jpg",
+      "sha256": "f961b77c168dbd2e6a75419073b55f136e3d6d1283266b12fa60eb8998c6f5c0",
+      "bytes": 387375,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl21.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl21.jpg"
+    },
+    "lighting-2000/nfl28.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl28.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl28.jpg",
+      "sha256": "c9285e26882f0fa9b64badf6110a1885fb3ed6e109ebc42a5c349b84f906b1a0",
+      "bytes": 535528,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl28.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl28.jpg"
+    },
+    "lighting-2000/nfl22.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl22.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl22.jpg",
+      "sha256": "be984f4857acc8c3f0bfb19e2675261dc539ccb1f7632e0172f637686dbc250a",
+      "bytes": 466081,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl22.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl22.jpg"
+    },
+    "lighting-2000/nfl31.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl31.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl31.jpg",
+      "sha256": "46124d1bb936bd3eba6903e90454fad9215529236dc2f4502c62bdd49e803058",
+      "bytes": 461475,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl31.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl31.jpg"
+    },
+    "lighting-2000/nfl29.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/nfl29.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/nfl29.jpg",
+      "sha256": "6790e49ed0e94a10ba63d46cda3401760539860d7fb4d151f95b7a25b65c0d5e",
+      "bytes": 1088512,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/nfl29.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\nfl29.jpg"
+    },
+    "lighting-2000/pll0805.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/pll0805.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/pll0805.jpg",
+      "sha256": "7c7ae237d62a336464fcb8a90f39a5f05cf14b2b2e5557e34512980fd7a1f096",
+      "bytes": 1000574,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/pll0805.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\pll0805.jpg"
+    },
+    "lighting-2000/pll1010.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/pll1010.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/pll1010.jpg",
+      "sha256": "de866326af603b849e75cf71a6b6dfc82a322f0a109ee9f40420d24995bde98a",
+      "bytes": 563151,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/pll1010.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\pll1010.jpg"
+    },
+    "lighting-2000/pll1616.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/pll1616.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/pll1616.jpg",
+      "sha256": "e684fde19419ca047a772e35423fc377aae45039dfd614b179659da72d1ba7ea",
+      "bytes": 1006562,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/pll1616.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\pll1616.jpg"
+    },
+    "lighting-2000/pll1708.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/pll1708.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/pll1708.jpg",
+      "sha256": "f656f0a490db173b941f16b42739b625f368dccc0d345eea1bf6aeceeeabe073",
+      "bytes": 1020112,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/pll1708.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\pll1708.jpg"
+    },
+    "lighting-2000/pll3030.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/pll3030.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/pll3030.jpg",
+      "sha256": "eb65d118dcedd095be6e0fed4f60982f57b9416be57d6f4ebc79157deaaed120",
+      "bytes": 961798,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/pll3030.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\pll3030.jpg"
+    },
+    "lighting-2000/sf05-60.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sf05-60.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sf05-60.jpg",
+      "sha256": "f1326ff7f31915c182c471b9526c4e55a5e9d8361bac3fa5f453f095ccde3969",
+      "bytes": 121324,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sf05-60.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sf05-60.jpg"
+    },
+    "lighting-2000/sf05-120.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sf05-120.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sf05-120.jpg",
+      "sha256": "e24789d23357b9e854ade95cd6f3fa40585079f726a6e5a82f81da7cf914d95d",
+      "bytes": 405912,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sf05-120.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sf05-120.jpg"
+    },
+    "lighting-2000/sf08-120.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sf08-120.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sf08-120.jpg",
+      "sha256": "40aef9b7223b184b6c1daf92c36040b09b71da452a9c94062219edc58bed526c",
+      "bytes": 475584,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sf08-120.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sf08-120.jpg"
+    },
+    "lighting-2000/sf08-60.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sf08-60.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sf08-60.jpg",
+      "sha256": "9d2756de69de9f93980cce791cfdc8521d1c5e185c6b894b574321bb3124a366",
+      "bytes": 448077,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sf08-60.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sf08-60.jpg"
+    },
+    "lighting-2000/pll1715.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/pll1715.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/pll1715.jpg",
+      "sha256": "f5bcca2dbedac7ee223d343eef09553dfc4554ba8e090e1c9b1b354b264a3771",
+      "bytes": 836053,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/pll1715.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\pll1715.jpg"
+    },
+    "lighting-2000/sf10-120.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sf10-120.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sf10-120.jpg",
+      "sha256": "2aad850f094136a4b4c34c23bdf4eb927e57e0b92852df1fb58624b339688e85",
+      "bytes": 462697,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sf10-120.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sf10-120.jpg"
+    },
+    "lighting-2000/sf10-60.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sf10-60.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sf10-60.jpg",
+      "sha256": "c78a48e57c57bf891f4c8ea83fe3c33163475bfe3da98301a8f0114c9536f3f4",
+      "bytes": 421471,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sf10-60.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sf10-60.jpg"
+    },
+    "lighting-2000/sf12-60-rgbw.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sf12-60-rgbw.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sf12-60-rgbw.jpg",
+      "sha256": "2fb6ce381db715850072a739800a36e68cd2482549a8e03f2c665d2547e616dd",
+      "bytes": 479814,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sf12-60-rgbw.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sf12-60-rgbw.jpg"
+    },
+    "lighting-2000/sf12-60-rgb.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sf12-60-rgb.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sf12-60-rgb.jpg",
+      "sha256": "393bc06dc99715546b44161bbcf495eed0dea4cc8c07463fb640c333dad904e5",
+      "bytes": 451483,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sf12-60-rgb.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sf12-60-rgb.jpg"
+    },
+    "lighting-2000/sfl01.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sfl01.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sfl01.jpg",
+      "sha256": "39a7c1785673ee352cea01a53c8557c92e0dd8c2a6f5c2296f2b35276c2fd14d",
+      "bytes": 577414,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sfl01.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sfl01.jpg"
+    },
+    "lighting-2000/sfl02.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sfl02.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sfl02.jpg",
+      "sha256": "d8169033867dd5991b3ea238e516865984cba4c8c8cf253a121bd784fad2929b",
+      "bytes": 440456,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sfl02.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sfl02.jpg"
+    },
+    "lighting-2000/sfl03.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/sfl03.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/sfl03.jpg",
+      "sha256": "6559d28e2f134bd72affaa64f162f4fbeb28df966f83d7c38d0f3a087b858e2b",
+      "bytes": 604364,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/sfl03.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\sfl03.jpg"
+    },
+    "lighting-2000/tfl01-higheff.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/tfl01-higheff.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/tfl01-higheff.jpg",
+      "sha256": "7403414e2b253036a2d1c49e97e1b31c34e300f43a3f812608ecf11a902e3d0d",
+      "bytes": 1019138,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/tfl01-higheff.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\tfl01-higheff.jpg"
+    },
+    "lighting-2000/tfl01.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/tfl01.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/tfl01.jpg",
+      "sha256": "3e03f3a5554b04e707fda8fc0ec16dd2a0660e644389172887ebdd97d909bce0",
+      "bytes": 492814,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/tfl01.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\tfl01.jpg"
+    },
+    "lighting-2000/tfl01-cc.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/tfl01-cc.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/tfl01-cc.jpg",
+      "sha256": "c6d8ea989a4c026a68e52889c9b865da69db40fcc8c55b9c9ca8fd33f8e9b4ca",
+      "bytes": 774262,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/tfl01-cc.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\tfl01-cc.jpg"
+    },
+    "lighting-2000/tfl02.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/tfl02.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/tfl02.jpg",
+      "sha256": "afff9328bb833d8454ee0a6071110d04bcdff3d773f6c6d225da7d34d321359f",
+      "bytes": 423863,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/tfl02.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\tfl02.jpg"
+    },
+    "pdf-products/pdf-p01-800165d.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p01-800165d.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p01-800165d.jpg",
+      "sha256": "04dd413db5488efc74ad382cf538472f1354b43cecf874bea38c858903044824",
+      "bytes": 84420,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p01-800165d.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p01-800165d.jpg"
+    },
+    "lighting-2000/tfl03.jpg": {
+      "key": "site-assets/linkedled/assets/lighting-2000/tfl03.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/lighting-2000/tfl03.jpg",
+      "sha256": "50f06bcb5a825585414773ebf7d0bd014b87934bd738f7745404685eaacd64f0",
+      "bytes": 497687,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "lighting-2000/tfl03.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\lighting-2000\\tfl03.jpg"
+    },
+    "pdf-products/pdf-p07-802047.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p07-802047.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p07-802047.jpg",
+      "sha256": "a257ed2364eda6632e3558060fe42627b4b0fa1e5d9b17add60f5ba79804cdc7",
+      "bytes": 70493,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p07-802047.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p07-802047.jpg"
+    },
+    "pdf-products/pdf-p03-809800.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p03-809800.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p03-809800.jpg",
+      "sha256": "2afa247991822110c9b91ec505d63f4b1c6767ab2aecbee35ef34bb1c353fef9",
+      "bytes": 62536,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p03-809800.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p03-809800.jpg"
+    },
+    "pdf-products/pdf-p05-800d30c.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p05-800d30c.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p05-800d30c.jpg",
+      "sha256": "0375c3327585ae1d7165fcc3e4ceb3b169d2df992aa2b277b0a9a2c8171633a9",
+      "bytes": 59994,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p05-800d30c.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p05-800d30c.jpg"
+    },
+    "pdf-products/pdf-p09-802845.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p09-802845.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p09-802845.jpg",
+      "sha256": "8452c1fd63d5d3b523bdc4439fd975f4ed3047d8cbeeb5fbc6eac8a7aeb44019",
+      "bytes": 79632,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p09-802845.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p09-802845.jpg"
+    },
+    "pdf-products/pdf-p13-802735.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p13-802735.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p13-802735.jpg",
+      "sha256": "da9cf38215cdaa3d76ae32f4e75555ef5f4398da296a009965361cdcc1324f2c",
+      "bytes": 50316,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p13-802735.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p13-802735.jpg"
+    },
+    "pdf-products/pdf-p11-803840.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p11-803840.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p11-803840.jpg",
+      "sha256": "8f3073fcc0ee76078058adb63a18402a736b912e08eb2f2b81f345296f2fb33d",
+      "bytes": 98643,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p11-803840.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p11-803840.jpg"
+    },
+    "pdf-products/pdf-p15-802739d.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p15-802739d.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p15-802739d.jpg",
+      "sha256": "f3fa380132fa0e9a589f210f5a09e7e972f5c47e8bf2d8cf40b48ec13569f52e",
+      "bytes": 79913,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p15-802739d.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p15-802739d.jpg"
+    },
+    "pdf-products/pdf-p17-802928.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p17-802928.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p17-802928.jpg",
+      "sha256": "3973ac2fc9929378f33a9e5386ad1c984ce678d7717880469be6b130de458a23",
+      "bytes": 116774,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p17-802928.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p17-802928.jpg"
+    },
+    "pdf-products/pdf-p19-803142.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p19-803142.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p19-803142.jpg",
+      "sha256": "25e581ade2a8f9aeff97800428463b031574bd01bcb2956586fecbf33c9aa618",
+      "bytes": 100371,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p19-803142.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p19-803142.jpg"
+    },
+    "pdf-products/pdf-p21-803623.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p21-803623.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p21-803623.jpg",
+      "sha256": "00880cd6c294f1b619c7b6571067f1345c9a1c1b6931b12b4d9cb73e4ab39fa8",
+      "bytes": 77959,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p21-803623.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p21-803623.jpg"
+    },
+    "pdf-products/pdf-p23-803825.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p23-803825.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p23-803825.jpg",
+      "sha256": "899c6cc1c3b96822748e82ade62f546c0480f70c4e56dbe0a5ea922eb2cc2ece",
+      "bytes": 115721,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p23-803825.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p23-803825.jpg"
+    },
+    "pdf-products/pdf-p29-970100.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p29-970100.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p29-970100.jpg",
+      "sha256": "cf2f7420258a4f1480519780d4f607ec7742667185509c61a4b7f3544bf578f6",
+      "bytes": 149928,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p29-970100.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p29-970100.jpg"
+    },
+    "pdf-products/pdf-p25-804030.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p25-804030.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p25-804030.jpg",
+      "sha256": "74ddc9393a4ada0975dbd2e2ec9e6f1faf03daaecf39a3e4d84ea5cd8a806da6",
+      "bytes": 97374,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p25-804030.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p25-804030.jpg"
+    },
+    "pdf-products/pdf-p27-970130.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p27-970130.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p27-970130.jpg",
+      "sha256": "accbfc06472b4dfacedd020450646300b81435490ff267bc1c293aded2c2edaf",
+      "bytes": 157775,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p27-970130.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p27-970130.jpg"
+    },
+    "pdf-products/pdf-p31-950090.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p31-950090.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p31-950090.jpg",
+      "sha256": "4c37a8d3c27c5c49c1035715107bbd65768aac8bca53a3add9da4828d28e272d",
+      "bytes": 170220,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p31-950090.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p31-950090.jpg"
+    },
+    "pdf-products/pdf-p33-960670.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p33-960670.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p33-960670.jpg",
+      "sha256": "afe14b77178a3ed737f828a2d9850f708e3359cd4a70042796e144c5f86477e7",
+      "bytes": 114890,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p33-960670.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p33-960670.jpg"
+    },
+    "pdf-products/pdf-p37-950180.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p37-950180.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p37-950180.jpg",
+      "sha256": "301061ccb9442439d2f6b4402dd0dc4cb2ef945475f092753a4741237b0075bc",
+      "bytes": 175804,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p37-950180.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p37-950180.jpg"
+    },
+    "pdf-products/pdf-p35-950115.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p35-950115.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p35-950115.jpg",
+      "sha256": "be0dc056cea4dbc32ed70917e91d00ed8e2f84c8b2674436bd9fa6199ec0933e",
+      "bytes": 146691,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p35-950115.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p35-950115.jpg"
+    },
+    "pdf-products/pdf-p39-4.0230.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p39-4.0230.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p39-4.0230.jpg",
+      "sha256": "16f86f50cd72bdc42006322375509d4a9a5837b2b1c7393634be8271610c8053",
+      "bytes": 76576,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p39-4.0230.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p39-4.0230.jpg"
+    },
+    "pdf-products/pdf-p41-100600.jpg": {
+      "key": "site-assets/linkedled/assets/pdf-products/pdf-p41-100600.jpg",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/pdf-products/pdf-p41-100600.jpg",
+      "sha256": "1d7ffbd9351624a0c4c3796018187aabaef755ef43de991f645afbd7b0daa1bb",
+      "bytes": 225214,
+      "contentType": "image/jpeg",
+      "getStatus": 200,
+      "relativePath": "pdf-products/pdf-p41-100600.jpg",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-assets\\pdf-products\\pdf-p41-100600.jpg"
+    }
+  },
+  "favicons": {
+    "icon.png": {
+      "key": "site-assets/linkedled/brand/icon.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/brand/icon.png",
+      "sha256": "8ecc82668d425b04a582841bb0f6cc4d31577837c3c191685aba54cdc7ee78f6",
+      "bytes": 75294,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "icon.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-favicon\\icon.png"
+    },
+    "apple-icon.png": {
+      "key": "site-assets/linkedled/brand/apple-icon.png",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/brand/apple-icon.png",
+      "sha256": "e123ecd7ee5ce8cada03306c1342c5106b4bfdb553de1584ea2240a5460dace1",
+      "bytes": 19293,
+      "contentType": "image/png",
+      "getStatus": 200,
+      "relativePath": "apple-icon.png",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-favicon\\apple-icon.png"
+    },
+    "favicon.ico": {
+      "key": "site-assets/linkedled/brand/favicon.ico",
+      "url": "https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/brand/favicon.ico",
+      "sha256": "a5b82122e8765be0215c9e1c7aa4eaf6457999afb93283a52e9a4eb6a8a62a41",
+      "bytes": 12636,
+      "contentType": "image/x-icon",
+      "getStatus": 200,
+      "relativePath": "favicon.ico",
+      "localPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\prepared-favicon\\favicon.ico"
+    }
+  }
+}

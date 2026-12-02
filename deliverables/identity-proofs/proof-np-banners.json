@@ -1,0 +1,8 @@
+{
+  "unit_ids": [
+    "np-banners"
+  ],
+  "source_locator": "banner/1.jpg..3.jpg",
+  "basis": "nonproduct_source_context",
+  "observation": "Homepage hero banners supplied strictly for top hero carousel."
+}

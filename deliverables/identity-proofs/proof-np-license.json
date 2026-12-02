@@ -1,0 +1,8 @@
+{
+  "unit_ids": [
+    "np-license"
+  ],
+  "source_locator": "Excel embedded 03_image2.png",
+  "basis": "nonproduct_source_context",
+  "observation": "Business license scan verified for company legal name/USCC only; excluded from public display for privacy."
+}

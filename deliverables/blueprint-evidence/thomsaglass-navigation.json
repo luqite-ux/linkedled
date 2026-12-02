@@ -1,0 +1,82 @@
+{
+  "key": "thomsaglass-navigation",
+  "requestedUrl": "https://thomsaglass.com/en/about",
+  "checkedAt": "2026-12-02T21:47:22.356369+00:00",
+  "status": 200,
+  "finalUrl": "https://thomsaglass.com/en/about",
+  "title": "About Thomsa Glass",
+  "dom": {
+    "bg": "rgb(255, 255, 255)",
+    "h1": "Who We Are",
+    "h2s": [],
+    "navLinks": [
+      {
+        "text": "sales@thomsaglass.com",
+        "href": "mailto:sales@thomsaglass.com"
+      },
+      {
+        "text": "+31 (0) 6 53 65 5000",
+        "href": "tel:+31(0)653655000"
+      },
+      {
+        "text": "EN",
+        "href": "/en/about"
+      },
+      {
+        "text": "NL",
+        "href": "/nl/over-ons"
+      },
+      {
+        "text": "PRODUCTS",
+        "href": "/en/products"
+      },
+      {
+        "text": "PROJECTS",
+        "href": "/en/projects"
+      },
+      {
+        "text": "NEWS",
+        "href": "/en/news"
+      },
+      {
+        "text": "ABOUT",
+        "href": "/en/about"
+      },
+      {
+        "text": "CONTACT",
+        "href": "/en/contact"
+      },
+      {
+        "text": "REQUEST A QUOTE",
+        "href": "/en/discuss"
+      },
+      {
+        "text": "Products",
+        "href": "/en/products"
+      },
+      {
+        "text": "Projects",
+        "href": "/en/projects"
+      },
+      {
+        "text": "News",
+        "href": "/en/news"
+      },
+      {
+        "text": "About",
+        "href": "/en/about"
+      },
+      {
+        "text": "Contact",
+        "href": "/en/contact"
+      },
+      {
+        "text": "Request a Quote",
+        "href": "/en/discuss"
+      }
+    ],
+    "imgs": 3
+  },
+  "screenshotPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\blueprint-evidence\\thomsaglass-navigation.png",
+  "screenshotSha256": "e54c1b3c3e11c6659121f75a1c0fab3892f3f69791bec036b4a92630b61a113b"
+}

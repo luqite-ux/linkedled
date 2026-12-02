@@ -1,0 +1,10 @@
+{
+  "unit_ids": [
+    "unit-glass-p16",
+    "unit-glass-p16-day",
+    "unit-glass-p20-var"
+  ],
+  "source_locator": "P20.jpg / 光电玻璃产品介绍..pptx#slide-10",
+  "basis": "source_variant_table",
+  "observation": "P16 and P20 belong to identical IP65 SMD2121 architectural pavilion glass line; P20.jpg carries COCO watermark so P20 specs fold into P16/P20 family. Daytime exterior photograph of the identical triangular architectural media glass arch featured in P16(2).jpg evening illumination view."
+}

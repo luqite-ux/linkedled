@@ -13,12 +13,12 @@ function packetStyle(dur: string, delay: string, start: number, end: number): CS
   }
 }
 
-// Micro-LED starlight matrix aligned precisely to Slide 3's vertical optoelectronic glass panel
+// Micro-LED starlight matrix aligned pixel-accurately inside Banner 3's vertical optoelectronic glass panel (x: 918..954, y: 192..374)
 const GLASS_PIXELS: Array<{ cx: number; cy: number; fill: string; dur: string; delay: string }> = []
 for (let r = 0; r < 11; r += 1) {
   for (let c = 0; c < 4; c += 1) {
-    const cx = 924 + c * 10
-    const cy = 196 + r * 17.5
+    const cx = 920 + c * 10.5
+    const cy = 194 + r * 17.6
     const palette = ['#fef3c7', '#6ee7b7', '#e0f2fe', '#fcd34d']
     GLASS_PIXELS.push({
       cx,
@@ -32,7 +32,7 @@ for (let r = 0; r < 11; r += 1) {
 
 export function HeroOpticalOverlay({ slideIndex }: HeroOpticalOverlayProps) {
   if (slideIndex === 0) {
-    // Slide 1: Photo-aligned DMX512 linear LED light packets traveling along the Kunshan building facade
+    // Banner 1 (3840x1600 -> 1200x500): Pixel-verified architectural LED strips on the Kunshan plant facade
     return (
       <svg
         viewBox="0 0 1200 500"
@@ -42,7 +42,7 @@ export function HeroOpticalOverlay({ slideIndex }: HeroOpticalOverlayProps) {
       >
         <defs>
           <filter id="ledBloom1" x="-25%" y="-25%" width="150%" height="150%">
-            <feGaussianBlur stdDeviation="3.2" result="blur" />
+            <feGaussianBlur stdDeviation="2.6" result="blur" />
             <feMerge>
               <feMergeNode in="blur" />
               <feMergeNode in="SourceGraphic" />
@@ -62,66 +62,48 @@ export function HeroOpticalOverlay({ slideIndex }: HeroOpticalOverlayProps) {
         </defs>
 
         <g fill="none" strokeLinecap="round" filter="url(#ledBloom1)">
-          {/* 1. Roof Parapet Linear LED Strip */}
+          {/* 1. Main Mid-Floor Glowing Architectural Cornice (pixel-verified: (773,195) -> (1119,44) -> (1200,85)) */}
           <path
-            d="M 565 138 L 1112 2 L 1200 48"
-            stroke="url(#archBeamEmerald)"
-            strokeWidth="3.2"
-            strokeDasharray="115 900"
-            className="led-packet"
-            style={packetStyle('4.8s', '0s', 760, -160)}
-          />
-          {/* 2. Mid-Floor Architectural Cornice LED */}
-          <path
-            d="M 776 129 L 1114 50 L 1200 96"
+            d="M 773 195 L 1119 44 L 1200 85"
             stroke="url(#archBeamEmerald)"
             strokeWidth="2.8"
-            strokeDasharray="90 700"
+            strokeDasharray="96 760"
             className="led-packet"
-            style={packetStyle('4.2s', '1.1s', 560, -140)}
+            style={packetStyle('4.4s', '0s', 600, -140)}
           />
-          {/* 3. Entrance Canopy Linear Perimeter */}
+          {/* 2. Entrance Canopy Linear Perimeter (pixel-verified: (740,289) -> (1120,200) -> (1200,220)) */}
           <path
-            d="M 622 304 L 748 286 L 1126 225 L 1200 245"
+            d="M 740 289 L 1120 200 L 1200 220"
             stroke="url(#archBeamEmerald)"
+            strokeWidth="2.8"
+            strokeDasharray="108 780"
+            className="led-packet"
+            style={packetStyle('4.8s', '0.8s', 620, -150)}
+          />
+          {/* 3. Glowing Emerald Facade Vertical Columns (strictly bounded between canopy & ground) */}
+          <path
+            d="M 1041 245 L 1041 412"
+            stroke="url(#archBeamVert)"
+            strokeWidth="3.0"
+            strokeDasharray="48 280"
+            className="led-packet"
+            style={packetStyle('3.2s', '0.5s', 210, -80)}
+          />
+          <path
+            d="M 1096 234 L 1096 415"
+            stroke="url(#archBeamVert)"
             strokeWidth="3.2"
-            strokeDasharray="125 850"
+            strokeDasharray="52 280"
             className="led-packet"
-            style={packetStyle('5.0s', '0.5s', 720, -160)}
-          />
-          {/* 4. Glowing Emerald Facade Vertical Columns */}
-          <path
-            d="M 1048 250 L 1048 434"
-            stroke="url(#archBeamVert)"
-            strokeWidth="3.4"
-            strokeDasharray="55 320"
-            className="led-packet"
-            style={packetStyle('3.2s', '0.8s', 240, -90)}
-          />
-          <path
-            d="M 1098 242 L 1098 438"
-            stroke="url(#archBeamVert)"
-            strokeWidth="3.6"
-            strokeDasharray="62 320"
-            className="led-packet"
-            style={packetStyle('3.6s', '1.7s', 250, -90)}
-          />
-          {/* 5. Driveway Linear Ground Light Trace */}
-          <path
-            d="M 665 436 Q 860 448 1200 472"
-            stroke="url(#archBeamEmerald)"
-            strokeWidth="2.6"
-            strokeDasharray="105 760"
-            className="led-packet"
-            style={packetStyle('4.6s', '2.0s', 640, -150)}
+            style={packetStyle('3.6s', '1.6s', 220, -80)}
           />
         </g>
       </svg>
     )
   }
 
-  if (slideIndex === 1) {
-    // Slide 2: Luminous extrusion flow pulses gliding along the actual Kunshan automated production lines
+  if (slideIndex === 2) {
+    // Banner 3 (3840x1600 -> 1200x500): Pixel-verified RGB neon frame, emerald arch & optoelectronic glass pixels
     return (
       <svg
         viewBox="0 0 1200 500"
@@ -130,145 +112,69 @@ export function HeroOpticalOverlay({ slideIndex }: HeroOpticalOverlayProps) {
         className="pointer-events-none absolute inset-0 h-full w-full mix-blend-screen"
       >
         <defs>
-          <filter id="ledBloom2" x="-25%" y="-25%" width="150%" height="150%">
+          <filter id="ledBloom3" x="-25%" y="-25%" width="150%" height="150%">
             <feGaussianBlur stdDeviation="2.8" result="blur" />
             <feMerge>
               <feMergeNode in="blur" />
               <feMergeNode in="SourceGraphic" />
             </feMerge>
           </filter>
-          <linearGradient id="linePulse" x1="0%" y1="100%" x2="100%" y2="0%">
+          <linearGradient id="neonEmerald" x1="0%" y1="100%" x2="100%" y2="0%">
             <stop offset="0%" stopColor="#10b981" stopOpacity="0" />
-            <stop offset="50%" stopColor="#6ee7b7" stopOpacity="0.95" />
-            <stop offset="78%" stopColor="#ffffff" stopOpacity="1" />
-            <stop offset="100%" stopColor="#38bdf8" stopOpacity="0" />
+            <stop offset="50%" stopColor="#6ee7b7" stopOpacity="1" />
+            <stop offset="75%" stopColor="#ffffff" stopOpacity="1" />
+            <stop offset="100%" stopColor="#34d399" stopOpacity="0" />
+          </linearGradient>
+          <linearGradient id="neonFrameRgb" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#38bdf8" stopOpacity="0" />
+            <stop offset="45%" stopColor="#e879f9" stopOpacity="1" />
+            <stop offset="75%" stopColor="#ffffff" stopOpacity="1" />
+            <stop offset="100%" stopColor="#c084fc" stopOpacity="0" />
           </linearGradient>
         </defs>
 
-        <g fill="none" strokeLinecap="round" filter="url(#ledBloom2)">
-          {/* Foreground automated extrusion conveyor rail */}
+        <g fill="none" strokeLinecap="round" filter="url(#ledBloom3)">
+          {/* 1. Outer Rectangular Neon Frame (pixel-verified: (712,352) -> (712,117) -> (1076,76) -> (1076,386)) */}
           <path
-            d="M 42 500 L 560 232"
-            stroke="url(#linePulse)"
-            strokeWidth="3.2"
-            strokeDasharray="110 820"
+            d="M 712 352 L 712 117 L 1076 76 L 1076 386"
+            stroke="url(#neonFrameRgb)"
+            strokeWidth="3.4"
+            strokeDasharray="125 1150"
             className="led-packet"
-            style={packetStyle('3.8s', '0s', 660, -150)}
+            style={packetStyle('5.2s', '0.2s', 980, -170)}
           />
+          {/* 2. Emerald Curved Silicone Neon Arch (pixel-verified smooth curve) */}
           <path
-            d="M 105 500 L 575 246"
-            stroke="url(#linePulse)"
-            strokeWidth="2.2"
-            strokeDasharray="85 780"
+            d="M 780 346 C 798 242 854 142 952 124"
+            stroke="url(#neonEmerald)"
+            strokeWidth="3.8"
+            strokeDasharray="78 480"
             className="led-packet"
-            style={packetStyle('4.1s', '1.4s', 620, -130)}
+            style={packetStyle('3.4s', '0.6s', 380, -110)}
           />
-          {/* Parallel left silicone curing track */}
-          <path
-            d="M 0 392 L 435 256"
-            stroke="url(#linePulse)"
-            strokeWidth="2.8"
-            strokeDasharray="92 680"
-            className="led-packet"
-            style={packetStyle('4.4s', '0.7s', 540, -130)}
-          />
-          {/* Upper strip feeding conveyor */}
-          <path
-            d="M 0 322 L 295 262"
-            stroke="url(#linePulse)"
-            strokeWidth="2.2"
-            strokeDasharray="68 500"
-            className="led-packet"
-            style={packetStyle('3.6s', '1.9s', 380, -110)}
-          />
+        </g>
+
+        {/* 3. Twinkling Micro-LED Starlight Dots strictly inside the Optoelectronic Glass Panel */}
+        <g filter="url(#ledBloom3)">
+          {GLASS_PIXELS.map((px, idx) => (
+            <circle
+              key={idx}
+              cx={px.cx}
+              cy={px.cy}
+              r="1.8"
+              fill={px.fill}
+              className="led-pixel-node"
+              style={{
+                ['--dur' as string]: px.dur,
+                ['--delay' as string]: px.delay,
+              }}
+            />
+          ))}
         </g>
       </svg>
     )
   }
 
-  // Slide 3: Real neon tube light-packets chasing along the RGB frame, emerald arch, S-wave neon + twinkling glass matrix
-  return (
-    <svg
-      viewBox="0 0 1200 500"
-      preserveAspectRatio="none"
-      aria-hidden="true"
-      className="pointer-events-none absolute inset-0 h-full w-full mix-blend-screen"
-    >
-      <defs>
-        <filter id="ledBloom3" x="-25%" y="-25%" width="150%" height="150%">
-          <feGaussianBlur stdDeviation="3.4" result="blur" />
-          <feMerge>
-            <feMergeNode in="blur" />
-            <feMergeNode in="SourceGraphic" />
-          </feMerge>
-        </filter>
-        <linearGradient id="neonEmerald" x1="0%" y1="100%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#10b981" stopOpacity="0" />
-          <stop offset="50%" stopColor="#6ee7b7" stopOpacity="1" />
-          <stop offset="75%" stopColor="#ffffff" stopOpacity="1" />
-          <stop offset="100%" stopColor="#34d399" stopOpacity="0" />
-        </linearGradient>
-        <linearGradient id="neonFrameRgb" x1="0%" y1="0%" x2="100%" y2="100%">
-          <stop offset="0%" stopColor="#38bdf8" stopOpacity="0" />
-          <stop offset="45%" stopColor="#e879f9" stopOpacity="1" />
-          <stop offset="75%" stopColor="#ffffff" stopOpacity="1" />
-          <stop offset="100%" stopColor="#c084fc" stopOpacity="0" />
-        </linearGradient>
-        <linearGradient id="neonWarmWave" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#f97316" stopOpacity="0" />
-          <stop offset="45%" stopColor="#fde047" stopOpacity="1" />
-          <stop offset="75%" stopColor="#ffffff" stopOpacity="1" />
-          <stop offset="100%" stopColor="#fb7185" stopOpacity="0" />
-        </linearGradient>
-      </defs>
-
-      <g fill="none" strokeLinecap="round" filter="url(#ledBloom3)">
-        {/* 1. Outer Rectangular Neon Frame (Top + Right Edge) */}
-        <path
-          d="M 710 368 L 710 120 L 1082 74 L 1082 408"
-          stroke="url(#neonFrameRgb)"
-          strokeWidth="3.6"
-          strokeDasharray="135 1200"
-          className="led-packet"
-          style={packetStyle('5.2s', '0.2s', 1050, -180)}
-        />
-        {/* 2. Emerald Curved Silicone Neon Arch */}
-        <path
-          d="M 782 376 Q 828 178 956 124"
-          stroke="url(#neonEmerald)"
-          strokeWidth="4.2"
-          strokeDasharray="88 520"
-          className="led-packet"
-          style={packetStyle('3.4s', '0.6s', 420, -120)}
-        />
-        {/* 3. Warm Amber-Red S-Wave Flexible Neon */}
-        <path
-          d="M 616 368 C 675 232 765 218 840 344 C 905 420 995 230 1082 260 C 1135 278 1170 350 1200 385"
-          stroke="url(#neonWarmWave)"
-          strokeWidth="3.8"
-          strokeDasharray="120 1000"
-          className="led-packet"
-          style={packetStyle('4.8s', '1.2s', 820, -160)}
-        />
-      </g>
-
-      {/* 4. Twinkling Micro-LED Starlight Dots inside the Center Optoelectronic Glass Panel */}
-      <g filter="url(#ledBloom3)">
-        {GLASS_PIXELS.map((px, idx) => (
-          <circle
-            key={idx}
-            cx={px.cx}
-            cy={px.cy}
-            r="1.9"
-            fill={px.fill}
-            className="led-pixel-node"
-            style={{
-              ['--dur' as string]: px.dur,
-              ['--delay' as string]: px.delay,
-            }}
-          />
-        ))}
-      </g>
-    </svg>
-  )
+  // Banner 2 (Factory workshop interior): Keep crisp & natural without synthetic overlay lines
+  return null
 }

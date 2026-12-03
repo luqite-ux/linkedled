@@ -2,12 +2,25 @@
 
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-import { Check, ChevronLeft, ChevronRight, Expand, Printer, X } from 'lucide-react'
+import { Check, ChevronLeft, ChevronRight, Expand, Mail, MapPin, Phone, Printer, X } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { RfqQuoteForm } from '@/components/rfq-quote-form'
 import type { ProductRecord } from '@/lib/data-backend'
 
-export function ProductDetailClient({ product }: { product: ProductRecord }) {
+interface ProductContactInfo {
+  legalName: string
+  phone: string
+  email: string
+  address: string
+}
+
+export function ProductDetailClient({
+  product,
+  contact,
+}: {
+  product: ProductRecord
+  contact?: ProductContactInfo
+}) {
   const images = (product.gallery.length > 0 ? product.gallery : [product.image]).slice(0, 3)
   const extraImages = product.gallery.slice(3)
   const [activeImg, setActiveImg] = useState(0)
@@ -214,15 +227,97 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
 
       {/* Direct Product RFQ Form */}
       <div id="pdp-rfq" className="mt-16 border-t border-white/10 pt-12 print:hidden">
-        <div className="grid gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-5">
-            <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Direct Factory Inquiry</p>
-            <h2 className="mt-2 text-2xl font-semibold tracking-tight text-foreground">
-              Request Sample or OEM Quote for {product.sku}
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Share your required run length, input voltage, target wavelength, or mounting CAD drawing. Standard samples ship within 7 days; bulk OEM schedules ship within 15 days.
-            </p>
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+          <div className="flex flex-col gap-5 lg:col-span-5">
+            <div>
+              <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Direct Factory Inquiry</p>
+              <h2 className="mt-2 text-2xl font-semibold tracking-tight text-foreground md:text-3xl">
+                Request Sample or OEM Quote for {product.sku}
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                Share your required run length, input voltage, target wavelength, or mounting CAD drawing. Standard samples ship within 7 days; bulk OEM schedules ship within 15 days.
+              </p>
+            </div>
+
+            {/* Selected Model Quick-Summary Card */}
+            <div className="rounded-xl border border-white/10 bg-[#0b111c]/90 p-5">
+              <div className="flex items-center gap-4 border-b border-white/10 pb-4">
+                <div className="size-16 shrink-0 overflow-hidden rounded-lg border border-white/10 bg-white">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    className={cn(
+                      'h-full w-full',
+                      product.image.includes('/pdf-products/') ? 'object-contain p-1.5' : 'object-cover',
+                    )}
+                  />
+                </div>
+                <div className="min-w-0">
+                  <span className="inline-flex rounded border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-400">
+                    SKU · {product.sku}
+                  </span>
+                  <p className="mt-1 truncate text-sm font-semibold text-white">{product.name}</p>
+                  <p className="truncate text-xs text-slate-400">{product.categoryName}</p>
+                </div>
+              </div>
+
+              <dl className="mt-4 grid grid-cols-2 gap-3 text-xs">
+                <div className="rounded-lg border border-white/5 bg-[#070a0f]/80 px-3 py-2.5">
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-slate-400">Standard MOQ</dt>
+                  <dd className="mt-1 font-semibold text-white">100 m / spec</dd>
+                </div>
+                <div className="rounded-lg border border-white/5 bg-[#070a0f]/80 px-3 py-2.5">
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-slate-400">Sample Dispatch</dt>
+                  <dd className="mt-1 font-semibold text-emerald-400">7 Days</dd>
+                </div>
+                <div className="rounded-lg border border-white/5 bg-[#070a0f]/80 px-3 py-2.5">
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-slate-400">Bulk OEM Lead</dt>
+                  <dd className="mt-1 font-semibold text-white">15 Days</dd>
+                </div>
+                <div className="rounded-lg border border-white/5 bg-[#070a0f]/80 px-3 py-2.5">
+                  <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-slate-400">Optical QC</dt>
+                  <dd className="mt-1 font-semibold text-white">EVERFINE &lt; 5 SDCM</dd>
+                </div>
+              </dl>
+
+              <ul className="mt-4 space-y-2 border-t border-white/10 pt-4 text-xs text-slate-300">
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 size-3.5 shrink-0 text-emerald-400" />
+                  <span>Custom cut lengths, lead-wire specs &amp; molded IP67 end-cap assembly</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 size-3.5 shrink-0 text-emerald-400" />
+                  <span>IES photometric data &amp; pre-production sample validation before mass run</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <Check className="mt-0.5 size-3.5 shrink-0 text-emerald-400" />
+                  <span>CE, RoHS, cUL/UL, ISO 9001:2015 &amp; IATF 16949 factory documentation</span>
+                </li>
+              </ul>
+            </div>
+
+            {contact ? (
+              <div className="rounded-xl border border-white/10 bg-[#0b111c]/70 p-4 text-xs">
+                <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-emerald-400">
+                  Kunshan Engineering Sales Desk
+                </p>
+                <div className="mt-3 space-y-2 text-slate-300">
+                  <div className="flex items-center gap-2.5">
+                    <Phone className="size-3.5 shrink-0 text-emerald-400" />
+                    <span className="font-mono font-medium text-white">{contact.phone}</span>
+                  </div>
+                  <div className="flex items-center gap-2.5">
+                    <Mail className="size-3.5 shrink-0 text-emerald-400" />
+                    <span className="font-medium text-white">{contact.email}</span>
+                  </div>
+                  <div className="flex items-start gap-2.5">
+                    <MapPin className="mt-0.5 size-3.5 shrink-0 text-emerald-400" />
+                    <span className="leading-relaxed text-slate-400">{contact.address}</span>
+                  </div>
+                </div>
+              </div>
+            ) : null}
           </div>
           <div className="lg:col-span-7">
             <RfqQuoteForm

@@ -121,3 +121,100 @@ details > summary {
 details > summary::-webkit-details-marker {
   display: none;
 }
+
+/* Hero Banner Optical Flow (流光特效) */
+@keyframes heroOpticalSweep {
+  0% {
+    transform: translateX(-115%) skewX(-16deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  58% {
+    opacity: 0.92;
+  }
+  72% {
+    transform: translateX(135%) skewX(-16deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(135%) skewX(-16deg);
+    opacity: 0;
+  }
+}
+
+@keyframes heroEdgeBeamTrace {
+  0% {
+    transform: translateX(-45%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(115%);
+    opacity: 0;
+  }
+}
+
+@keyframes heroAuraBreathe {
+  0%,
+  100% {
+    opacity: 0.32;
+    transform: scale(0.98);
+  }
+  50% {
+    opacity: 0.68;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes heroCtaGlint {
+  0%,
+  62% {
+    transform: translateX(-140%) skewX(-20deg);
+    opacity: 0;
+  }
+  72% {
+    opacity: 0.85;
+  }
+  88%,
+  100% {
+    transform: translateX(240%) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+.hero-optical-sweep {
+  animation: heroOpticalSweep 7.6s cubic-bezier(0.37, 0, 0.25, 1) infinite;
+  will-change: transform, opacity;
+}
+
+.hero-edge-beam {
+  animation: heroEdgeBeamTrace 5.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  will-change: transform, opacity;
+}
+
+.hero-aura-breathe {
+  animation: heroAuraBreathe 6.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.hero-cta-glint {
+  animation: heroCtaGlint 5.6s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-optical-sweep,
+  .hero-edge-beam,
+  .hero-aura-breathe,
+  .hero-cta-glint {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}

@@ -95,7 +95,15 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           <span className="font-mono font-semibold text-foreground">{product.sku}</span>
         </nav>
 
-        <ProductDetailClient product={product} />
+        <ProductDetailClient
+          product={product}
+          contact={{
+            legalName: tenant.legalName,
+            phone: tenant.contactPhone,
+            email: tenant.contactEmail,
+            address: tenant.address,
+          }}
+        />
       </div>
     </div>
   )

@@ -124,7 +124,7 @@ export function HeroCarousel({
                     style={i === 0 ? headlineStyle : undefined}
                     className={cn(
                       'hq-typography mt-2 text-balance font-semibold leading-[1.12] tracking-tight text-foreground',
-                      'text-2xl md:text-3xl lg:text-[clamp(1.75rem,2.7vw,3.1rem)]',
+                      'text-2xl md:text-3xl lg:text-[44px]',
                       onDark && 'lg:text-white',
                     )}
                   >
@@ -134,7 +134,7 @@ export function HeroCarousel({
                     style={i === 0 ? supportingStyle : undefined}
                     className={cn(
                       'hq-typography mt-3 text-pretty leading-relaxed text-muted-foreground',
-                      'text-sm md:text-base lg:text-[clamp(0.9rem,1.05vw,1.125rem)]',
+                      'text-sm md:text-base lg:text-[18px]',
                       onDark ? 'lg:text-white/92' : 'lg:text-foreground',
                     )}
                   >

@@ -72,7 +72,10 @@ export default async function RootLayout({
           .filter((x) => typeof x?.label === 'string' && typeof x?.href === 'string')
           .map((x) => ({ label: String(x.label), href: String(x.href) }))
       : undefined
-  const navStyle = siteTypographyStyle(navModule?.styles, 'items[].label')
+  const navStyleKey =
+    Object.keys(navModule?.styles ?? {}).find((k) => /^items\.[^.]+\.label$/.test(k)) ?? 'items[].label'
+  const navStyle =
+    siteTypographyStyle(navModule?.styles, navStyleKey) ?? siteTypographyStyle(navModule?.styles, 'items[].label')
 
   const orgSchema = buildOrganizationAndWebsiteSchema({
     siteUrl: `https://${tenant.domain}`,

@@ -1,0 +1,57 @@
+{
+  "context": {
+    "projectId": "project-6872bf15-ef43-4846-85ff-86f04d03256d",
+    "runId": "run-277a6625-e8ff-4a94-89ee-1fb9b3d4ae2f",
+    "purpose": "build"
+  },
+  "scope": "current-run-only",
+  "otherRunIds": [],
+  "checkedAt": "2026-12-03T00:20:08.351Z",
+  "complete": true,
+  "issues": [],
+  "pending": 0,
+  "failedQueryCount": 0,
+  "queries": [
+    {
+      "receiptPath": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\case-query-query-54d09305-193a-4440-a26b-dcfedfbcf1fe.json",
+      "requestId": "query-54d09305-193a-4440-a26b-dcfedfbcf1fe",
+      "request": {
+        "match": "fuzzy",
+        "sort": "relevance",
+        "limit": "10",
+        "query": "LED silicone neon strip linear lighting optoelectronic glass"
+      },
+      "status": 200,
+      "traceStatus": "recorded",
+      "decision": "none",
+      "decisionSent": true,
+      "caseSlugs": [],
+      "reason": "All 9 searched ANLI Library cases cover unrelated industries (PCBA, CNC metal, jewelry, wood veneer, packaging machinery) with zero LED lighting, silicone neon, or architectural glass fixtures; architecture relies on 4 live-captured overseas lighting/glass peers plus owner-specified visual/Three.js benchmarks.",
+      "externalReferences": [
+        "https://www.led-linear.com",
+        "https://www.flexfireleds.com",
+        "https://architecturalmediaglass.com",
+        "https://www.thomsaglass.com"
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "eventId": "event-3b87bcb2-682c-426a-8201-3a8723c81808",
+      "requestId": "query-54d09305-193a-4440-a26b-dcfedfbcf1fe",
+      "pageUrl": "https://linkedled.vercel.app",
+      "notes": "viewport=desktop; gitSha=81240e5964a023d033410d3e9bd71a5a10a14e5d; viewport=desktop; gitSha=81240e5964a023d033410d3e9bd71a5a10a14e5d; Verified live Production desktop homepage (1440px, #ffffff, Three.js 3D optical co-extrusion & P4-P60 glass lab, 9-category architecture, 7 compliance cards)",
+      "image": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\case-usage-assets\\event-3b87bcb2-682c-426a-8201-3a8723c81808.image",
+      "sent": true
+    },
+    {
+      "eventId": "event-c9bde628-828e-4fcc-b531-26b3e249a46f",
+      "requestId": "query-54d09305-193a-4440-a26b-dcfedfbcf1fe",
+      "pageUrl": "https://linkedled.vercel.app",
+      "notes": "viewport=mobile_390; gitSha=81240e5964a023d033410d3e9bd71a5a10a14e5d; viewport=mobile_390; gitSha=81240e5964a023d033410d3e9bd71a5a10a14e5d; Verified live Production mobile_390 homepage (390px strict width fit with min-w-0 grid cards, zero overflow, clean stacking & loaded facility/FAQ)",
+      "image": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\case-usage-assets\\event-c9bde628-828e-4fcc-b531-26b3e249a46f.image",
+      "sent": true
+    }
+  ],
+  "note": "Current run only; other runs are not certified. Adoption is agent-reported, not Owner acceptance or proven design improvement."
+}

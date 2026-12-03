@@ -251,7 +251,7 @@ export function OptoThreeLab() {
     keyLight.castShadow = true
     keyLight.shadow.mapSize.set(1024, 1024)
     scene.add(keyLight)
-    const rimLight = new THREE.DirectionalLight(0x34d399, 0.45)
+    const rimLight = new THREE.DirectionalLight(0x64748b, 0.28)
     rimLight.position.set(-5, 3, -4)
     scene.add(rimLight)
 
@@ -509,17 +509,15 @@ export function OptoThreeLab() {
       rightBar.position.x = panelW / 2 + 0.04
       root.add(topBar, botBar, leftBar, rightBar)
 
-      // Twin chamfered low-iron tempered glass panes
+      // Twin chamfered low-iron tempered glass panes (GPU-light transparent specular glass)
       const paneGeo = new THREE.BoxGeometry(panelW, panelH, 0.045)
-      const paneMat = new THREE.MeshPhysicalMaterial({
-        color: 0xcbeee6,
+      const paneMat = new THREE.MeshStandardMaterial({
+        color: 0xb8ece0,
         transparent: true,
-        opacity: 0.16,
-        roughness: 0.06,
-        metalness: 0.05,
-        transmission: 0.78,
-        ior: 1.52,
-        clearcoat: 1,
+        opacity: 0.14,
+        roughness: 0.08,
+        metalness: 0.22,
+        depthWrite: false,
       })
       const frontPane = new THREE.Mesh(paneGeo, paneMat)
       frontPane.position.z = 0.055
@@ -767,12 +765,14 @@ export function OptoThreeLab() {
               <div
                 key="three-canvas-host"
                 ref={hostRef}
+                data-testid="opto-three-canvas-host"
                 className="lab-stage h-full w-full cursor-grab active:cursor-grabbing"
                 aria-label="Interactive 3D optical engineering preview"
               />
             ) : (
               <div
                 key="three-fallback-panel"
+                data-testid="opto-three-fallback"
                 className="flex h-full w-full flex-col items-center justify-center bg-[#06090f] p-6 text-center"
                 data-fallback-mode="true"
               >

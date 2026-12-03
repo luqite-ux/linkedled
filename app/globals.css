@@ -122,25 +122,33 @@ details > summary::-webkit-details-marker {
   display: none;
 }
 
-/* Hero Banner Optical Flow (流光特效) */
-@keyframes heroOpticalSweep {
+/* Photo-aligned Architectural LED Light-Packet Flow */
+@keyframes ledPacketFlow {
   0% {
-    transform: translateX(-115%) skewX(-16deg);
+    stroke-dashoffset: var(--dash-start, 680);
     opacity: 0;
   }
-  12% {
+  10% {
     opacity: 1;
   }
-  58% {
-    opacity: 0.92;
-  }
-  72% {
-    transform: translateX(135%) skewX(-16deg);
-    opacity: 0;
+  84% {
+    opacity: 0.95;
   }
   100% {
-    transform: translateX(135%) skewX(-16deg);
+    stroke-dashoffset: var(--dash-end, -180);
     opacity: 0;
+  }
+}
+
+@keyframes ledPixelTwinkle {
+  0%,
+  100% {
+    opacity: 0.18;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
   }
 }
 
@@ -150,10 +158,10 @@ details > summary::-webkit-details-marker {
     opacity: 0;
   }
   15% {
-    opacity: 1;
+    opacity: 0.85;
   }
   85% {
-    opacity: 1;
+    opacity: 0.85;
   }
   100% {
     transform: translateX(115%);
@@ -161,59 +169,27 @@ details > summary::-webkit-details-marker {
   }
 }
 
-@keyframes heroAuraBreathe {
-  0%,
-  100% {
-    opacity: 0.32;
-    transform: scale(0.98);
-  }
-  50% {
-    opacity: 0.68;
-    transform: scale(1.05);
-  }
+.led-packet {
+  animation: ledPacketFlow var(--dur, 4.6s) cubic-bezier(0.35, 0, 0.25, 1) var(--delay, 0s) infinite;
+  will-change: stroke-dashoffset, opacity;
 }
 
-@keyframes heroCtaGlint {
-  0%,
-  62% {
-    transform: translateX(-140%) skewX(-20deg);
-    opacity: 0;
-  }
-  72% {
-    opacity: 0.85;
-  }
-  88%,
-  100% {
-    transform: translateX(240%) skewX(-20deg);
-    opacity: 0;
-  }
-}
-
-.hero-optical-sweep {
-  animation: heroOpticalSweep 7.6s cubic-bezier(0.37, 0, 0.25, 1) infinite;
+.led-pixel-node {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: ledPixelTwinkle var(--dur, 2.8s) ease-in-out var(--delay, 0s) infinite;
   will-change: transform, opacity;
 }
 
 .hero-edge-beam {
-  animation: heroEdgeBeamTrace 5.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-  will-change: transform, opacity;
-}
-
-.hero-aura-breathe {
-  animation: heroAuraBreathe 6.2s ease-in-out infinite;
-  will-change: transform, opacity;
-}
-
-.hero-cta-glint {
-  animation: heroCtaGlint 5.6s ease-in-out infinite;
+  animation: heroEdgeBeamTrace 6.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
   will-change: transform, opacity;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-optical-sweep,
-  .hero-edge-beam,
-  .hero-aura-breathe,
-  .hero-cta-glint {
+  .led-packet,
+  .led-pixel-node,
+  .hero-edge-beam {
     animation: none !important;
     opacity: 0 !important;
   }

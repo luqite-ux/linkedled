@@ -5,6 +5,7 @@ import { useCallback, useEffect, useState, type CSSProperties } from 'react'
 import { ArrowRight, ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { HERO_SLIDES } from '@/lib/site-data'
+import { HeroOpticalOverlay } from '@/components/hero-optical-overlay'
 
 interface HeroCarouselProps {
   overrideEyebrow?: string
@@ -89,32 +90,8 @@ export function HeroCarousel({
                   fetchPriority={i === 0 ? 'high' : undefined}
                   className="h-full w-full object-cover"
                 />
-                {/* Optical Flow Layer 1: Breathing ambient LED luminance aura */}
-                <div
-                  aria-hidden="true"
-                  className={cn(
-                    'hero-aura-breathe pointer-events-none absolute inset-0 mix-blend-screen',
-                    i === 0
-                      ? 'bg-[radial-gradient(ellipse_48%_56%_at_76%_62%,rgba(16,185,129,0.34)_0%,rgba(56,189,248,0.14)_45%,transparent_75%)]'
-                      : i === 1
-                        ? 'bg-[radial-gradient(ellipse_50%_58%_at_34%_56%,rgba(56,189,248,0.28)_0%,rgba(16,185,129,0.2)_38%,rgba(192,132,252,0.16)_62%,transparent_80%)]'
-                        : 'bg-[radial-gradient(ellipse_50%_58%_at_70%_54%,rgba(16,185,129,0.28)_0%,rgba(245,158,11,0.18)_42%,rgba(232,121,249,0.18)_66%,transparent_82%)]',
-                  )}
-                />
-                {/* Optical Flow Layer 2: Diagonal optical prism sheen sweep */}
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 overflow-hidden mix-blend-screen"
-                >
-                  <div
-                    className={cn(
-                      'hero-optical-sweep absolute -inset-y-12 left-0 w-[44%]',
-                      i === 0
-                        ? 'bg-[linear-gradient(108deg,transparent_18%,rgba(16,185,129,0.16)_42%,rgba(226,252,244,0.28)_50%,rgba(56,189,248,0.16)_58%,transparent_82%)]'
-                        : 'bg-[linear-gradient(108deg,transparent_16%,rgba(245,158,11,0.16)_36%,rgba(16,185,129,0.24)_48%,rgba(255,255,255,0.26)_52%,rgba(192,132,252,0.2)_64%,transparent_84%)]',
-                    )}
-                  />
-                </div>
+                {/* Photo-aligned architectural DMX512 LED light-packet & neon trace overlay */}
+                {active && !reduced ? <HeroOpticalOverlay slideIndex={i} /> : null}
                 {onDark ? (
                   <div
                     aria-hidden="true"
@@ -130,9 +107,9 @@ export function HeroCarousel({
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#070a0f] to-transparent"
                 />
-                {/* Optical Flow Layer 3: Linear LED light-trace gliding along the bottom border */}
-                <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-[2px] overflow-hidden">
-                  <div className="hero-edge-beam h-full w-[42%] bg-[linear-gradient(90deg,transparent_0%,rgba(16,185,129,0.35)_25%,rgba(167,243,208,0.95)_50%,rgba(56,189,248,0.75)_72%,transparent_100%)] shadow-[0_0_14px_rgba(16,185,129,0.9)]" />
+                {/* Subtle 1px bottom hairline LED trace */}
+                <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px overflow-hidden">
+                  <div className="hero-edge-beam h-full w-[36%] bg-[linear-gradient(90deg,transparent_0%,rgba(16,185,129,0.4)_30%,rgba(167,243,208,0.95)_52%,rgba(56,189,248,0.65)_75%,transparent_100%)]" />
                 </div>
               </div>
 
@@ -171,14 +148,10 @@ export function HeroCarousel({
                     <Link
                       href={s.ctaHref}
                       tabIndex={active ? 0 : -1}
-                      className="relative inline-flex items-center gap-2 overflow-hidden whitespace-nowrap rounded-md bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 shadow-[0_0_24px_rgba(16,185,129,0.34)] transition-all hover:bg-emerald-400"
+                      className="inline-flex items-center gap-2 whitespace-nowrap rounded-md bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 shadow-[0_0_24px_rgba(16,185,129,0.34)] transition-all hover:bg-emerald-400"
                     >
-                      <span
-                        aria-hidden="true"
-                        className="hero-cta-glint pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-white/50 to-transparent"
-                      />
-                      <span className="relative z-10">{ctaLabel}</span>
-                      <ArrowRight className="relative z-10 size-4" aria-hidden="true" />
+                      {ctaLabel}
+                      <ArrowRight className="size-4" aria-hidden="true" />
                     </Link>
                   </div>
                 </div>

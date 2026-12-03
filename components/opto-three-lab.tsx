@@ -212,6 +212,12 @@ export function OptoThreeLab() {
     const container = hostRef.current
     if (!container || reducedMotion) return
 
+    const params = new URLSearchParams(window.location.search)
+    if (params.get('webglFallback') === '1') {
+      setWebglReady(false)
+      return
+    }
+
     let renderer: THREE.WebGLRenderer | null = null
     try {
       const testCanvas = document.createElement('canvas')

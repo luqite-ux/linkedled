@@ -228,7 +228,7 @@ export function ProductDetailClient({
       {/* Direct Product RFQ Form */}
       <div id="pdp-rfq" className="mt-16 border-t border-white/10 pt-12 print:hidden">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
-          <div className="flex flex-col gap-5 lg:col-span-5">
+          <div className="flex min-w-0 flex-col gap-5 lg:col-span-5">
             <div>
               <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Direct Factory Inquiry</p>
               <h2 className="mt-2 text-2xl font-semibold tracking-tight text-foreground md:text-3xl">
@@ -319,7 +319,7 @@ export function ProductDetailClient({
               </div>
             ) : null}
           </div>
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <RfqQuoteForm
               formId={`pdp-${product.slug}`}
               defaultFamily={product.categoryName}

@@ -32,14 +32,14 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
   }
 
   return (
-    <div className="bg-white">
+    <div className="bg-transparent">
       {/* Main Fold */}
       <div className="grid gap-10 lg:grid-cols-12">
         {/* Left: Primary Studio Square Stage (<=3 hero views) */}
         <div className="lg:col-span-6">
           <div
             className={cn(
-              'relative aspect-square w-full overflow-hidden rounded-lg border border-neutral-200 bg-white',
+              'relative aspect-square w-full overflow-hidden rounded-lg border border-white/10 bg-white',
               images[activeImg].includes('/pdf-products/') ? 'p-6' : 'p-0',
             )}
           >
@@ -59,7 +59,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
               type="button"
               onClick={() => openLightbox(activeImg)}
               aria-label="Open full-size image lightbox"
-              className="absolute bottom-4 right-4 inline-flex items-center gap-1.5 rounded-md border border-neutral-200 bg-white px-3 py-1.5 text-xs font-medium text-foreground hover:border-primary hover:text-primary"
+              className="absolute bottom-4 right-4 inline-flex items-center gap-1.5 rounded-md border border-white/10 bg-[#0d131f]/90 px-3 py-1.5 text-xs font-medium text-foreground hover:border-primary hover:text-primary"
             >
               <Expand className="size-3.5" />
               Zoom
@@ -75,7 +75,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
                   onClick={() => setActiveImg(i)}
                   className={cn(
                     'aspect-square overflow-hidden rounded-md border bg-white p-2',
-                    activeImg === i ? 'border-primary ring-1 ring-primary' : 'border-neutral-200 hover:border-neutral-300',
+                    activeImg === i ? 'border-primary ring-1 ring-primary' : 'border-white/10 hover:border-white/15',
                   )}
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -104,7 +104,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">{product.overview}</p>
 
           {product.features.length > 0 ? (
-            <ul className="mt-6 space-y-2.5 border-y border-neutral-200 py-5">
+            <ul className="mt-6 space-y-2.5 border-y border-white/10 py-5">
               {product.features.map((f, idx) => (
                 <li key={idx} className="flex items-start gap-2.5 text-sm text-foreground">
                   <Check className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
@@ -114,7 +114,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
             </ul>
           ) : null}
 
-          <dl className="mt-6 grid grid-cols-2 gap-4 rounded-lg border border-neutral-200 bg-white p-4 text-xs">
+          <dl className="mt-6 grid grid-cols-2 gap-4 rounded-lg border border-white/10 bg-[#0d131f]/90 p-4 text-xs">
             <div>
               <dt className="font-mono uppercase tracking-[0.12em] text-muted-foreground">Minimum Order</dt>
               <dd className="mt-1 font-semibold text-foreground">{product.moq}</dd>
@@ -135,7 +135,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
             <button
               type="button"
               onClick={() => window.print()}
-              className="inline-flex h-11 items-center gap-2 rounded-md border border-neutral-300 bg-white px-5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+              className="inline-flex h-11 items-center gap-2 rounded-md border border-white/15 bg-[#070c14] px-5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
             >
               <Printer className="size-4" aria-hidden="true" />
               Print / Save Spec Sheet
@@ -145,19 +145,19 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
       </div>
 
       {/* Technical Specifications Table */}
-      <div className="mt-14 border-t border-neutral-200 pt-12">
+      <div className="mt-14 border-t border-white/10 pt-12">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <h2 className="text-xl font-semibold tracking-tight text-foreground">Engineering Specifications</h2>
             <p className="mt-1 text-sm text-muted-foreground">
               Verified optical, mechanical, and electrical parameters mapped directly from KunShan LinkedLED engineering documentation.
             </p>
-            <div className="mt-5 overflow-hidden rounded-lg border border-neutral-200 bg-white">
+            <div className="mt-5 overflow-hidden rounded-lg border border-white/10 bg-[#0d131f]/90">
               <table className="w-full text-left text-sm">
                 <tbody>
                   {Object.entries(product.specs).map(([k, v]) => (
-                    <tr key={k} className="border-b border-neutral-200 last:border-b-0">
-                      <th className="w-2/5 bg-white px-4 py-3 font-medium text-muted-foreground">{k}</th>
+                    <tr key={k} className="border-b border-white/10 last:border-b-0">
+                      <th className="w-2/5 bg-[#0d131f] px-4 py-3 font-medium text-muted-foreground">{k}</th>
                       <td className="px-4 py-3 font-mono text-xs font-medium text-foreground">{String(v)}</td>
                     </tr>
                   ))}
@@ -168,7 +168,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
 
           <div className="space-y-6 lg:col-span-5">
             {product.applications.length > 0 ? (
-              <div className="rounded-lg border border-neutral-200 bg-white p-6">
+              <div className="rounded-lg border border-white/10 bg-[#0d131f]/90 p-6">
                 <h2 className="text-base font-semibold text-foreground">Target Applications</h2>
                 <ul className="mt-3 list-disc space-y-1.5 pl-4 text-sm text-muted-foreground">
                   {product.applications.map((a, i) => (
@@ -179,7 +179,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
             ) : null}
 
             {product.advantages.length > 0 ? (
-              <div className="rounded-lg border border-neutral-200 bg-white p-6">
+              <div className="rounded-lg border border-white/10 bg-[#0d131f]/90 p-6">
                 <h2 className="text-base font-semibold text-foreground">OEM Production Advantages</h2>
                 <ul className="mt-3 list-disc space-y-1.5 pl-4 text-sm text-muted-foreground">
                   {product.advantages.map((a, i) => (
@@ -194,7 +194,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
 
       {/* Additional Product Visual Details below main specs if >3 photos */}
       {extraImages.length > 0 ? (
-        <div className="mt-14 border-t border-neutral-200 pt-12">
+        <div className="mt-14 border-t border-white/10 pt-12">
           <h2 className="text-xl font-semibold tracking-tight text-foreground">Product Visual Details</h2>
           <div className="mt-6 grid gap-5 sm:grid-cols-2">
             {extraImages.map((src, idx) => (
@@ -202,7 +202,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
                 key={`${src}-${idx}`}
                 type="button"
                 onClick={() => openLightbox(idx + 3)}
-                className="aspect-square overflow-hidden rounded-lg border border-neutral-200 bg-white p-4 text-left hover:border-primary"
+                className="aspect-square overflow-hidden rounded-lg border border-white/10 bg-white p-4 text-left hover:border-primary"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={src} alt={`${product.name} detail ${idx + 1}`} className="h-full w-full object-contain" />
@@ -213,7 +213,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
       ) : null}
 
       {/* Direct Product RFQ Form */}
-      <div id="pdp-rfq" className="mt-16 border-t border-neutral-200 pt-12 print:hidden">
+      <div id="pdp-rfq" className="mt-16 border-t border-white/10 pt-12 print:hidden">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Direct Factory Inquiry</p>
@@ -244,14 +244,14 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
           onClick={() => setLightboxOpen(false)}
         >
           <div
-            className="relative flex max-h-[90vh] w-full max-w-3xl flex-col items-center rounded-lg border border-neutral-200 bg-white p-4"
+            className="relative flex max-h-[90vh] w-full max-w-3xl flex-col items-center rounded-lg border border-white/10 bg-[#0d131f]/90 p-4"
             onClick={(e) => e.stopPropagation()}
           >
             <button
               type="button"
               onClick={() => setLightboxOpen(false)}
               aria-label="Close expanded preview"
-              className="absolute right-3 top-3 inline-flex size-9 items-center justify-center rounded-full border border-neutral-200 bg-white text-foreground hover:border-primary"
+              className="absolute right-3 top-3 inline-flex size-9 items-center justify-center rounded-full border border-white/10 bg-[#0d131f]/90 text-foreground hover:border-primary"
             >
               <X className="size-4" />
             </button>
@@ -267,7 +267,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
                   type="button"
                   onClick={() => setLightboxIndex((i) => (i - 1 + allLightboxImages.length) % allLightboxImages.length)}
                   aria-label="Previous image"
-                  className="inline-flex size-9 items-center justify-center rounded-full border border-neutral-200 bg-white text-foreground hover:border-primary"
+                  className="inline-flex size-9 items-center justify-center rounded-full border border-white/10 bg-[#0d131f]/90 text-foreground hover:border-primary"
                 >
                   <ChevronLeft className="size-4" />
                 </button>
@@ -278,7 +278,7 @@ export function ProductDetailClient({ product }: { product: ProductRecord }) {
                   type="button"
                   onClick={() => setLightboxIndex((i) => (i + 1) % allLightboxImages.length)}
                   aria-label="Next image"
-                  className="inline-flex size-9 items-center justify-center rounded-full border border-neutral-200 bg-white text-foreground hover:border-primary"
+                  className="inline-flex size-9 items-center justify-center rounded-full border border-white/10 bg-[#0d131f]/90 text-foreground hover:border-primary"
                 >
                   <ChevronRight className="size-4" />
                 </button>

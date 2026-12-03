@@ -24,7 +24,7 @@ export function SiteHeader({
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 border-b border-neutral-200 bg-white">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#070a0f]/88 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 md:px-8">
         <Link href="/" className="flex shrink-0 items-center gap-2.5 whitespace-nowrap" aria-label={`${brandName} home`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -57,7 +57,7 @@ export function SiteHeader({
           })}
           <Link
             href="/#quote"
-            className="whitespace-nowrap rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+            className="whitespace-nowrap rounded-md bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 shadow-[0_0_20px_rgba(16,185,129,0.28)] transition-all hover:bg-emerald-400"
           >
             Request a Quote
           </Link>
@@ -65,7 +65,7 @@ export function SiteHeader({
 
         <button
           type="button"
-          className="inline-flex size-10 items-center justify-center rounded-md border border-neutral-200 bg-white text-foreground lg:hidden"
+          className="inline-flex size-10 items-center justify-center rounded-md border border-white/15 bg-[#0d131f] text-foreground lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
@@ -76,12 +76,12 @@ export function SiteHeader({
       </div>
 
       {open ? (
-        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-neutral-200 bg-white px-4 pb-5 lg:hidden">
+        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-white/10 bg-[#0a0f18] px-4 pb-5 lg:hidden">
           <ul className="flex flex-col">
             {navItems.map((item) => {
               const active = item.href === '/' ? pathname === '/' : pathname === item.href || pathname.startsWith(`${item.href}/`)
               return (
-                <li key={item.href} className="border-b border-neutral-200">
+                <li key={item.href} className="border-b border-white/10">
                   <Link
                     href={item.href}
                     style={navTypographyStyle}

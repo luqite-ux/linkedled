@@ -48,7 +48,7 @@ export function HeroCarousel({
     <section
       aria-roledescription="carousel"
       aria-label="Featured capabilities"
-      className="relative border-b border-neutral-200 bg-white"
+      className="relative border-b border-white/10 bg-[#070a0f]"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onFocusCapture={() => setHovered(true)}
@@ -77,8 +77,8 @@ export function HeroCarousel({
                 active ? 'z-10 opacity-100' : 'pointer-events-none z-0 opacity-0',
               )}
             >
-              {/* Full-bleed 2.4:1 artwork with zero distortion */}
-              <div className="relative aspect-[2.4/1] w-full overflow-hidden bg-white">
+              {/* Full-bleed 2.4:1 artwork with zero distortion + optical dark edge blending */}
+              <div className="relative aspect-[2.4/1] w-full overflow-hidden bg-[#070a0f]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={s.src}
@@ -92,40 +92,38 @@ export function HeroCarousel({
                 {onDark ? (
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-[#042f2e]/78 via-[#064e3b]/36 to-transparent lg:block"
+                    className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-[#050910]/90 via-[#061816]/52 to-transparent lg:block"
                   />
                 ) : (
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 hidden bg-gradient-to-l from-white/95 via-white/75 to-transparent lg:block"
+                    className="pointer-events-none absolute inset-0 hidden bg-gradient-to-l from-[#070a0f] via-[#070a0f]/92 to-transparent lg:block"
                   />
                 )}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#070a0f] to-transparent"
+                />
               </div>
 
-              {/* Desktop safe-zone overlay / Mobile clean below-image white card — never show inactive overlay text */}
+              {/* Desktop safe-zone overlay / Mobile clean below-image dark card */}
               <div
                 className={cn(
                   !active && 'hidden',
-                  active && 'bg-white px-4 pb-6 pt-5 md:px-8',
+                  active && 'bg-[#070a0f] px-4 pb-6 pt-5 md:px-8',
                   active && 'lg:absolute lg:inset-y-0 lg:flex lg:items-center lg:bg-transparent lg:p-0',
                   s.safeZone === 'left' ? 'lg:left-[5%] lg:w-[44%]' : 'lg:left-[55%] lg:right-[5%]',
                 )}
               >
                 <div className="max-w-xl">
-                  <p
-                    className={cn(
-                      'font-mono text-[11px] uppercase tracking-[0.18em]',
-                      onDark ? 'text-primary lg:text-emerald-200' : 'text-primary',
-                    )}
-                  >
+                  <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-emerald-400">
                     {eyebrow}
                   </p>
                   <Heading
                     style={i === 0 ? headlineStyle : undefined}
                     className={cn(
-                      'hq-typography mt-2 text-balance font-semibold leading-[1.12] tracking-tight text-foreground',
+                      'hq-typography mt-2 text-balance font-semibold leading-[1.12] tracking-tight text-white',
                       'text-2xl md:text-3xl lg:text-[44px]',
-                      onDark && 'lg:text-white',
                     )}
                   >
                     {headline}
@@ -133,9 +131,8 @@ export function HeroCarousel({
                   <p
                     style={i === 0 ? supportingStyle : undefined}
                     className={cn(
-                      'hq-typography mt-3 text-pretty leading-relaxed text-muted-foreground',
+                      'hq-typography mt-3 text-pretty leading-relaxed text-slate-300',
                       'text-sm md:text-base lg:text-[18px]',
-                      onDark ? 'lg:text-white/92' : 'lg:text-foreground',
                     )}
                   >
                     {supporting}
@@ -144,12 +141,7 @@ export function HeroCarousel({
                     <Link
                       href={s.ctaHref}
                       tabIndex={active ? 0 : -1}
-                      className={cn(
-                        'inline-flex items-center gap-2 rounded-md px-5 py-3 text-sm font-semibold transition-colors whitespace-nowrap',
-                        onDark
-                          ? 'bg-primary text-primary-foreground hover:bg-primary/90 lg:bg-white lg:text-primary lg:hover:bg-white/90'
-                          : 'bg-primary text-primary-foreground hover:bg-primary/90',
-                      )}
+                      className="inline-flex items-center gap-2 whitespace-nowrap rounded-md bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 shadow-[0_0_24px_rgba(16,185,129,0.34)] transition-all hover:bg-emerald-400"
                     >
                       {ctaLabel}
                       <ArrowRight className="size-4" aria-hidden="true" />
@@ -162,15 +154,15 @@ export function HeroCarousel({
         })}
       </div>
 
-      {/* Physical barriered slide controls — cleanly separated from slide text on mobile and anchored at lower strip on desktop */}
-      <div className="border-t border-neutral-200 bg-white px-4 py-2.5 lg:border-0 lg:bg-transparent lg:p-0 lg:pointer-events-none lg:absolute lg:bottom-4 lg:inset-x-0 lg:z-20">
+      {/* Physical barriered slide controls */}
+      <div className="border-t border-white/10 bg-[#070a0f] px-4 py-2.5 lg:pointer-events-none lg:absolute lg:inset-x-0 lg:bottom-4 lg:z-20 lg:border-0 lg:bg-transparent lg:p-0">
         <div className="mx-auto flex max-w-7xl items-center justify-between lg:justify-center">
-          <div className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-2.5 py-1">
+          <div className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#0d131f]/88 px-2.5 py-1 backdrop-blur-md">
             <button
               type="button"
               onClick={() => go(index - 1)}
               aria-label="Previous slide"
-              className="inline-flex size-8 items-center justify-center rounded-full text-foreground transition-colors hover:text-primary"
+              className="inline-flex size-8 items-center justify-center rounded-full text-slate-200 transition-colors hover:text-emerald-400"
             >
               <ChevronLeft className="size-4" />
             </button>
@@ -185,7 +177,7 @@ export function HeroCarousel({
                   onClick={() => go(i)}
                   className={cn(
                     'h-1.5 rounded-full transition-all',
-                    i === index ? 'w-7 bg-primary' : 'w-3.5 bg-neutral-300 hover:bg-neutral-400',
+                    i === index ? 'w-7 bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,0.65)]' : 'w-3.5 bg-slate-600 hover:bg-slate-400',
                   )}
                 />
               ))}
@@ -194,7 +186,7 @@ export function HeroCarousel({
               type="button"
               onClick={() => go(index + 1)}
               aria-label="Next slide"
-              className="inline-flex size-8 items-center justify-center rounded-full text-foreground transition-colors hover:text-primary"
+              className="inline-flex size-8 items-center justify-center rounded-full text-slate-200 transition-colors hover:text-emerald-400"
             >
               <ChevronRight className="size-4" />
             </button>
@@ -202,12 +194,12 @@ export function HeroCarousel({
               type="button"
               onClick={() => setPlaying((p) => !p)}
               aria-label={playing ? 'Pause slideshow' : 'Play slideshow'}
-              className="inline-flex size-8 items-center justify-center rounded-full text-foreground transition-colors hover:text-primary"
+              className="inline-flex size-8 items-center justify-center rounded-full text-slate-200 transition-colors hover:text-emerald-400"
             >
               {playing ? <Pause className="size-3.5" /> : <Play className="size-3.5" />}
             </button>
           </div>
-          <span className="font-mono text-xs text-muted-foreground lg:hidden">
+          <span className="font-mono text-xs text-slate-400 lg:hidden">
             {index + 1} / {HERO_SLIDES.length}
           </span>
         </div>

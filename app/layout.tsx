@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Manrope, IBM_Plex_Mono } from 'next/font/google'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { OpticalStarfieldBg } from '@/components/optical-starfield-bg'
 import { PreviewBanner } from '@/components/preview-banner'
 import { AnalyticsEventsListener } from '@/components/analytics-events-listener'
 import { getBackendCategories, getTenantSiteData } from '@/lib/data-backend'
@@ -93,21 +94,24 @@ export default async function RootLayout({
   })
 
   return (
-    <html lang="en" className={`${manrope.variable} ${plexMono.variable} bg-white`}>
-      <body className="min-h-screen bg-white font-sans text-foreground antialiased">
+    <html lang="en" className={`${manrope.variable} ${plexMono.variable} dark bg-[#070a0f]`}>
+      <body className="min-h-screen bg-[#070a0f] font-sans text-foreground antialiased selection:bg-emerald-500/30 selection:text-emerald-100">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(orgSchema) }} />
-        <PreviewBanner active={preview} />
-        <SiteHeader logoUrl={tenant.logoUrl} brandName={tenant.brandName} navItems={navItems} navTypographyStyle={navStyle} />
-        <main className="bg-white">{children}</main>
-        <SiteFooter
-          logoUrl={tenant.logoUrl}
-          brandName={tenant.brandName}
-          legalName={tenant.legalName}
-          email={tenant.contactEmail}
-          phone={tenant.contactPhone}
-          address={tenant.address}
-          categories={categories}
-        />
+        <OpticalStarfieldBg />
+        <div className="relative z-10 flex min-h-screen flex-col">
+          <PreviewBanner active={preview} />
+          <SiteHeader logoUrl={tenant.logoUrl} brandName={tenant.brandName} navItems={navItems} navTypographyStyle={navStyle} />
+          <main className="flex-1 bg-transparent">{children}</main>
+          <SiteFooter
+            logoUrl={tenant.logoUrl}
+            brandName={tenant.brandName}
+            legalName={tenant.legalName}
+            email={tenant.contactEmail}
+            phone={tenant.contactPhone}
+            address={tenant.address}
+            categories={categories}
+          />
+        </div>
         <AnalyticsEventsListener />
         {tenantId && !preview ? (
           <script

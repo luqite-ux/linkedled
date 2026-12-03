@@ -21,7 +21,7 @@ export default async function ContactPage() {
   const [tenant, snapshot] = await Promise.all([getTenantSiteData('en'), getSiteContent('en')])
 
   return (
-    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-white py-14 md:py-20">
+    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-[#0d131f] py-14 md:py-20">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
@@ -33,7 +33,7 @@ export default async function ContactPage() {
               Discuss silicone cross-section dies, optical spectra, low-voltage constant-current runs, or laminated facade glazing schedules directly with our Kunshan plant.
             </p>
 
-            <div className="mt-8 space-y-5 rounded-lg border border-neutral-200 bg-white p-6 text-sm">
+            <div className="mt-8 space-y-5 rounded-lg border border-white/10 bg-[#0d131f]/90 p-6 text-sm">
               <div className="flex items-start gap-3">
                 <MapPin className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden="true" />
                 <div>

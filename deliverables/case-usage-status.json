@@ -6,7 +6,7 @@
   },
   "scope": "current-run-only",
   "otherRunIds": [],
-  "checkedAt": "2026-12-03T00:20:08.351Z",
+  "checkedAt": "2026-12-03T00:56:17.378Z",
   "complete": true,
   "issues": [],
   "pending": 0,
@@ -50,6 +50,22 @@
       "pageUrl": "https://linkedled.vercel.app",
       "notes": "viewport=mobile_390; gitSha=81240e5964a023d033410d3e9bd71a5a10a14e5d; viewport=mobile_390; gitSha=81240e5964a023d033410d3e9bd71a5a10a14e5d; Verified live Production mobile_390 homepage (390px strict width fit with min-w-0 grid cards, zero overflow, clean stacking & loaded facility/FAQ)",
       "image": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\case-usage-assets\\event-c9bde628-828e-4fcc-b531-26b3e249a46f.image",
+      "sent": true
+    },
+    {
+      "eventId": "event-33f5f486-2788-4070-9dc9-426faa3a3e7b",
+      "requestId": "query-54d09305-193a-4440-a26b-dcfedfbcf1fe",
+      "pageUrl": "https://linkedled.vercel.app",
+      "notes": "viewport=desktop; gitSha=348c2be9e41dddf89c124e20943ac3b7668b94d1; viewport=desktop; gitSha=348c2be9e41dddf89c124e20943ac3b7668b94d1; Verified live Production desktop homepage (1440px, #ffffff, Three.js 3D optical co-extrusion & P4-P60 glass lab, 9-category architecture, 7 compliance cards)",
+      "image": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\case-usage-assets\\event-33f5f486-2788-4070-9dc9-426faa3a3e7b.image",
+      "sent": true
+    },
+    {
+      "eventId": "event-87b65f9e-3cd0-4b6e-967a-9e5c370f178e",
+      "requestId": "query-54d09305-193a-4440-a26b-dcfedfbcf1fe",
+      "pageUrl": "https://linkedled.vercel.app",
+      "notes": "viewport=mobile_390; gitSha=348c2be9e41dddf89c124e20943ac3b7668b94d1; viewport=mobile_390; gitSha=348c2be9e41dddf89c124e20943ac3b7668b94d1; Verified live Production mobile_390 homepage (390px strict fit with min-w-0 grid cards, zero overflow, clean stacking)",
+      "image": "D:\\Cursor\\Grand\\dulizhan\\linkedled\\deliverables\\case-usage-assets\\event-87b65f9e-3cd0-4b6e-967a-9e5c370f178e.image",
       "sent": true
     }
   ],

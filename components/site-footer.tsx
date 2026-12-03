@@ -40,7 +40,7 @@ export function SiteFooter({
         ]
 
   return (
-    <footer className="border-t border-neutral-200 bg-white">
+    <footer className="border-t border-white/10 bg-[#05080e]/95">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:grid-cols-12 md:px-8">
         <div className="md:col-span-5">
           <Link href="/" className="inline-flex items-center gap-3" aria-label={`${brandName} home`}>
@@ -113,7 +113,7 @@ export function SiteFooter({
         </div>
       </div>
 
-      <div className="border-t border-neutral-200 bg-white">
+      <div className="border-t border-white/10 bg-[#04060a]">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-2 px-4 py-5 text-xs text-muted-foreground sm:flex-row sm:items-center md:px-8">
           <p>{formatCopyrightLine(legalName, year)}</p>
           <p className="font-mono">ISO 9001:2015 · IATF 16949 · IPMS GB/T 29490 · CE · RoHS · cUL/UL</p>

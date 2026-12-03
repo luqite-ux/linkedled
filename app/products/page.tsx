@@ -32,7 +32,7 @@ export default async function ProductsPage({
     typeof params.category === 'string' && categories.some((c) => c.slug === params.category) ? params.category : 'all'
 
   return (
-    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-white py-12 md:py-16">
+    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-[#0d131f] py-12 md:py-16">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <div className="mb-10 max-w-3xl">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Kunshan Engineering Catalog</p>

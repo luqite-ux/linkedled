@@ -74,7 +74,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   })
 
   return (
-    <div className="bg-white py-10 md:py-16">
+    <div className="bg-[#0d131f] py-10 md:py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(productSchema) }} />
 

@@ -45,7 +45,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
   }
 
   return (
-    <article className="bg-white py-14 md:py-20">
+    <article className="bg-[#0d131f] py-14 md:py-20">
       <div className="mx-auto max-w-3xl px-4 md:px-8">
         <Link href="/news" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
           <ArrowLeft className="size-4" />
@@ -58,7 +58,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
           </p>
         ) : null}
         {article.featuredImage ? (
-          <div className="mt-8 aspect-[16/10] w-full overflow-hidden rounded-lg border border-neutral-200 bg-white">
+          <div className="mt-8 aspect-[16/10] w-full overflow-hidden rounded-lg border border-white/10 bg-[#0d131f]/90">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={article.featuredImage} alt={article.title} className="h-full w-full object-cover" />
           </div>

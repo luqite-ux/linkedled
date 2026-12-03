@@ -1,617 +1,858 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { ArrowRight, Layers, Pause, Play, RotateCcw, Sparkles } from 'lucide-react'
 import { cn } from '@/lib/utils'
-import {
-  LAB_EXTRUSION_MODELS,
-  LAB_EXTRUSION_STEPS,
-  LAB_GLASS_MODELS,
-  LAB_GLASS_STEPS,
-  LAB_SPECTRUMS,
-} from '@/lib/site-data'
-import { prefillQuote } from '@/lib/quote-bus'
 
 type LabMode = 'extrusion' | 'glass'
 
-export function OptoThreeLab({ compact = false }: { compact?: boolean }) {
+interface ProfileOption {
+  id: string
+  label: string
+  dims: string
+  kind: 'silicone' | 'aluminum'
+  widthMm: number
+  heightMm: number
+  power: string
+  ip: string
+  recommendation: string
+}
+
+interface GlassPitchOption {
+  id: string
+  label: string
+  pitchMm: number
+  cols: number
+  rows: number
+  transparency: string
+  brightness: string
+  recommendation: string
+}
+
+interface SpectrumOption {
+  id: string
+  label: string
+  hex: string
+  isRgb?: boolean
+}
+
+const PROFILES: ProfileOption[] = [
+  {
+    id: 'nfl13',
+    label: 'NFL13',
+    dims: '16 × 16 mm',
+    kind: 'silicone',
+    widthMm: 16,
+    heightMm: 16,
+    power: '10–15 W/m',
+    ip: 'IP67',
+    recommendation: 'Top-bending dual-color extruded silicone neon for architectural coves and curved signage.',
+  },
+  {
+    id: 'tfl01',
+    label: 'TFL01',
+    dims: '10 × 5 mm',
+    kind: 'silicone',
+    widthMm: 10,
+    heightMm: 5,
+    power: '10 W/m',
+    ip: 'IP67',
+    recommendation: 'Ultra-slim high-efficacy transparent silicone strip for elevator trims and appliance accents.',
+  },
+  {
+    id: 'fww3d',
+    label: 'FWW3D',
+    dims: '35 × 30 mm',
+    kind: 'silicone',
+    widthMm: 35,
+    heightMm: 30,
+    power: '18–24 W/m',
+    ip: 'IP67',
+    recommendation: '3D bendable flexible silicone wall washer engineered for curved facades and monuments.',
+  },
+  {
+    id: '802845',
+    label: '802845 Bar',
+    dims: '28 × 45 mm',
+    kind: 'aluminum',
+    widthMm: 28,
+    heightMm: 45,
+    power: '18–24 W/m',
+    ip: 'IP66/67',
+    recommendation: 'Anodized 6063 aluminum rigid architectural bar with machined cooling fins and DMX512 optics.',
+  },
+]
+
+const GLASS_PITCHES: GlassPitchOption[] = [
+  {
+    id: 'p4',
+    label: 'P4 Fine Pitch',
+    pitchMm: 4,
+    cols: 18,
+    rows: 11,
+    transparency: '85%',
+    brightness: '1,200–2,000 nits',
+    recommendation: 'High-density micro-LED glass matrix for luxury flagship storefronts and showrooms.',
+  },
+  {
+    id: 'p10',
+    label: 'P10 Commercial',
+    pitchMm: 10,
+    cols: 13,
+    rows: 8,
+    transparency: '92%',
+    brightness: '2,500–3,500 nits',
+    recommendation: 'Balanced transparency and luminous starlight clarity for commercial atriums and elevators.',
+  },
+  {
+    id: 'p25',
+    label: 'P25 Facade',
+    pitchMm: 25,
+    cols: 9,
+    rows: 6,
+    transparency: '98%',
+    brightness: '4,000 nits',
+    recommendation: 'High-transparency exterior curtain wall glazing for skylines and media canopies.',
+  },
+  {
+    id: 'p60',
+    label: 'P60 Landscape',
+    pitchMm: 60,
+    cols: 6,
+    rows: 4,
+    transparency: '99%',
+    brightness: '4,500 nits',
+    recommendation: 'Ultra-clear architectural starfield glass for waterfront bridges and glass balustrades.',
+  },
+]
+
+const SPECTRUMS: SpectrumOption[] = [
+  { id: '2700k', label: '2700K Warm', hex: '#ffae42' },
+  { id: '4000k', label: '4000K Neutral', hex: '#fff0d4' },
+  { id: '6000k', label: '6000K Daylight', hex: '#bfe3ff' },
+  { id: 'rgb', label: 'RGB Pixel', hex: '#10b981', isRgb: true },
+]
+
+const SILICONE_STEPS = [
+  { step: '01', title: 'SMT PCB Mounting', detail: 'High-density copper FPC & SMD/COB array assembly' },
+  { step: '02', title: 'Dual Co-Extrusion', detail: 'Opaque structural base & optical silicone fused in one pass' },
+  { step: '03', title: 'IP67 Sealing', detail: 'Precision molded end-caps & thermal curing validation' },
+  { step: '04', title: 'EVERFINE QC', detail: '2m integrating sphere < 5 SDCM & luminous flux check' },
+]
+
+const ALUMINUM_STEPS = [
+  { step: '01', title: '6063 Extrusion', detail: 'Anodized aluminum heatsink chassis with machined fins' },
+  { step: '02', title: 'MCPCB & Optics', detail: 'High-power LED emitters paired with secondary lenses' },
+  { step: '03', title: 'IP66/67 Potting', detail: 'PU optical resin sealing & stainless mounting brackets' },
+  { step: '04', title: 'EVERFINE QC', detail: 'DMX512 addressing, burn-in aging & photometric test' },
+]
+
+const GLASS_STEPS = [
+  { step: '01', title: 'Low-Iron Tempering', detail: 'Ultra-clear tempered glass panes with polished edges' },
+  { step: '02', title: 'Micro-LED Matrix', detail: 'Invisible conductive mesh bonded with star-point LEDs' },
+  { step: '03', title: 'EVA/PVB Lamination', detail: 'Vacuum autoclave bonding for architectural safety' },
+  { step: '04', title: 'Optical Calibration', detail: 'Pixel uniformity, transmittance & thermal aging verify' },
+]
+
+function createGlowTexture(): THREE.CanvasTexture {
+  const size = 128
+  const canvas = document.createElement('canvas')
+  canvas.width = size
+  canvas.height = size
+  const ctx = canvas.getContext('2d')
+  if (ctx) {
+    const grad = ctx.createRadialGradient(size / 2, size / 2, 0, size / 2, size / 2, size / 2)
+    grad.addColorStop(0, 'rgba(255,255,255,1)')
+    grad.addColorStop(0.24, 'rgba(255,255,255,0.62)')
+    grad.addColorStop(0.55, 'rgba(255,255,255,0.16)')
+    grad.addColorStop(1, 'rgba(255,255,255,0)')
+    ctx.fillStyle = grad
+    ctx.fillRect(0, 0, size, size)
+  }
+  const tex = new THREE.CanvasTexture(canvas)
+  tex.needsUpdate = true
+  return tex
+}
+
+export function OptoThreeLab() {
   const hostRef = useRef<HTMLDivElement | null>(null)
   const [mode, setMode] = useState<LabMode>('extrusion')
-  const [extrusionId, setExtrusionId] = useState<string>(LAB_EXTRUSION_MODELS[0].id)
-  const [glassId, setGlassId] = useState<string>(LAB_GLASS_MODELS[1].id)
-  const [spectrumId, setSpectrumId] = useState<string>(LAB_SPECTRUMS[1].id)
-  const [stepIndex, setStepIndex] = useState(1)
-  const [playing, setPlaying] = useState(true)
-  const [reducedMotion, setReducedMotion] = useState(false)
+  const [profileId, setProfileId] = useState<string>('nfl13')
+  const [pitchId, setPitchId] = useState<string>('p10')
+  const [spectrumId, setSpectrumId] = useState<string>('2700k')
+  const [paused, setPaused] = useState(false)
+  const [activeStep, setActiveStep] = useState(0)
   const [webglReady, setWebglReady] = useState(true)
-  const [schematicMode, setSchematicMode] = useState(false)
+  const [reducedMotion, setReducedMotion] = useState(false)
+  const resetRotationRef = useRef<(() => void) | null>(null)
 
-  const stateRef = useRef({
-    mode: 'extrusion' as LabMode,
-    extrusionId: LAB_EXTRUSION_MODELS[0].id as string,
-    glassId: LAB_GLASS_MODELS[1].id as string,
-    spectrumId: LAB_SPECTRUMS[1].id as string,
-    stepIndex: 1,
-    playing: true,
-    pointerX: 0,
-    pointerY: 0,
-    dragRotY: 0,
-  })
-
-  stateRef.current.mode = mode
-  stateRef.current.extrusionId = extrusionId
-  stateRef.current.glassId = glassId
-  stateRef.current.spectrumId = spectrumId
-  stateRef.current.stepIndex = stepIndex
-  stateRef.current.playing = playing
-
-  const selectedExtrusion = LAB_EXTRUSION_MODELS.find((m) => m.id === extrusionId) ?? LAB_EXTRUSION_MODELS[0]
-  const selectedGlass = LAB_GLASS_MODELS.find((m) => m.id === glassId) ?? LAB_GLASS_MODELS[1]
-  const selectedSpectrum = LAB_SPECTRUMS.find((c) => c.id === spectrumId) ?? LAB_SPECTRUMS[1]
-  const steps = mode === 'extrusion' ? LAB_EXTRUSION_STEPS : LAB_GLASS_STEPS
+  const profile = useMemo(() => PROFILES.find((p) => p.id === profileId) ?? PROFILES[0], [profileId])
+  const glassPitch = useMemo(() => GLASS_PITCHES.find((g) => g.id === pitchId) ?? GLASS_PITCHES[1], [pitchId])
+  const spectrum = useMemo(() => SPECTRUMS.find((s) => s.id === spectrumId) ?? SPECTRUMS[0], [spectrumId])
+  const steps = mode === 'glass' ? GLASS_STEPS : profile.kind === 'aluminum' ? ALUMINUM_STEPS : SILICONE_STEPS
 
   useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)')
     setReducedMotion(mq.matches)
-    if (mq.matches) {
-      setPlaying(false)
-      setSchematicMode(true)
-    }
-    const onChange = () => {
-      setReducedMotion(mq.matches)
-      if (mq.matches) {
-        setPlaying(false)
-        setSchematicMode(true)
-      }
-    }
+    const onChange = () => setReducedMotion(mq.matches)
     mq.addEventListener('change', onChange)
     return () => mq.removeEventListener('change', onChange)
   }, [])
 
-  // Detect WebGL capability safely & check URL diagnostic toggle
   useEffect(() => {
-    try {
-      const params = new URLSearchParams(window.location.search)
-      if (params.get('webglFallback') === '1') {
-        setWebglReady(false)
-        setSchematicMode(true)
-        return
-      }
-      const probe = document.createElement('canvas')
-      const ctx = probe.getContext('webgl2') || probe.getContext('webgl') || probe.getContext('experimental-webgl')
-      if (!ctx) {
-        setWebglReady(false)
-        setSchematicMode(true)
-      }
-    } catch {
-      setWebglReady(false)
-      setSchematicMode(true)
-    }
-  }, [])
-
-  // Auto-advance 4-step manufacturing sequence when playing
-  useEffect(() => {
-    if (!playing || reducedMotion || schematicMode) return
+    if (paused || reducedMotion) return
     const timer = window.setInterval(() => {
-      setStepIndex((prev) => (prev + 1) % 4)
-    }, 3200)
+      setActiveStep((prev) => (prev + 1) % 4)
+    }, 2800)
     return () => window.clearInterval(timer)
-  }, [playing, reducedMotion, schematicMode])
+  }, [paused, reducedMotion])
 
-  // Pure procedural Three.js studio scene (light background + soft floor shadow + zero external assets)
   useEffect(() => {
     const container = hostRef.current
-    if (!container || !webglReady || schematicMode) return
+    if (!container || reducedMotion) return
 
     let renderer: THREE.WebGLRenderer | null = null
     try {
+      const testCanvas = document.createElement('canvas')
+      const gl = testCanvas.getContext('webgl2') || testCanvas.getContext('webgl')
+      if (!gl) {
+        setWebglReady(false)
+        return
+      }
       renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' })
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+      renderer.shadowMap.enabled = true
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap
+      renderer.toneMapping = THREE.ACESFilmicToneMapping
+      renderer.toneMappingExposure = 1.18
+      setWebglReady(true)
     } catch {
       setWebglReady(false)
-      setSchematicMode(true)
       return
     }
 
-    const dpr = Math.min(window.devicePixelRatio || 1, 2)
-    renderer.setPixelRatio(dpr)
-    renderer.setSize(container.clientWidth || 640, container.clientHeight || 420)
-    renderer.shadowMap.enabled = true
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap
-    renderer.toneMapping = THREE.ACESFilmicToneMapping
-    renderer.toneMappingExposure = 1.08
+    const scene = new THREE.Scene()
+    const camera = new THREE.PerspectiveCamera(34, container.clientWidth / Math.max(container.clientHeight, 1), 0.1, 100)
+    camera.position.set(4.5, 2.85, 5.1)
+    camera.lookAt(0, 0.25, 0)
+
     const canvasEl = renderer.domElement
+    canvasEl.style.width = '100%'
+    canvasEl.style.height = '100%'
+    canvasEl.style.display = 'block'
     container.appendChild(canvasEl)
 
-    const scene = new THREE.Scene()
-    const camera = new THREE.PerspectiveCamera(
-      34,
-      (container.clientWidth || 640) / Math.max(1, container.clientHeight || 420),
-      0.1,
-      100,
-    )
-    camera.position.set(4.1, 2.85, 5.1)
-    camera.lookAt(0, 0.2, 0)
-
-    // Light studio rig matching #ffffff surroundings
-    const ambient = new THREE.AmbientLight(0xffffff, 1.35)
-    scene.add(ambient)
-
-    const hemi = new THREE.HemisphereLight(0xffffff, 0xe5e7eb, 1.05)
-    hemi.position.set(0, 6, 0)
+    // Dark optical studio lighting
+    const hemi = new THREE.HemisphereLight(0xcbe6ff, 0x0b1220, 0.52)
     scene.add(hemi)
-
-    const keyLight = new THREE.DirectionalLight(0xffffff, 1.85)
-    keyLight.position.set(4.8, 7.2, 4.4)
+    const keyLight = new THREE.DirectionalLight(0xe2f2ff, 0.85)
+    keyLight.position.set(5, 8, 5)
     keyLight.castShadow = true
     keyLight.shadow.mapSize.set(1024, 1024)
-    keyLight.shadow.camera.near = 1
-    keyLight.shadow.camera.far = 22
-    const sc = 4.2
-    keyLight.shadow.camera.left = -sc
-    keyLight.shadow.camera.right = sc
-    keyLight.shadow.camera.top = sc
-    keyLight.shadow.camera.bottom = -sc
-    keyLight.shadow.bias = -0.0005
     scene.add(keyLight)
+    const rimLight = new THREE.DirectionalLight(0x34d399, 0.45)
+    rimLight.position.set(-5, 3, -4)
+    scene.add(rimLight)
 
-    const fillLight = new THREE.DirectionalLight(0xd1fae5, 0.7)
-    fillLight.position.set(-4.5, 2.8, -3.5)
-    scene.add(fillLight)
-
-    // Soft studio contact shadow plane (renders pure shadow onto transparent/#ffffff stage)
-    const shadowFloor = new THREE.Mesh(
-      new THREE.PlaneGeometry(14, 14),
-      new THREE.ShadowMaterial({ opacity: 0.085, color: 0x0f172a }),
-    )
-    shadowFloor.rotation.x = -Math.PI / 2
-    shadowFloor.position.y = -0.78
-    shadowFloor.receiveShadow = true
-    scene.add(shadowFloor)
-
-    // Root turntable group
-    const rootGroup = new THREE.Group()
-    scene.add(rootGroup)
-
-    // --- Group A: Silicone Neon / Rigid Luminaire Co-Extrusion Assembly ---
-    const extrusionGroup = new THREE.Group()
-    rootGroup.add(extrusionGroup)
-
-    const shellMat = new THREE.MeshStandardMaterial({
-      color: 0xe6e8eb,
-      roughness: 0.38,
-      metalness: 0.08,
+    // Dark reflective optical chamber floor + subtle engineering grid
+    const floorMat = new THREE.MeshStandardMaterial({
+      color: 0x070b12,
+      roughness: 0.24,
+      metalness: 0.62,
     })
-    const shellMesh = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.56, 0.85), shellMat)
-    shellMesh.position.set(0, 0.05, 0)
-    shellMesh.castShadow = true
-    shellMesh.receiveShadow = true
-    extrusionGroup.add(shellMesh)
+    const floor = new THREE.Mesh(new THREE.CircleGeometry(6.5, 48), floorMat)
+    floor.rotation.x = -Math.PI / 2
+    floor.position.y = -0.92
+    floor.receiveShadow = true
+    scene.add(floor)
 
-    // Exposed cutaway copper FPC strip core protruding slightly on left
-    const fpcMat = new THREE.MeshStandardMaterial({ color: 0xd97706, roughness: 0.3, metalness: 0.72 })
-    const fpcMesh = new THREE.Mesh(new THREE.BoxGeometry(3.62, 0.06, 0.56), fpcMat)
-    fpcMesh.position.set(-0.08, 0.04, 0)
-    fpcMesh.castShadow = true
-    extrusionGroup.add(fpcMesh)
-
-    // 14 SMD/COB emitter LED chips seated on FPC
-    const ledDieMat = new THREE.MeshStandardMaterial({
-      color: 0xfef3c7,
-      emissive: new THREE.Color(0xfff2dc),
-      emissiveIntensity: 2.1,
-      roughness: 0.15,
+    const gridHelper = new THREE.GridHelper(9, 18, 0x1e3a34, 0x111c2b)
+    gridHelper.position.y = -0.91
+    const gridMats = Array.isArray(gridHelper.material) ? gridHelper.material : [gridHelper.material]
+    gridMats.forEach((m) => {
+      m.transparent = true
+      m.opacity = 0.45
     })
-    const dieMeshes: THREE.Mesh[] = []
-    for (let i = 0; i < 14; i++) {
-      const die = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.07, 0.24), ledDieMat)
-      die.position.set(-1.52 + i * 0.23, 0.11, 0)
-      extrusionGroup.add(die)
-      dieMeshes.push(die)
-    }
+    scene.add(gridHelper)
 
-    // Optical diffuser silicone jacket wrapping upper face
-    const diffuserMat = new THREE.MeshPhysicalMaterial({
-      color: 0xffffff,
-      emissive: new THREE.Color(0xfff2dc),
-      emissiveIntensity: 0.85,
-      roughness: 0.18,
-      metalness: 0.0,
-      transparent: true,
-      opacity: 0.76,
-      clearcoat: 0.85,
-      clearcoatRoughness: 0.14,
-    })
-    const diffuserMesh = new THREE.Mesh(new THREE.BoxGeometry(3.12, 0.34, 0.78), diffuserMat)
-    diffuserMesh.position.set(0.14, 0.28, 0)
-    diffuserMesh.castShadow = true
-    extrusionGroup.add(diffuserMesh)
+    const root = new THREE.Group()
+    root.position.y = 0.15
+    scene.add(root)
 
-    // IP67 Molded Silicone End-Cap & gland on right end
-    const capMat = new THREE.MeshStandardMaterial({ color: 0x059669, roughness: 0.35, metalness: 0.12 })
-    const endCap = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.72, 0.96), capMat)
-    endCap.position.set(1.78, 0.14, 0)
-    endCap.castShadow = true
-    extrusionGroup.add(endCap)
+    const glowTex = createGlowTexture()
+    const baseColor = new THREE.Color(spectrum.hex)
+    const rgbMaterials: THREE.MeshStandardMaterial[] = []
+    const rgbSprites: THREE.Sprite[] = []
+    const rgbLights: THREE.PointLight[] = []
+    let pixelInstanced: THREE.InstancedMesh | null = null
+    let pixelMeta: Array<{ col: number; row: number }> = []
 
-    const gland = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.14, 0.38, 20), shellMat)
-    gland.rotation.z = Math.PI / 2
-    gland.position.set(2.04, 0.14, 0)
-    gland.castShadow = true
-    extrusionGroup.add(gland)
-
-    // Animated extrusion calibration ring gliding across the 4 process zones
-    const ringMat = new THREE.MeshStandardMaterial({
-      color: 0x059669,
-      roughness: 0.25,
-      metalness: 0.78,
-    })
-    const processRing = new THREE.Mesh(new THREE.TorusGeometry(0.72, 0.045, 16, 48), ringMat)
-    processRing.rotation.y = Math.PI / 2
-    processRing.position.set(-0.6, 0.15, 0)
-    processRing.castShadow = true
-    extrusionGroup.add(processRing)
-
-    // --- Group B: Smart Optoelectronic Glass Laminated Stack ---
-    const glassGroup = new THREE.Group()
-    rootGroup.add(glassGroup)
-
-    const glassFrameMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, roughness: 0.25, metalness: 0.82 })
-    const paneMat = new THREE.MeshPhysicalMaterial({
-      color: 0xecfdf5,
-      roughness: 0.08,
-      metalness: 0.02,
-      transparent: true,
-      opacity: 0.42,
-      clearcoat: 1.0,
-    })
-    const frontPane = new THREE.Mesh(new THREE.BoxGeometry(3.2, 1.9, 0.08), paneMat)
-    frontPane.castShadow = true
-    glassGroup.add(frontPane)
-
-    const rearPane = new THREE.Mesh(new THREE.BoxGeometry(3.2, 1.9, 0.08), paneMat)
-    rearPane.castShadow = true
-    glassGroup.add(rearPane)
-
-    const interlayerMat = new THREE.MeshStandardMaterial({
-      color: 0xd1fae5,
-      transparent: true,
-      opacity: 0.26,
-      roughness: 0.2,
-    })
-    const interlayer = new THREE.Mesh(new THREE.BoxGeometry(3.12, 1.82, 0.03), interlayerMat)
-    glassGroup.add(interlayer)
-
-    // Outer architectural aluminum mullion bars (top/bottom)
-    const mullionTop = new THREE.Mesh(new THREE.BoxGeometry(3.3, 0.1, 0.28), glassFrameMat)
-    mullionTop.position.set(0, 0.98, 0)
-    mullionTop.castShadow = true
-    glassGroup.add(mullionTop)
-
-    const mullionBottom = new THREE.Mesh(new THREE.BoxGeometry(3.3, 0.1, 0.28), glassFrameMat)
-    mullionBottom.position.set(0, -0.98, 0)
-    mullionBottom.castShadow = true
-    glassGroup.add(mullionBottom)
-
-    // Dynamic micro-mesh & pixel grid container (regenerated cleanly on pitch change)
-    const pixelContainer = new THREE.Group()
-    glassGroup.add(pixelContainer)
-    const pixelMat = new THREE.MeshStandardMaterial({
-      color: 0xffffff,
-      emissive: new THREE.Color(0x059669),
-      emissiveIntensity: 2.0,
-      roughness: 0.2,
-    })
-    const pixelGeos: THREE.BufferGeometry[] = []
-    let lastBuiltPitch = -1
-
-    function rebuildGlassMatrix(pitch: number) {
-      if (pitch === lastBuiltPitch) return
-      lastBuiltPitch = pitch
-      while (pixelContainer.children.length > 0) {
-        const ch = pixelContainer.children.pop()
-        if (ch && ch instanceof THREE.Mesh) ch.geometry.dispose()
+    if (mode === 'extrusion' && profile.kind === 'silicone') {
+      // === MODE 1A: CURVED DUAL-COLOR SILICONE NEON FLEX ===
+      const scaleW = THREE.MathUtils.clamp(profile.widthMm / 16, 0.62, 1.85)
+      const scaleH = THREE.MathUtils.clamp(profile.heightMm / 16, 0.45, 1.55)
+      const segs = 28
+      const curvePts: THREE.Vector3[] = []
+      for (let i = 0; i <= segs; i += 1) {
+        const u = i / segs
+        const x = (u - 0.5) * 4.4
+        const z = Math.sin(u * Math.PI * 1.15 - 0.35) * 0.55
+        const y = Math.cos(u * Math.PI * 0.8) * 0.08
+        curvePts.push(new THREE.Vector3(x, y, z))
       }
-      const cols = pitch <= 4 ? 10 : pitch <= 10 ? 8 : pitch <= 25 ? 6 : 4
-      const rows = pitch <= 4 ? 6 : pitch <= 10 ? 5 : pitch <= 25 ? 4 : 3
-      const spanX = 2.7
-      const spanY = 1.45
-      for (let r = 0; r < rows; r++) {
-        for (let c = 0; c < cols; c++) {
-          const pxGeo = new THREE.BoxGeometry(0.055, 0.055, 0.025)
-          pixelGeos.push(pxGeo)
-          const dot = new THREE.Mesh(pxGeo, pixelMat)
-          dot.position.set(
-            cols > 1 ? -spanX / 2 + (c / (cols - 1)) * spanX : 0,
-            rows > 1 ? -spanY / 2 + (r / (rows - 1)) * spanY : 0,
-            0.01,
-          )
-          dot.userData = { c, r }
-          pixelContainer.add(dot)
+      const curve = new THREE.CatmullRomCurve3(curvePts)
+
+      // 1. Structural opaque white-silver silicone base channel
+      const baseGeo = new THREE.TubeGeometry(curve, 64, 0.24 * Math.min(scaleW, 1.35), 16, false)
+      baseGeo.scale(1, 0.58 * Math.min(scaleH, 1.25), 1)
+      const baseMat = new THREE.MeshStandardMaterial({
+        color: 0xdbe4ef,
+        roughness: 0.42,
+        metalness: 0.08,
+      })
+      const baseMesh = new THREE.Mesh(baseGeo, baseMat)
+      baseMesh.position.y = -0.14
+      baseMesh.castShadow = true
+      root.add(baseMesh)
+
+      // 2. Luminous diffusing optical silicone top dome (segmented for smooth RGB wave!)
+      const domeSegs = 22
+      for (let i = 0; i < domeSegs; i += 1) {
+        const t0 = i / domeSegs
+        const t1 = (i + 1) / domeSegs
+        const subCurve = new THREE.CatmullRomCurve3([
+          curve.getPoint(t0),
+          curve.getPoint((t0 + t1) * 0.5),
+          curve.getPoint(t1),
+        ])
+        const domeGeo = new THREE.TubeGeometry(subCurve, 4, 0.22 * Math.min(scaleW, 1.35), 14, false)
+        domeGeo.scale(1, 0.72 * Math.min(scaleH, 1.25), 1)
+        const domeMat = new THREE.MeshStandardMaterial({
+          color: baseColor.clone().lerp(new THREE.Color(0xffffff), 0.35),
+          emissive: baseColor.clone(),
+          emissiveIntensity: 2.1,
+          roughness: 0.2,
+          metalness: 0.02,
+        })
+        rgbMaterials.push(domeMat)
+        const domeMesh = new THREE.Mesh(domeGeo, domeMat)
+        domeMesh.position.y = 0.04
+        root.add(domeMesh)
+      }
+
+      // 3. Soft additive optical bloom halos along the glowing silicone arc
+      for (let i = 0; i < 9; i += 1) {
+        const pt = curve.getPoint((i + 0.5) / 9)
+        const spMat = new THREE.SpriteMaterial({
+          map: glowTex,
+          color: baseColor.clone(),
+          transparent: true,
+          opacity: 0.55,
+          blending: THREE.AdditiveBlending,
+          depthWrite: false,
+        })
+        const sp = new THREE.Sprite(spMat)
+        sp.position.set(pt.x, pt.y + 0.08, pt.z)
+        const spScale = 1.15 + 0.25 * Math.min(scaleW, 1.4)
+        sp.scale.set(spScale, spScale, 1)
+        rgbSprites.push(sp)
+        root.add(sp)
+      }
+
+      // 4. Precision IP67 molded end-cap + metallic cable gland + slim lead wire
+      const startPt = curve.getPoint(0)
+      const startTan = curve.getTangent(0).normalize()
+      const capGroup = new THREE.Group()
+      capGroup.position.copy(startPt)
+      capGroup.quaternion.setFromUnitVectors(new THREE.Vector3(1, 0, 0), startTan)
+
+      const capBody = new THREE.Mesh(
+        new THREE.BoxGeometry(0.28, 0.36 * Math.min(scaleH, 1.3), 0.44 * Math.min(scaleW, 1.35)),
+        new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.38, metalness: 0.45 }),
+      )
+      capBody.position.set(-0.1, -0.04, 0)
+      capGroup.add(capBody)
+
+      const collar = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.06, 0.07, 0.16, 16),
+        new THREE.MeshStandardMaterial({ color: 0x94a3b8, roughness: 0.25, metalness: 0.85 }),
+      )
+      collar.rotation.z = Math.PI / 2
+      collar.position.set(-0.28, -0.05, 0)
+      capGroup.add(collar)
+
+      const cable = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.032, 0.032, 0.42, 12),
+        new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.7 }),
+      )
+      cable.rotation.z = Math.PI / 2
+      cable.position.set(-0.54, -0.05, 0)
+      capGroup.add(cable)
+      root.add(capGroup)
+
+      // 5. Dynamic colored LED PointLights illuminating the dark floor
+      for (const frac of [0.22, 0.5, 0.78]) {
+        const pt = curve.getPoint(frac)
+        const pl = new THREE.PointLight(baseColor.getHex(), 2.2, 6.5, 1.6)
+        pl.position.set(pt.x, pt.y + 0.35, pt.z)
+        rgbLights.push(pl)
+        root.add(pl)
+      }
+    } else if (mode === 'extrusion' && profile.kind === 'aluminum') {
+      // === MODE 1B: 802845 RIGID ANODIZED ALUMINUM ARCHITECTURAL BAR ===
+      const barLen = 4.4
+      const aluMat = new THREE.MeshStandardMaterial({
+        color: 0x2a3444,
+        roughness: 0.28,
+        metalness: 0.82,
+      })
+
+      // Main anodized 6063 aluminum extrusion body
+      const chassis = new THREE.Mesh(new THREE.BoxGeometry(barLen, 0.58, 0.56), aluMat)
+      chassis.position.y = -0.06
+      chassis.castShadow = true
+      root.add(chassis)
+
+      // Machined horizontal side cooling fins (5 ribs per side)
+      for (const side of [-1, 1]) {
+        for (let f = 0; f < 5; f += 1) {
+          const fin = new THREE.Mesh(new THREE.BoxGeometry(barLen - 0.04, 0.04, 0.08), aluMat)
+          fin.position.set(0, -0.26 + f * 0.1, side * 0.31)
+          root.add(fin)
         }
       }
+
+      // Precision stainless steel mounting L-brackets
+      const bracketMat = new THREE.MeshStandardMaterial({ color: 0x94a3b8, roughness: 0.26, metalness: 0.88 })
+      for (const bx of [-1.45, 1.45]) {
+        const brBase = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.06, 0.78), bracketMat)
+        brBase.position.set(bx, -0.44, 0)
+        root.add(brBase)
+        for (const side of [-1, 1]) {
+          const brArm = new THREE.Mesh(new THREE.BoxGeometry(0.18, 0.3, 0.05), bracketMat)
+          brArm.position.set(bx, -0.29, side * 0.36)
+          root.add(brArm)
+        }
+      }
+
+      // Machined end plates with hex bolts
+      const endMat = new THREE.MeshStandardMaterial({ color: 0x1b2330, roughness: 0.35, metalness: 0.75 })
+      for (const ex of [-barLen / 2 - 0.04, barLen / 2 + 0.04]) {
+        const endCap = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.64, 0.62), endMat)
+        endCap.position.set(ex, -0.04, 0)
+        root.add(endCap)
+      }
+
+      // Individual optical lenses + segmented glowing frosted PMMA diffuser cover
+      const optSegs = 16
+      const segW = (barLen - 0.16) / optSegs
+      for (let i = 0; i < optSegs; i += 1) {
+        const x = -barLen / 2 + 0.08 + (i + 0.5) * segW
+        const lensMat = new THREE.MeshStandardMaterial({
+          color: baseColor.clone().lerp(new THREE.Color(0xffffff), 0.45),
+          emissive: baseColor.clone(),
+          emissiveIntensity: 2.3,
+          roughness: 0.18,
+          metalness: 0.05,
+        })
+        rgbMaterials.push(lensMat)
+        const lens = new THREE.Mesh(new THREE.BoxGeometry(segW - 0.015, 0.14, 0.44), lensMat)
+        lens.position.set(x, 0.29, 0)
+        root.add(lens)
+
+        // Subtle optical emitter bead underneath diffuser
+        const bead = new THREE.Mesh(new THREE.SphereGeometry(0.065, 10, 10), lensMat)
+        bead.scale.set(1, 0.45, 1)
+        bead.position.set(x, 0.35, 0)
+        root.add(bead)
+      }
+
+      // Luminous additive glow wash along top optical diffuser
+      for (let i = 0; i < 8; i += 1) {
+        const x = -1.85 + (i / 7) * 3.7
+        const spMat = new THREE.SpriteMaterial({
+          map: glowTex,
+          color: baseColor.clone(),
+          transparent: true,
+          opacity: 0.52,
+          blending: THREE.AdditiveBlending,
+          depthWrite: false,
+        })
+        const sp = new THREE.Sprite(spMat)
+        sp.position.set(x, 0.38, 0)
+        sp.scale.set(1.3, 1.1, 1)
+        rgbSprites.push(sp)
+        root.add(sp)
+      }
+
+      for (const lx of [-1.4, 0, 1.4]) {
+        const pl = new THREE.PointLight(baseColor.getHex(), 2.3, 7, 1.6)
+        pl.position.set(lx, 0.72, 0.25)
+        rgbLights.push(pl)
+        root.add(pl)
+      }
+    } else {
+      // === MODE 2: LAMINATED OPTOELECTRONIC GLASS STAR-POINT MATRIX (P4-P60) ===
+      const panelW = 3.85
+      const panelH = 2.35
+
+      // Architectural dark anodized aluminum mullion frame
+      const frameMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.32, metalness: 0.85 })
+      const topBar = new THREE.Mesh(new THREE.BoxGeometry(panelW + 0.18, 0.09, 0.18), frameMat)
+      topBar.position.set(0, panelH / 2 + 0.04, 0)
+      const botBar = topBar.clone()
+      botBar.position.y = -panelH / 2 - 0.04
+      const leftBar = new THREE.Mesh(new THREE.BoxGeometry(0.09, panelH + 0.16, 0.18), frameMat)
+      leftBar.position.set(-panelW / 2 - 0.04, 0, 0)
+      const rightBar = leftBar.clone()
+      rightBar.position.x = panelW / 2 + 0.04
+      root.add(topBar, botBar, leftBar, rightBar)
+
+      // Twin chamfered low-iron tempered glass panes
+      const paneGeo = new THREE.BoxGeometry(panelW, panelH, 0.045)
+      const paneMat = new THREE.MeshPhysicalMaterial({
+        color: 0xcbeee6,
+        transparent: true,
+        opacity: 0.16,
+        roughness: 0.06,
+        metalness: 0.05,
+        transmission: 0.78,
+        ior: 1.52,
+        clearcoat: 1,
+      })
+      const frontPane = new THREE.Mesh(paneGeo, paneMat)
+      frontPane.position.z = 0.055
+      const backPane = new THREE.Mesh(paneGeo, paneMat)
+      backPane.position.z = -0.055
+      root.add(frontPane, backPane)
+
+      // Luminous glass edge highlight
+      const edgeMat = new THREE.LineBasicMaterial({ color: 0x34d399, transparent: true, opacity: 0.45 })
+      const edgeLines = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(panelW, panelH, 0.15)), edgeMat)
+      root.add(edgeLines)
+
+      // Star-point LED pixel matrix sandwiched between the laminated glass panes
+      const total = glassPitch.cols * glassPitch.rows
+      const pixelRadius = glassPitch.pitchMm <= 4 ? 0.028 : glassPitch.pitchMm <= 10 ? 0.036 : 0.046
+      const pixelGeo = new THREE.SphereGeometry(pixelRadius, 10, 10)
+      const pixelMat = new THREE.MeshBasicMaterial({ color: 0xffffff })
+      pixelInstanced = new THREE.InstancedMesh(pixelGeo, pixelMat, total)
+      pixelMeta = []
+      const dummy = new THREE.Object3D()
+      let idx = 0
+      const spanX = panelW - 0.42
+      const spanY = panelH - 0.38
+      for (let r = 0; r < glassPitch.rows; r += 1) {
+        for (let c = 0; c < glassPitch.cols; c += 1) {
+          const x = -spanX / 2 + (c / Math.max(glassPitch.cols - 1, 1)) * spanX
+          const y = -spanY / 2 + (r / Math.max(glassPitch.rows - 1, 1)) * spanY
+          dummy.position.set(x, y, 0)
+          dummy.updateMatrix()
+          pixelInstanced.setMatrixAt(idx, dummy.matrix)
+          pixelInstanced.setColorAt(idx, baseColor)
+          pixelMeta.push({ col: c, row: r })
+          idx += 1
+        }
+      }
+      pixelInstanced.instanceMatrix.needsUpdate = true
+      if (pixelInstanced.instanceColor) pixelInstanced.instanceColor.needsUpdate = true
+      root.add(pixelInstanced)
+
+      // Sparse soft starlight glow sprites distributed across the glass
+      const haloStepC = Math.max(1, Math.floor(glassPitch.cols / 5))
+      const haloStepR = Math.max(1, Math.floor(glassPitch.rows / 3))
+      for (let r = 0; r < glassPitch.rows; r += haloStepR) {
+        for (let c = 0; c < glassPitch.cols; c += haloStepC) {
+          const x = -spanX / 2 + (c / Math.max(glassPitch.cols - 1, 1)) * spanX
+          const y = -spanY / 2 + (r / Math.max(glassPitch.rows - 1, 1)) * spanY
+          const spMat = new THREE.SpriteMaterial({
+            map: glowTex,
+            color: baseColor.clone(),
+            transparent: true,
+            opacity: 0.42,
+            blending: THREE.AdditiveBlending,
+            depthWrite: false,
+          })
+          const sp = new THREE.Sprite(spMat)
+          sp.position.set(x, y, 0.02)
+          sp.scale.set(0.65, 0.65, 1)
+          rgbSprites.push(sp)
+          root.add(sp)
+        }
+      }
+
+      const centerLight = new THREE.PointLight(baseColor.getHex(), 2.4, 7.5, 1.5)
+      centerLight.position.set(0, 0.1, 1.1)
+      rgbLights.push(centerLight)
+      root.add(centerLight)
     }
 
-    // Pointer interaction handlers
-    let dragging = false
+    let isDragging = false
     let prevX = 0
-    const onPointerMove = (e: PointerEvent) => {
-      const rect = container.getBoundingClientRect()
-      stateRef.current.pointerX = ((e.clientX - rect.left) / Math.max(1, rect.width) - 0.5) * 2
-      stateRef.current.pointerY = ((e.clientY - rect.top) / Math.max(1, rect.height) - 0.5) * 2
-      if (dragging) {
-        stateRef.current.dragRotY += (e.clientX - prevX) * 0.008
-        prevX = e.clientX
-      }
-    }
+    let targetRotY = -0.32
+    let targetRotX = 0.06
+
     const onPointerDown = (e: PointerEvent) => {
-      dragging = true
+      isDragging = true
       prevX = e.clientX
     }
-    const onPointerUp = () => {
-      dragging = false
+    const onPointerMove = (e: PointerEvent) => {
+      if (!isDragging) return
+      const dx = e.clientX - prevX
+      prevX = e.clientX
+      targetRotY += dx * 0.008
     }
-    container.addEventListener('pointermove', onPointerMove)
-    container.addEventListener('pointerdown', onPointerDown)
+    const onPointerUp = () => {
+      isDragging = false
+    }
+    canvasEl.addEventListener('pointerdown', onPointerDown)
+    window.addEventListener('pointermove', onPointerMove)
     window.addEventListener('pointerup', onPointerUp)
 
-    const ro = new ResizeObserver(() => {
-      if (!renderer || !container) return
-      const w = container.clientWidth || 640
-      const h = container.clientHeight || 420
-      camera.aspect = w / Math.max(1, h)
-      camera.updateProjectionMatrix()
-      renderer.setSize(w, h)
-    })
-    ro.observe(container)
+    resetRotationRef.current = () => {
+      targetRotY = -0.32
+      targetRotX = 0.06
+    }
 
-    let visible = true
-    const io = new IntersectionObserver(
-      (entries) => {
-        visible = entries[0]?.isIntersecting ?? true
-      },
-      { threshold: 0.05 },
-    )
-    io.observe(container)
+    const handleResize = () => {
+      if (!renderer || !container) return
+      const w = container.clientWidth
+      const h = Math.max(container.clientHeight, 1)
+      camera.aspect = w / h
+      camera.updateProjectionMatrix()
+      renderer.setSize(w, h, false)
+    }
+    handleResize()
+    window.addEventListener('resize', handleResize)
 
     let rafId = 0
     const clock = new THREE.Clock()
+    const tmpColor = new THREE.Color()
 
     const animate = () => {
-      rafId = requestAnimationFrame(animate)
-      if (!visible || !renderer) return
-
-      const st = stateRef.current
+      rafId = window.requestAnimationFrame(animate)
       const t = clock.getElapsedTime()
-      const spec = LAB_SPECTRUMS.find((s) => s.id === st.spectrumId) ?? LAB_SPECTRUMS[1]
-      const modEx = LAB_EXTRUSION_MODELS.find((m) => m.id === st.extrusionId) ?? LAB_EXTRUSION_MODELS[0]
-      const modGl = LAB_GLASS_MODELS.find((m) => m.id === st.glassId) ?? LAB_GLASS_MODELS[1]
 
-      const rgbCycle = new THREE.Color().setHSL((t * 0.14) % 1, 0.72, 0.55)
-      const activeColor = st.spectrumId === 'RGB' ? rgbCycle : new THREE.Color(spec.hex)
+      if (!paused && !isDragging) {
+        targetRotY += 0.0032
+      }
+      root.rotation.y += (targetRotY - root.rotation.y) * 0.08
+      root.rotation.x += (targetRotX - root.rotation.x) * 0.08
 
-      extrusionGroup.visible = st.mode === 'extrusion'
-      glassGroup.visible = st.mode === 'glass'
-
-      if (st.mode === 'extrusion') {
-        const wScale = THREE.MathUtils.clamp(modEx.w / 16, 0.72, 1.95)
-        const hScale = THREE.MathUtils.clamp(modEx.h / 16, 0.45, 2.15)
-        shellMesh.scale.set(1, hScale * 0.75, wScale)
-        diffuserMesh.scale.set(1, hScale * 0.65, wScale * 0.96)
-        diffuserMesh.position.y = 0.22 * hScale + 0.08
-        endCap.scale.set(1, hScale * 0.88, wScale * 1.04)
-
-        shellMat.color.setHex(modEx.id === '802845' ? 0xd4d8dd : 0xe6e8eb)
-        ledDieMat.emissive.copy(activeColor)
-        diffuserMat.emissive.copy(activeColor)
-        diffuserMat.emissiveIntensity = st.stepIndex === 3 ? 1.15 : 0.78
-
-        const targetX = [-1.15, -0.35, 0.55, 1.38][st.stepIndex] ?? 0
-        processRing.position.x = THREE.MathUtils.lerp(processRing.position.x, targetX, 0.1)
-        const ringScale = Math.max(wScale, hScale) * 0.85
-        processRing.scale.set(1, ringScale, ringScale)
-
-        dieMeshes.forEach((die, idx) => {
-          die.visible = st.stepIndex >= 0
-          die.position.y = 0.1 + Math.sin(t * 2.2 + idx * 0.35) * 0.008
+      if (spectrum.isRgb) {
+        rgbMaterials.forEach((mat, i) => {
+          const hue = ((t * 0.24 + i * 0.055) % 1 + 1) % 1
+          tmpColor.setHSL(hue, 0.92, 0.56)
+          mat.emissive.copy(tmpColor)
+          mat.color.copy(tmpColor).lerp(new THREE.Color(0xffffff), 0.3)
         })
+        rgbSprites.forEach((sp, i) => {
+          const hue = ((t * 0.24 + i * 0.09) % 1 + 1) % 1
+          sp.material.color.setHSL(hue, 0.92, 0.6)
+          sp.material.opacity = 0.45 + 0.16 * Math.sin(t * 2.5 + i)
+        })
+        rgbLights.forEach((pl, i) => {
+          const hue = ((t * 0.24 + i * 0.18) % 1 + 1) % 1
+          pl.color.setHSL(hue, 0.9, 0.58)
+        })
+        if (pixelInstanced) {
+          for (let i = 0; i < pixelMeta.length; i += 1) {
+            const { col, row } = pixelMeta[i]
+            const hue = ((t * 0.22 + col * 0.055 + row * 0.035) % 1 + 1) % 1
+            const lum = 0.45 + 0.25 * (0.5 + 0.5 * Math.sin(t * 3.2 - col * 0.6 + row * 0.4))
+            tmpColor.setHSL(hue, 0.92, lum)
+            pixelInstanced.setColorAt(i, tmpColor)
+          }
+          if (pixelInstanced.instanceColor) pixelInstanced.instanceColor.needsUpdate = true
+        }
       } else {
-        rebuildGlassMatrix(modGl.pitch)
-        pixelMat.emissive.copy(activeColor)
-        const explode = [0.06, 0.24, 0.38, 0.16][st.stepIndex] ?? 0.2
-        frontPane.position.z = THREE.MathUtils.lerp(frontPane.position.z, explode, 0.1)
-        rearPane.position.z = THREE.MathUtils.lerp(rearPane.position.z, -explode, 0.1)
-        mullionTop.scale.z = 1 + explode * 1.8
-        mullionBottom.scale.z = 1 + explode * 1.8
-        paneMat.opacity = THREE.MathUtils.clamp(1.25 - modGl.transparency / 100, 0.22, 0.55)
+        // Subtle luminous breathing wave for single-CCT warmth/daylight
+        rgbMaterials.forEach((mat, i) => {
+          const wave = 1.85 + 0.45 * Math.sin(t * 2.1 - i * 0.32)
+          mat.emissiveIntensity = paused ? 2.1 : wave
+        })
+        rgbSprites.forEach((sp, i) => {
+          sp.material.opacity = paused ? 0.5 : 0.42 + 0.14 * Math.sin(t * 2.1 - i * 0.5)
+        })
+        if (pixelInstanced) {
+          for (let i = 0; i < pixelMeta.length; i += 1) {
+            const { col, row } = pixelMeta[i]
+            const twinkle = paused ? 0.9 : 0.58 + 0.42 * (0.5 + 0.5 * Math.sin(t * 2.6 + col * 0.8 + row * 1.1))
+            tmpColor.copy(baseColor).multiplyScalar(twinkle)
+            pixelInstanced.setColorAt(i, tmpColor)
+          }
+          if (pixelInstanced.instanceColor) pixelInstanced.instanceColor.needsUpdate = true
+        }
       }
 
-      const idleRot = st.playing ? Math.sin(t * 0.36) * 0.22 : 0
-      const targetRotY = st.dragRotY + idleRot + st.pointerX * 0.18
-      const targetRotX = -st.pointerY * 0.08
-      rootGroup.rotation.y = THREE.MathUtils.lerp(rootGroup.rotation.y, targetRotY, 0.08)
-      rootGroup.rotation.x = THREE.MathUtils.lerp(rootGroup.rotation.x, targetRotX, 0.08)
-
-      renderer.render(scene, camera)
+      renderer?.render(scene, camera)
     }
-
     animate()
 
     return () => {
-      cancelAnimationFrame(rafId)
-      ro.disconnect()
-      io.disconnect()
-      container.removeEventListener('pointermove', onPointerMove)
-      container.removeEventListener('pointerdown', onPointerDown)
+      window.cancelAnimationFrame(rafId)
+      window.removeEventListener('resize', handleResize)
+      window.removeEventListener('pointermove', onPointerMove)
       window.removeEventListener('pointerup', onPointerUp)
-      shellMesh.geometry.dispose()
-      fpcMesh.geometry.dispose()
-      diffuserMesh.geometry.dispose()
-      endCap.geometry.dispose()
-      gland.geometry.dispose()
-      processRing.geometry.dispose()
-      frontPane.geometry.dispose()
-      rearPane.geometry.dispose()
-      interlayer.geometry.dispose()
-      mullionTop.geometry.dispose()
-      mullionBottom.geometry.dispose()
-      pixelGeos.forEach((g) => g.dispose())
-      shellMat.dispose()
-      fpcMat.dispose()
-      ledDieMat.dispose()
-      diffuserMat.dispose()
-      capMat.dispose()
-      ringMat.dispose()
-      glassFrameMat.dispose()
-      paneMat.dispose()
-      interlayerMat.dispose()
-      pixelMat.dispose()
-      shadowFloor.geometry.dispose()
-      ;(shadowFloor.material as THREE.Material).dispose()
+      canvasEl.removeEventListener('pointerdown', onPointerDown)
+      glowTex.dispose()
       renderer?.dispose()
       if (canvasEl.parentNode === container) {
         container.removeChild(canvasEl)
       }
     }
-  }, [webglReady, schematicMode])
+  }, [mode, profile, glassPitch, spectrum, paused, reducedMotion])
 
-  const handleQuoteConfiguration = () => {
+  const handleQuoteConfig = () => {
     const configSummary =
       mode === 'extrusion'
-        ? `${selectedExtrusion.label} (${selectedExtrusion.dims}, ${selectedExtrusion.ip}, ${selectedExtrusion.watts}) · Spectrum: ${selectedSpectrum.label} · Target Length: 100m+ OEM`
-        : `Optoelectronic Glass ${selectedGlass.label} (Pitch ${selectedGlass.pitch}mm, ${selectedGlass.transparency}% Transparency, ${selectedGlass.brightness}) · Spectrum: ${selectedSpectrum.label}`
-    prefillQuote(configSummary)
+        ? `${profile.label} (${profile.dims}, ${profile.ip}, ${profile.power}) · Spectrum: ${spectrum.label}`
+        : `Optoelectronic Glass ${glassPitch.label} (Pitch ${glassPitch.pitchMm}mm, ${glassPitch.transparency} Transparency, ${glassPitch.brightness}) · Spectrum: ${spectrum.label}`
+
+    window.dispatchEvent(new CustomEvent('linkedled:prefill-quote', { detail: { config: configSummary } }))
+    const target = document.getElementById('quote')
+    if (target) {
+      target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' })
+    }
   }
 
   return (
-    <div className={cn('rounded-lg border border-neutral-200 bg-white', compact ? 'p-5 md:p-7' : 'p-6 md:p-10')}>
-      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-neutral-200 pb-5">
-        <div>
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Interactive 3D Engineering Lab</p>
-          <h3 className="mt-1.5 text-xl font-semibold tracking-tight text-foreground md:text-2xl">
-            {mode === 'extrusion'
-              ? 'Co-Extrusion Cross-Section & IP67 Sealing Line'
-              : 'Laminated Optoelectronic Glass & Micro-Mesh Stack'}
-          </h3>
+    <div className="rounded-xl border border-white/10 bg-[#0b111c]/90 p-5 shadow-[0_0_60px_rgba(16,185,129,0.06)] backdrop-blur-sm md:p-8">
+      {/* Mode Switch Header */}
+      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-5">
+        <div className="inline-flex rounded-lg border border-white/10 bg-[#06090f] p-1" role="tablist" aria-label="3D optical lab product line">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={mode === 'extrusion'}
+            onClick={() => setMode('extrusion')}
+            className={cn(
+              'rounded-md px-4 py-2 text-xs font-semibold transition-all md:text-sm',
+              mode === 'extrusion'
+                ? 'bg-emerald-500 text-slate-950 shadow-[0_0_16px_rgba(16,185,129,0.35)]'
+                : 'text-slate-400 hover:text-white',
+            )}
+          >
+            Silicone Neon &amp; Linear Bars
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={mode === 'glass'}
+            onClick={() => setMode('glass')}
+            className={cn(
+              'rounded-md px-4 py-2 text-xs font-semibold transition-all md:text-sm',
+              mode === 'glass'
+                ? 'bg-emerald-500 text-slate-950 shadow-[0_0_16px_rgba(16,185,129,0.35)]'
+                : 'text-slate-400 hover:text-white',
+            )}
+          >
+            Optoelectronic Glass (P4–P60)
+          </button>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <div role="tablist" aria-label="3D assembly mode" className="inline-flex rounded-md border border-neutral-200 bg-white p-1">
-            <button
-              type="button"
-              role="tab"
-              aria-selected={mode === 'extrusion'}
-              onClick={() => setMode('extrusion')}
-              className={cn(
-                'rounded px-3.5 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap',
-                mode === 'extrusion' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground',
-              )}
-            >
-              Silicone Extrusion 3D
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={mode === 'glass'}
-              onClick={() => setMode('glass')}
-              className={cn(
-                'rounded px-3.5 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap',
-                mode === 'glass' ? 'bg-primary text-primary-foreground' : 'text-muted-foreground hover:text-foreground',
-              )}
-            >
-              Smart Glass Stack 3D
-            </button>
-          </div>
-
-          {webglReady ? (
-            <button
-              type="button"
-              onClick={() => setSchematicMode((s) => !s)}
-              className="inline-flex items-center gap-1.5 rounded-md border border-neutral-200 bg-white px-3 py-2 text-xs font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
-            >
-              <Layers className="size-3.5" aria-hidden="true" />
-              {schematicMode ? 'Switch to WebGL 3D' : 'CAD Schematic'}
-            </button>
-          ) : null}
+        <div className="flex items-center gap-2 font-mono text-xs text-slate-400">
+          <Layers className="size-3.5 text-emerald-400" aria-hidden="true" />
+          <span>Drag to inspect 3D light optics · Real-time CCT &amp; pitch response</span>
         </div>
       </div>
 
-      <div className="mt-6 grid items-center gap-8 lg:grid-cols-12">
-        {/* Left: Procedural 3D Viewport / Edge-Feathered Light Stage or Reduced-Motion/WebGL Fallback */}
+      {/* Main Split: 3D Optical Chamber + Parameter Controls */}
+      <div className="mt-6 grid gap-8 lg:grid-cols-12 lg:items-center">
+        {/* Left: Dark Optical Chamber */}
         <div className="lg:col-span-7">
-          <div className="relative flex h-[320px] w-full items-center justify-center overflow-hidden bg-white md:h-[410px]">
-            {webglReady && !schematicMode ? (
+          <div className="relative h-[320px] w-full overflow-hidden rounded-xl border border-white/10 bg-[radial-gradient(ellipse_at_center,#101c2d_0%,#06090f_72%)] md:h-[420px]">
+            {webglReady && !reducedMotion ? (
               <div
                 key="three-canvas-host"
                 ref={hostRef}
-                data-testid="opto-three-canvas-host"
-                aria-label="Interactive 3D lighting and optoelectronic glass cross-section viewer"
                 className="lab-stage h-full w-full cursor-grab active:cursor-grabbing"
+                aria-label="Interactive 3D optical engineering preview"
               />
             ) : (
               <div
                 key="three-fallback-panel"
-                data-testid="opto-three-fallback"
-                className="flex h-full w-full flex-col items-center justify-center rounded-md border border-neutral-200 bg-white p-4 text-center"
+                className="flex h-full w-full flex-col items-center justify-center bg-[#06090f] p-6 text-center"
+                data-fallback-mode="true"
               >
-                <svg
-                  viewBox="0 0 420 210"
-                  className="h-56 w-full max-w-lg"
-                  role="img"
-                  aria-label="Technical cross-section diagram of selected LinkedLED configuration"
-                >
+                <svg viewBox="0 0 420 220" className="h-44 w-full max-w-md" role="img" aria-label="Optical engineering schematic preview">
+                  <defs>
+                    <filter id="ledGlow">
+                      <feGaussianBlur stdDeviation="5" result="blur" />
+                      <feMerge>
+                        <feMergeNode in="blur" />
+                        <feMergeNode in="SourceGraphic" />
+                      </feMerge>
+                    </filter>
+                  </defs>
                   {mode === 'extrusion' ? (
                     <g>
-                      <rect x="40" y="55" width="340" height="96" rx="16" fill="#ffffff" stroke="#059669" strokeWidth="2.5" />
-                      <rect x="58" y="68" width="304" height="38" rx="10" fill={selectedSpectrum.hex} fillOpacity="0.45" stroke="#d1d5db" />
-                      <rect x="52" y="114" width="316" height="12" fill="#d97706" />
-                      {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
-                        <rect key={i} x={72 + i * 38} y="104" width="16" height="10" rx="2" fill="#0f172a" />
-                      ))}
-                      <text x="210" y="182" textAnchor="middle" fill="#0f172a" fontSize="13" fontWeight="600">
-                        {selectedExtrusion.label} · {selectedExtrusion.dims} · {selectedExtrusion.ip} · {selectedSpectrum.label}
+                      <rect x="44" y="96" width="332" height="50" rx="10" fill={profile.kind === 'aluminum' ? '#1e293b' : '#cbd5e1'} stroke="#334155" strokeWidth="1.5" />
+                      <rect x="52" y="74" width="316" height="28" rx="8" fill={spectrum.hex} filter="url(#ledGlow)" opacity="0.95" />
+                      <text x="210" y="176" textAnchor="middle" fill="#cbd5e1" fontSize="12" fontFamily="monospace">
+                        {profile.label} · {profile.dims} · {spectrum.label}
                       </text>
                     </g>
                   ) : (
                     <g>
-                      <rect x="45" y="34" width="330" height="22" rx="4" fill="#ecfdf5" stroke="#059669" strokeWidth="2" />
-                      <rect x="45" y="76" width="330" height="44" rx="4" fill="#ffffff" stroke="#cbd5e1" strokeDasharray="5 4" />
-                      {[0, 1, 2, 3, 4, 5].map((i) => (
-                        <circle key={i} cx={82 + i * 52} cy="98" r="6" fill={selectedSpectrum.hex === '#fff2dc' ? '#059669' : selectedSpectrum.hex} />
-                      ))}
-                      <rect x="45" y="138" width="330" height="22" rx="4" fill="#ecfdf5" stroke="#059669" strokeWidth="2" />
-                      <text x="210" y="188" textAnchor="middle" fill="#0f172a" fontSize="13" fontWeight="600">
-                        {selectedGlass.label} · Pitch {selectedGlass.pitch} mm · {selectedGlass.transparency}% Transparency · {selectedSpectrum.label}
+                      <rect x="55" y="28" width="310" height="145" rx="8" fill="#0d1726" stroke="#10b981" strokeOpacity="0.45" strokeWidth="1.5" />
+                      {Array.from({ length: 6 }).map((_, r) =>
+                        Array.from({ length: 10 }).map((__, c) => (
+                          <circle
+                            key={`${r}-${c}`}
+                            cx={82 + c * 28}
+                            cy={48 + r * 21}
+                            r="3.2"
+                            fill={spectrum.hex}
+                            filter="url(#ledGlow)"
+                          />
+                        )),
+                      )}
+                      <text x="210" y="198" textAnchor="middle" fill="#cbd5e1" fontSize="12" fontFamily="monospace">
+                        {glassPitch.label} · {glassPitch.transparency} Transparency · {spectrum.label}
                       </text>
                     </g>
                   )}
                 </svg>
-                <p className="mt-2 font-mono text-xs text-muted-foreground">
-                  {!webglReady ? 'Static Engineering Diagram (WebGL Fallback)' : 'Static Engineering Schematic View'}
+                <p className="mt-2 font-mono text-xs text-slate-400">
+                  Optical schematic mode active ({reducedMotion ? 'Reduced Motion' : 'WebGL Fallback'})
                 </p>
               </div>
             )}
 
-            {/* Playback & reset controls */}
-            {webglReady && !schematicMode ? (
-              <div className="absolute bottom-3 left-3 flex items-center gap-2">
+            {/* Top-left live optical badge */}
+            <div className="pointer-events-none absolute left-3 top-3 inline-flex items-center gap-2 rounded-full border border-white/10 bg-[#070a0f]/80 px-3 py-1 font-mono text-[11px] text-slate-200 backdrop-blur-md">
+              <span
+                className="size-2 rounded-full"
+                style={{
+                  backgroundColor: spectrum.hex,
+                  boxShadow: `0 0 10px ${spectrum.hex}`,
+                }}
+              />
+              <span>
+                {mode === 'extrusion'
+                  ? `${profile.label} · ${profile.kind === 'aluminum' ? '6063 Aluminum Bar' : 'Silicone Neon'}`
+                  : `Laminated Glass ${glassPitch.label}`}
+              </span>
+            </div>
+
+            {webglReady && !reducedMotion ? (
+              <div className="absolute bottom-3 left-3 flex items-center gap-1.5">
                 <button
                   type="button"
-                  onClick={() => setPlaying((p) => !p)}
-                  aria-label={playing ? 'Pause 3D process simulation' : 'Play 3D process simulation'}
-                  className="inline-flex h-8 items-center gap-1.5 rounded-full border border-neutral-200 bg-white px-3 text-xs font-medium text-foreground hover:border-primary hover:text-primary"
+                  onClick={() => setPaused((p) => !p)}
+                  aria-label={paused ? 'Resume 3D animation' : 'Pause 3D animation'}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#0a0f18]/85 px-3 py-1.5 text-xs font-medium text-slate-200 backdrop-blur-md transition-colors hover:border-emerald-400 hover:text-emerald-300"
                 >
-                  {playing ? <Pause className="size-3.5" /> : <Play className="size-3.5" />}
-                  {playing ? 'Pause' : 'Animate'}
+                  {paused ? <Play className="size-3" /> : <Pause className="size-3" />}
+                  {paused ? 'Resume' : 'Pause'}
                 </button>
                 <button
                   type="button"
-                  onClick={() => {
-                    setStepIndex(0)
-                    stateRef.current.dragRotY = 0
-                  }}
-                  aria-label="Reset 3D orientation"
-                  className="inline-flex size-8 items-center justify-center rounded-full border border-neutral-200 bg-white text-foreground hover:border-primary hover:text-primary"
+                  onClick={() => resetRotationRef.current?.()}
+                  aria-label="Reset 3D view"
+                  className="inline-flex size-8 items-center justify-center rounded-full border border-white/15 bg-[#0a0f18]/85 text-slate-200 backdrop-blur-md transition-colors hover:border-emerald-400 hover:text-emerald-300"
                 >
                   <RotateCcw className="size-3.5" />
                 </button>
@@ -619,102 +860,120 @@ export function OptoThreeLab({ compact = false }: { compact?: boolean }) {
             ) : null}
           </div>
 
-          {/* 4-Step Manufacturing Progress Bar */}
-          <div className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4" role="group" aria-label="4-step process sequence">
+          {/* 4-Step Process Bar */}
+          <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
             {steps.map((st, idx) => {
-              const active = idx === stepIndex
+              const active = idx === activeStep
               return (
                 <button
-                  key={st.n}
+                  key={st.step}
                   type="button"
                   onClick={() => {
-                    setStepIndex(idx)
-                    setPlaying(false)
+                    setActiveStep(idx)
+                    setPaused(true)
                   }}
                   className={cn(
-                    'rounded-md border p-2.5 text-left transition-colors',
-                    active ? 'border-primary bg-white' : 'border-neutral-200 bg-white hover:border-neutral-300',
+                    'rounded-lg border p-3 text-left transition-all',
+                    active
+                      ? 'border-emerald-500/70 bg-emerald-500/10 shadow-[0_0_20px_rgba(16,185,129,0.12)]'
+                      : 'border-white/10 bg-[#080d16] hover:border-white/25',
                   )}
                 >
                   <div className="flex items-center justify-between">
-                    <span className={cn('font-mono text-[11px] font-semibold', active ? 'text-primary' : 'text-muted-foreground')}>
-                      STEP {st.n}
-                    </span>
-                    <span className={cn('h-1.5 w-6 rounded-full', active ? 'bg-primary' : 'bg-neutral-200')} />
+                    <span className="font-mono text-[10px] font-semibold text-emerald-400">STEP {st.step}</span>
+                    <span className={cn('h-1 w-6 rounded-full', active ? 'bg-emerald-400' : 'bg-slate-700')} />
                   </div>
-                  <p className="mt-1 text-xs font-semibold text-foreground">{st.title}</p>
-                  <p className="mt-0.5 line-clamp-2 text-[11px] leading-snug text-muted-foreground">{st.detail}</p>
+                  <div className="mt-1.5 text-xs font-semibold text-white">{st.title}</div>
+                  <div className="mt-0.5 line-clamp-2 text-[11px] leading-snug text-slate-400">{st.detail}</div>
                 </button>
               )
             })}
           </div>
         </div>
 
-        {/* Right: Procurement Controls + Real-Time Compatibility Readout + Linked RFQ Button */}
-        <div className="flex flex-col justify-between gap-6 lg:col-span-5">
-          <div>
-            <p className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground">
-              {mode === 'extrusion' ? '1. Select Profile Geometry' : '1. Select Pixel Pitch & Clarity'}
-            </p>
-            <div className="mt-2.5 grid grid-cols-2 gap-2">
-              {mode === 'extrusion'
-                ? LAB_EXTRUSION_MODELS.map((m) => {
-                    const active = m.id === selectedExtrusion.id
-                    return (
-                      <button
-                        key={m.id}
-                        type="button"
-                        onClick={() => setExtrusionId(m.id)}
-                        className={cn(
-                          'rounded-md border px-3 py-2.5 text-left transition-colors',
-                          active ? 'border-primary bg-white ring-1 ring-primary' : 'border-neutral-200 bg-white hover:border-neutral-300',
-                        )}
-                      >
-                        <div className="text-sm font-semibold text-foreground">{m.label}</div>
-                        <div className="mt-0.5 font-mono text-xs text-muted-foreground">{m.dims}</div>
-                      </button>
-                    )
-                  })
-                : LAB_GLASS_MODELS.map((m) => {
-                    const active = m.id === selectedGlass.id
-                    return (
-                      <button
-                        key={m.id}
-                        type="button"
-                        onClick={() => setGlassId(m.id)}
-                        className={cn(
-                          'rounded-md border px-3 py-2.5 text-left transition-colors',
-                          active ? 'border-primary bg-white ring-1 ring-primary' : 'border-neutral-200 bg-white hover:border-neutral-300',
-                        )}
-                      >
-                        <div className="text-sm font-semibold text-foreground">{m.label}</div>
-                        <div className="mt-0.5 font-mono text-xs text-muted-foreground">{m.transparency}% Clear</div>
-                      </button>
-                    )
-                  })}
+        {/* Right: Parameter Controls & RFQ Dispatch */}
+        <div className="space-y-5 lg:col-span-5">
+          {mode === 'extrusion' ? (
+            <div>
+              <label className="block font-mono text-xs uppercase tracking-[0.14em] text-slate-400">
+                1. Select Profile Geometry
+              </label>
+              <div className="mt-2.5 grid grid-cols-2 gap-2">
+                {PROFILES.map((p) => {
+                  const active = p.id === profile.id
+                  return (
+                    <button
+                      key={p.id}
+                      type="button"
+                      onClick={() => setProfileId(p.id)}
+                      className={cn(
+                        'rounded-lg border px-3 py-2.5 text-left transition-all',
+                        active
+                          ? 'border-emerald-400 bg-emerald-500/12 text-white shadow-[0_0_16px_rgba(16,185,129,0.16)]'
+                          : 'border-white/10 bg-[#080d16] text-slate-300 hover:border-white/25 hover:text-white',
+                      )}
+                    >
+                      <div className="text-xs font-semibold">{p.label}</div>
+                      <div className="mt-0.5 font-mono text-[11px] text-slate-400">{p.dims}</div>
+                    </button>
+                  )
+                })}
+              </div>
             </div>
-          </div>
+          ) : (
+            <div>
+              <label className="block font-mono text-xs uppercase tracking-[0.14em] text-slate-400">
+                1. Select Pixel Pitch &amp; Transparency
+              </label>
+              <div className="mt-2.5 grid grid-cols-2 gap-2">
+                {GLASS_PITCHES.map((g) => {
+                  const active = g.id === glassPitch.id
+                  return (
+                    <button
+                      key={g.id}
+                      type="button"
+                      onClick={() => setPitchId(g.id)}
+                      className={cn(
+                        'rounded-lg border px-3 py-2.5 text-left transition-all',
+                        active
+                          ? 'border-emerald-400 bg-emerald-500/12 text-white shadow-[0_0_16px_rgba(16,185,129,0.16)]'
+                          : 'border-white/10 bg-[#080d16] text-slate-300 hover:border-white/25 hover:text-white',
+                      )}
+                    >
+                      <div className="text-xs font-semibold">{g.label}</div>
+                      <div className="mt-0.5 font-mono text-[11px] text-slate-400">{g.transparency} Openness</div>
+                    </button>
+                  )
+                })}
+              </div>
+            </div>
+          )}
 
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.16em] text-muted-foreground">
+            <label className="block font-mono text-xs uppercase tracking-[0.14em] text-slate-400">
               2. Select Spectrum / Wavelength
-            </p>
-            <div className="mt-2.5 grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2">
-              {LAB_SPECTRUMS.map((sp) => {
-                const active = sp.id === selectedSpectrum.id
+            </label>
+            <div className="mt-2.5 grid grid-cols-2 gap-2">
+              {SPECTRUMS.map((sp) => {
+                const active = sp.id === spectrum.id
                 return (
                   <button
                     key={sp.id}
                     type="button"
                     onClick={() => setSpectrumId(sp.id)}
                     className={cn(
-                      'flex min-w-0 items-center gap-2 rounded-md border px-3 py-2 text-left text-xs font-medium transition-colors',
-                      active ? 'border-primary bg-white ring-1 ring-primary text-foreground' : 'border-neutral-200 bg-white text-muted-foreground hover:text-foreground',
+                      'flex min-w-0 items-center gap-2 rounded-lg border px-3 py-2.5 text-left text-xs font-medium transition-all',
+                      active
+                        ? 'border-emerald-400 bg-emerald-500/12 text-white shadow-[0_0_16px_rgba(16,185,129,0.16)]'
+                        : 'border-white/10 bg-[#080d16] text-slate-300 hover:border-white/25 hover:text-white',
                     )}
                   >
                     <span
-                      className="size-3.5 shrink-0 rounded-full border border-neutral-300"
-                      style={{ backgroundColor: sp.hex }}
+                      className="size-3.5 shrink-0 rounded-full border border-white/25"
+                      style={{
+                        backgroundColor: sp.hex,
+                        boxShadow: active ? `0 0 10px ${sp.hex}` : undefined,
+                      }}
                       aria-hidden="true"
                     />
                     <span className="truncate">{sp.label}</span>
@@ -725,39 +984,41 @@ export function OptoThreeLab({ compact = false }: { compact?: boolean }) {
           </div>
 
           {/* Live Readout Panel */}
-          <div className="rounded-md border border-neutral-200 bg-white p-4">
-            <div className="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-primary">
+          <div className="rounded-lg border border-white/10 bg-[#070c14] p-4">
+            <div className="flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-[0.12em] text-emerald-400">
               <Sparkles className="size-3.5" aria-hidden="true" />
-              Configuration Fit & Telemetry
+              Configuration Fit &amp; Telemetry
             </div>
             {mode === 'extrusion' ? (
               <dl className="mt-3 grid grid-cols-2 gap-3 text-xs">
                 <div>
-                  <dt className="text-muted-foreground">Cross-Section</dt>
-                  <dd className="mt-0.5 font-mono font-semibold text-foreground">{selectedExtrusion.dims}</dd>
+                  <dt className="text-slate-400">Cross-Section</dt>
+                  <dd className="mt-0.5 font-mono font-semibold text-white">{profile.dims}</dd>
                 </div>
                 <div>
-                  <dt className="text-muted-foreground">Rating & Power</dt>
-                  <dd className="mt-0.5 font-mono font-semibold text-foreground">{selectedExtrusion.ip} · {selectedExtrusion.watts}</dd>
+                  <dt className="text-slate-400">Rating &amp; Power</dt>
+                  <dd className="mt-0.5 font-mono font-semibold text-white">
+                    {profile.ip} · {profile.power}
+                  </dd>
                 </div>
                 <div className="col-span-2">
-                  <dt className="text-muted-foreground">Recommended Deployment</dt>
-                  <dd className="mt-1 leading-relaxed text-foreground">{selectedExtrusion.app}</dd>
+                  <dt className="text-slate-400">Recommended Deployment</dt>
+                  <dd className="mt-0.5 leading-relaxed text-slate-200">{profile.recommendation}</dd>
                 </div>
               </dl>
             ) : (
               <dl className="mt-3 grid grid-cols-2 gap-3 text-xs">
                 <div>
-                  <dt className="text-muted-foreground">Pitch / Clarity</dt>
-                  <dd className="mt-0.5 font-mono font-semibold text-foreground">{selectedGlass.pitch} mm · {selectedGlass.transparency}%</dd>
+                  <dt className="text-slate-400">Transparency</dt>
+                  <dd className="mt-0.5 font-mono font-semibold text-white">{glassPitch.transparency}</dd>
                 </div>
                 <div>
-                  <dt className="text-muted-foreground">Brightness / Substrate</dt>
-                  <dd className="mt-0.5 font-mono font-semibold text-foreground">{selectedGlass.brightness}</dd>
+                  <dt className="text-slate-400">Peak Luminance</dt>
+                  <dd className="mt-0.5 font-mono font-semibold text-white">{glassPitch.brightness}</dd>
                 </div>
                 <div className="col-span-2">
-                  <dt className="text-muted-foreground">Architectural Application</dt>
-                  <dd className="mt-1 leading-relaxed text-foreground">{selectedGlass.app}</dd>
+                  <dt className="text-slate-400">Recommended Deployment</dt>
+                  <dd className="mt-0.5 leading-relaxed text-slate-200">{glassPitch.recommendation}</dd>
                 </div>
               </dl>
             )}
@@ -765,8 +1026,8 @@ export function OptoThreeLab({ compact = false }: { compact?: boolean }) {
 
           <button
             type="button"
-            onClick={handleQuoteConfiguration}
-            className="inline-flex h-12 w-full items-center justify-center gap-2 rounded-md bg-primary px-5 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
+            onClick={handleQuoteConfig}
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-emerald-500 px-5 py-3.5 text-sm font-semibold text-slate-950 shadow-[0_0_24px_rgba(16,185,129,0.3)] transition-all hover:bg-emerald-400"
           >
             Quote This Configuration
             <ArrowRight className="size-4" aria-hidden="true" />

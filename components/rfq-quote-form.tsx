@@ -103,9 +103,9 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
   }
 
   return (
-    <form onSubmit={handleSubmit} className="rounded-lg border border-neutral-200 bg-white p-6 md:p-8" noValidate>
+    <form onSubmit={handleSubmit} className="rounded-lg border border-white/10 bg-[#0d131f]/90 p-6 md:p-8" noValidate>
       {success ? (
-        <div role="status" className="mb-6 flex items-start gap-3 rounded-md border border-primary/40 bg-white p-4">
+        <div role="status" className="mb-6 flex items-start gap-3 rounded-md border border-emerald-500/40 bg-emerald-500/10 p-4">
           <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-primary" aria-hidden="true" />
           <div>
             <p className="text-sm font-semibold text-foreground">Quotation Request Received</p>
@@ -117,7 +117,7 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
       ) : null}
 
       {error ? (
-        <div role="alert" className="mb-6 rounded-md border border-destructive/40 bg-white px-4 py-3 text-sm text-destructive">
+        <div role="alert" className="mb-6 rounded-md border border-red-500/40 bg-red-500/10 px-4 py-3 text-sm text-destructive">
           {error}
         </div>
       ) : null}
@@ -134,7 +134,7 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Full name"
-            className="h-11 w-full rounded-md border border-neutral-300 bg-white px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+            className="h-11 w-full rounded-md border border-white/15 bg-[#070c14] px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
           />
         </div>
 
@@ -149,7 +149,7 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="name@company.com"
-            className="h-11 w-full rounded-md border border-neutral-300 bg-white px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+            className="h-11 w-full rounded-md border border-white/15 bg-[#070c14] px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
           />
         </div>
 
@@ -163,7 +163,7 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
             value={company}
             onChange={(e) => setCompany(e.target.value)}
             placeholder="Organization"
-            className="h-11 w-full rounded-md border border-neutral-300 bg-white px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+            className="h-11 w-full rounded-md border border-white/15 bg-[#070c14] px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
           />
         </div>
 
@@ -177,7 +177,7 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+Country Phone"
-            className="h-11 w-full rounded-md border border-neutral-300 bg-white px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+            className="h-11 w-full rounded-md border border-white/15 bg-[#070c14] px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
           />
         </div>
 
@@ -189,7 +189,7 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
             id={`${formId}-family`}
             value={family}
             onChange={(e) => setFamily(e.target.value)}
-            className="h-11 w-full rounded-md border border-neutral-300 bg-white px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+            className="h-11 w-full rounded-md border border-white/15 bg-[#070c14] px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
           >
             {FAMILY_OPTIONS.map((opt) => (
               <option key={opt} value={opt}>
@@ -209,7 +209,7 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
             value={volume}
             onChange={(e) => setVolume(e.target.value)}
             placeholder="e.g., 500 m or 120 m²"
-            className="h-11 w-full rounded-md border border-neutral-300 bg-white px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+            className="h-11 w-full rounded-md border border-white/15 bg-[#070c14] px-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
           />
         </div>
 
@@ -223,7 +223,7 @@ export function RfqQuoteForm({ formId = 'home-rfq', defaultFamily = '', sourcePa
             value={message}
             onChange={(e) => setMessage(e.target.value)}
             placeholder="Specify target profile, CCT/RGB wavelength, voltage, IP rating, or glass pitch..."
-            className="w-full rounded-md border border-neutral-300 bg-white p-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+            className="w-full rounded-md border border-white/15 bg-[#070c14] p-3 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
           />
         </div>
 

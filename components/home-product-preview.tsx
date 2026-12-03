@@ -53,7 +53,7 @@ export function HomeProductPreview({ categories, products }: HomeProductPreviewP
             'rounded-full border px-4 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap',
             selectedSlug === 'all'
               ? 'border-primary bg-primary text-primary-foreground'
-              : 'border-neutral-200 bg-white text-muted-foreground hover:border-neutral-300 hover:text-foreground',
+              : 'border-white/10 bg-[#0d131f]/90 text-muted-foreground hover:border-white/15 hover:text-foreground',
           )}
         >
           Featured Highlights ({products.length})
@@ -72,7 +72,7 @@ export function HomeProductPreview({ categories, products }: HomeProductPreviewP
                 'rounded-full border px-4 py-1.5 text-xs font-medium transition-colors whitespace-nowrap',
                 active
                   ? 'border-primary bg-primary text-primary-foreground font-semibold'
-                  : 'border-neutral-200 bg-white text-muted-foreground hover:border-neutral-300 hover:text-foreground',
+                  : 'border-white/10 bg-[#0d131f]/90 text-muted-foreground hover:border-white/15 hover:text-foreground',
               )}
             >
               {cat.name} ({count})
@@ -95,11 +95,11 @@ export function HomeProductPreview({ categories, products }: HomeProductPreviewP
             ''
           return (
             <li key={product.slug} className="h-full">
-              <article className="flex h-full flex-col rounded-lg border border-neutral-200 bg-white transition-all hover:-translate-y-1 hover:border-primary/50">
+              <article className="flex h-full flex-col rounded-lg border border-white/10 bg-[#0d131f]/90 transition-all hover:-translate-y-1 hover:border-primary/50">
                 <Link
                   href={`/products/${product.slug}`}
                   className={cn(
-                    'block aspect-square w-full overflow-hidden rounded-t-lg border-b border-neutral-100 bg-white',
+                    'block aspect-square w-full overflow-hidden rounded-t-lg border-b border-white/10 bg-white',
                     product.image.includes('/pdf-products/') ? 'p-4' : 'p-0',
                   )}
                 >
@@ -120,7 +120,7 @@ export function HomeProductPreview({ categories, products }: HomeProductPreviewP
                       {product.sku}
                     </span>
                     {quickIp ? (
-                      <span className="rounded border border-neutral-200 px-2 py-0.5 font-mono text-[10px] font-medium text-muted-foreground">
+                      <span className="rounded border border-white/10 px-2 py-0.5 font-mono text-[10px] font-medium text-muted-foreground">
                         {quickIp}
                       </span>
                     ) : null}
@@ -147,7 +147,7 @@ export function HomeProductPreview({ categories, products }: HomeProductPreviewP
                     <button
                       type="button"
                       onClick={() => prefillQuote(`${product.sku} — ${product.name}`)}
-                      className="rounded border border-neutral-200 bg-white px-2.5 py-1 text-[11px] font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+                      className="rounded border border-white/10 bg-[#0d131f]/90 px-2.5 py-1 text-[11px] font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
                     >
                       Quick RFQ
                     </button>
@@ -159,13 +159,13 @@ export function HomeProductPreview({ categories, products }: HomeProductPreviewP
         })}
       </ul>
 
-      <div className="mt-8 flex items-center justify-between border-t border-neutral-200 pt-6">
+      <div className="mt-8 flex items-center justify-between border-t border-white/10 pt-6">
         <p className="text-sm text-muted-foreground">
           Showing {displayed.length} of {products.length} engineering models across {categories.length} product series.
         </p>
         <Link
           href={selectedSlug === 'all' ? '/products' : `/products?category=${encodeURIComponent(selectedSlug)}`}
-          className="inline-flex items-center gap-2 rounded-md border border-neutral-300 bg-white px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+          className="inline-flex items-center gap-2 rounded-md border border-white/15 bg-[#070c14] px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
         >
           View Full Catalog
           <ArrowRight className="size-4" aria-hidden="true" />

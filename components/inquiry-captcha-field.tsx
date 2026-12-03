@@ -70,7 +70,7 @@ export function InquiryCaptchaField({
         Verification Code
       </label>
       <div className="flex flex-wrap items-center gap-3">
-        <div className="flex h-12 w-40 items-center justify-center overflow-hidden rounded-md border border-neutral-300 bg-white">
+        <div className="flex h-12 w-40 items-center justify-center overflow-hidden rounded-md border border-white/15 bg-white">
           {challenge ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -100,13 +100,13 @@ export function InquiryCaptchaField({
           spellCheck={false}
           inputMode="text"
           aria-describedby={error ? `${inputId}-error` : undefined}
-          className="h-12 w-32 rounded-md border border-neutral-300 bg-white px-3 font-mono text-base uppercase tracking-[0.25em] text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:bg-neutral-50"
+          className="h-12 w-32 rounded-md border border-white/15 bg-[#070c14] px-3 font-mono text-base uppercase tracking-[0.25em] text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:bg-[#0b111c]"
           placeholder="4 chars"
         />
         <button
           type="button"
           onClick={() => void refresh()}
-          className="h-12 rounded-md border border-neutral-300 bg-white px-3.5 text-sm font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
+          className="h-12 rounded-md border border-white/15 bg-[#070c14] px-3.5 text-sm font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
         >
           Refresh
         </button>

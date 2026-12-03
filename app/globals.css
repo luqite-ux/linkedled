@@ -2,26 +2,26 @@
 @import 'tw-animate-css';
 
 :root {
-  --background: #ffffff;
-  --foreground: #0f172a;
-  --card: #ffffff;
-  --card-foreground: #0f172a;
-  --popover: #ffffff;
-  --popover-foreground: #0f172a;
-  --primary: #059669;
-  --primary-foreground: #ffffff;
-  --secondary: #ffffff;
-  --secondary-foreground: #0f172a;
-  --muted: #ffffff;
-  --muted-foreground: #475569;
-  --accent: #ffffff;
-  --accent-foreground: #0f172a;
-  --destructive: #b91c1c;
+  --background: #070a0f;
+  --foreground: #f1f5f9;
+  --card: #0d131f;
+  --card-foreground: #f1f5f9;
+  --popover: #0d131f;
+  --popover-foreground: #f1f5f9;
+  --primary: #10b981;
+  --primary-foreground: #03150e;
+  --secondary: #111826;
+  --secondary-foreground: #e2e8f0;
+  --muted: #111826;
+  --muted-foreground: #94a3b8;
+  --accent: #131c2e;
+  --accent-foreground: #f8fafc;
+  --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: #e5e7eb;
-  --input: #d1d5db;
-  --ring: #059669;
-  --radius: 0.375rem;
+  --border: #1e293b;
+  --input: #273449;
+  --ring: #10b981;
+  --radius: 0.5rem;
 }
 
 @theme inline {
@@ -59,11 +59,12 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
-    background-color: #ffffff;
+    background-color: #070a0f;
+    color-scheme: dark;
   }
   body {
     @apply bg-background text-foreground;
-    background-color: #ffffff;
+    background-color: #070a0f;
   }
 }
 

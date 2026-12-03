@@ -35,8 +35,8 @@ export default async function CasesPage() {
   const snapshot = await getSiteContent('en')
 
   return (
-    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-white">
-      <section className="border-b border-neutral-200 bg-white py-14 md:py-20">
+    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-transparent">
+      <section className="border-b border-white/10 bg-[#080d16]/80 py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Architectural Cases &amp; OEM Sectors</p>
           <h1 className="mt-2 max-w-3xl text-3xl font-semibold tracking-tight text-foreground md:text-5xl">
@@ -48,13 +48,13 @@ export default async function CasesPage() {
         </div>
       </section>
 
-      <RevealSection immediate className="border-b border-neutral-200 bg-white py-14 md:py-20">
+      <RevealSection immediate className="border-b border-white/10 bg-[#080d16]/80 py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-foreground">Featured Optoelectronic Glass Projects</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {CASES.map((item) => (
-              <article key={item.slug} className="flex h-full flex-col overflow-hidden rounded-lg border border-neutral-200 bg-white">
-                <div className="aspect-[16/10] w-full overflow-hidden bg-white">
+              <article key={item.slug} className="flex h-full flex-col overflow-hidden rounded-lg border border-white/10 bg-[#0d131f]/90">
+                <div className="aspect-[16/10] w-full overflow-hidden bg-[#0d131f]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={item.image} alt={item.title} loading="lazy" className="h-full w-full object-cover" />
                 </div>
@@ -65,7 +65,7 @@ export default async function CasesPage() {
                   </div>
                   <h3 className="mt-2 text-lg font-semibold text-foreground">{item.title}</h3>
                   <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{item.summary}</p>
-                  <ul className="mt-4 space-y-1.5 border-t border-neutral-100 pt-3 text-xs text-foreground">
+                  <ul className="mt-4 space-y-1.5 border-t border-white/10 pt-3 text-xs text-foreground">
                     {item.engineeringNotes.map((note) => (
                       <li key={note}>· {note}</li>
                     ))}
@@ -83,7 +83,7 @@ export default async function CasesPage() {
         </div>
       </RevealSection>
 
-      <RevealSection className="border-b border-neutral-200 bg-white py-14 md:py-20">
+      <RevealSection className="border-b border-white/10 bg-[#080d16]/80 py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-foreground">Full Glazing Pixel &amp; Static Pitch Library</h2>
           <p className="mt-2 text-sm text-muted-foreground">
@@ -91,7 +91,7 @@ export default async function CasesPage() {
           </p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {ARCH_GALLERY.map((g) => (
-              <div key={g.label} className="overflow-hidden rounded-lg border border-neutral-200 bg-white">
+              <div key={g.label} className="overflow-hidden rounded-lg border border-white/10 bg-[#0d131f]/90">
                 <div className="aspect-[4/3] w-full overflow-hidden bg-white">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={g.src} alt={g.label} loading="lazy" className="h-full w-full object-cover" />
@@ -106,12 +106,12 @@ export default async function CasesPage() {
         </div>
       </RevealSection>
 
-      <RevealSection className="bg-white py-14 md:py-20">
+      <RevealSection className="bg-[#0d131f] py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-foreground">Industrial Sectors &amp; Verified Partners</h2>
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {INDUSTRIES.map((sec) => (
-              <div key={sec.code} className="rounded-lg border border-neutral-200 bg-white p-5">
+              <div key={sec.code} className="rounded-lg border border-white/10 bg-[#0d131f]/90 p-5">
                 <span className="font-mono text-[11px] font-semibold text-primary">{sec.code}</span>
                 <h3 className="mt-2 text-base font-semibold text-foreground">{sec.title}</h3>
                 <p className="mt-2 text-xs leading-relaxed text-muted-foreground">{sec.summary}</p>
@@ -119,8 +119,8 @@ export default async function CasesPage() {
             ))}
           </div>
 
-          <div className="mt-8 rounded-lg border border-neutral-200 bg-white p-6">
-            <div className="flex items-center gap-2 border-b border-neutral-200 pb-3">
+          <div className="mt-8 rounded-lg border border-white/10 bg-[#0d131f]/90 p-6">
+            <div className="flex items-center gap-2 border-b border-white/10 pb-3">
               <Building2 className="size-4 text-primary" />
               <h3 className="text-sm font-semibold text-foreground">Verified OEM / Terminal Partners</h3>
             </div>

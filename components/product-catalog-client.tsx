@@ -31,7 +31,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
   return (
     <div>
       {/* Search & Category Filter Toolbar */}
-      <div className="flex flex-col gap-5 border-b border-neutral-200 pb-6">
+      <div className="flex flex-col gap-5 border-b border-white/10 pb-6">
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-center">
           <div className="relative w-full md:max-w-sm">
             <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
@@ -41,7 +41,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search SKU, cross-section, pitch, or IP rating..."
               aria-label="Search product catalog"
-              className="h-11 w-full rounded-md border border-neutral-300 bg-white pl-9 pr-9 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+              className="h-11 w-full rounded-md border border-white/15 bg-[#070c14] pl-9 pr-9 text-sm text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
             />
             {query ? (
               <button
@@ -69,7 +69,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
               'rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors whitespace-nowrap',
               selectedCategory === 'all'
                 ? 'border-primary bg-primary font-semibold text-primary-foreground'
-                : 'border-neutral-200 bg-white text-muted-foreground hover:border-neutral-300 hover:text-foreground',
+                : 'border-white/10 bg-[#0d131f]/90 text-muted-foreground hover:border-white/15 hover:text-foreground',
             )}
           >
             All Series ({products.length})
@@ -88,7 +88,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
                   'rounded-full border px-3.5 py-1.5 text-xs font-medium transition-colors whitespace-nowrap',
                   active
                     ? 'border-primary bg-primary font-semibold text-primary-foreground'
-                    : 'border-neutral-200 bg-white text-muted-foreground hover:border-neutral-300 hover:text-foreground',
+                    : 'border-white/10 bg-[#0d131f]/90 text-muted-foreground hover:border-white/15 hover:text-foreground',
                 )}
               >
                 {cat.name} ({count})
@@ -98,7 +98,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
         </div>
 
         {activeCategoryObj ? (
-          <div className="rounded-md border border-neutral-200 bg-white p-4">
+          <div className="rounded-md border border-white/10 bg-[#0d131f]/90 p-4">
             <h2 className="text-base font-semibold text-foreground">{activeCategoryObj.name}</h2>
             <p className="mt-1 text-sm text-muted-foreground">{activeCategoryObj.description}</p>
           </div>
@@ -107,7 +107,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
 
       {/* Product Grid — always rendered opacity:1 without any observer-hiding lock */}
       {filtered.length === 0 ? (
-        <div className="my-14 rounded-lg border border-neutral-200 bg-white p-10 text-center">
+        <div className="my-14 rounded-lg border border-white/10 bg-[#0d131f]/90 p-10 text-center">
           <p className="text-base font-semibold text-foreground">No matching models found</p>
           <p className="mt-2 text-sm text-muted-foreground">Try clearing filters or submit a custom OEM drawing via Contact.</p>
           <button
@@ -116,7 +116,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
               setSelectedCategory('all')
               setQuery('')
             }}
-            className="mt-4 rounded-md border border-neutral-300 bg-white px-4 py-2 text-sm font-medium text-foreground hover:border-primary"
+            className="mt-4 rounded-md border border-white/15 bg-[#070c14] px-4 py-2 text-sm font-medium text-foreground hover:border-primary"
           >
             Reset Catalog Filter
           </button>
@@ -127,11 +127,11 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
             const specEntries = Object.entries(product.specs).slice(0, 3)
             return (
               <li key={product.slug} className="h-full">
-                <article className="flex h-full flex-col rounded-lg border border-neutral-200 bg-white transition-all hover:-translate-y-1 hover:border-primary/50">
+                <article className="flex h-full flex-col rounded-lg border border-white/10 bg-[#0d131f]/90 transition-all hover:-translate-y-1 hover:border-primary/50">
                   <Link
                     href={`/products/${product.slug}`}
                     className={cn(
-                      'block aspect-square w-full overflow-hidden rounded-t-lg border-b border-neutral-100 bg-white',
+                      'block aspect-square w-full overflow-hidden rounded-t-lg border-b border-white/10 bg-white',
                       product.image.includes('/pdf-products/') ? 'p-4' : 'p-0',
                     )}
                   >
@@ -161,7 +161,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
                     <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">{product.summary}</p>
 
                     {specEntries.length > 0 ? (
-                      <dl className="mt-3 space-y-1 border-t border-neutral-100 pt-3 text-[11px]">
+                      <dl className="mt-3 space-y-1 border-t border-white/10 pt-3 text-[11px]">
                         {specEntries.map(([k, v]) => (
                           <div key={k} className="flex justify-between gap-2">
                             <dt className="truncate text-muted-foreground">{k}</dt>
@@ -174,7 +174,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
                     <div className="mt-auto pt-4">
                       <Link
                         href={`/products/${product.slug}`}
-                        className="inline-flex w-full items-center justify-between rounded-md border border-neutral-200 bg-white px-3 py-2 text-xs font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+                        className="inline-flex w-full items-center justify-between rounded-md border border-white/10 bg-[#0d131f]/90 px-3 py-2 text-xs font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
                       >
                         View Datasheet & Quote
                         <ArrowRight className="size-3.5" aria-hidden="true" />

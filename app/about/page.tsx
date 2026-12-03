@@ -23,8 +23,8 @@ export default async function AboutPage() {
   const snapshot = await getSiteContent('en')
 
   return (
-    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-white">
-      <section className="border-b border-neutral-200 bg-white py-14 md:py-20">
+    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-transparent">
+      <section className="border-b border-white/10 bg-[#080d16]/80 py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
           <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">About {COMPANY.brandName}</p>
           <h1 className="mt-2 max-w-3xl text-3xl font-semibold tracking-tight text-foreground md:text-5xl">
@@ -34,7 +34,7 @@ export default async function AboutPage() {
             Established in February 2015 at No. 38 Weijing Road, Shipu, Qiandeng Town, Kunshan, we specialize in R&amp;D, precision extrusion, and OEM/ODM production of architectural LED silicone lighting, outdoor luminaires, and laminated optoelectronic glass.
           </p>
 
-          <div className="mt-10 grid grid-cols-2 gap-6 border-t border-neutral-200 pt-8 sm:grid-cols-4">
+          <div className="mt-10 grid grid-cols-2 gap-6 border-t border-white/10 pt-8 sm:grid-cols-4">
             {KPI_METRICS.map((m) => (
               <div key={m.key}>
                 <div className="font-mono text-2xl font-semibold text-foreground md:text-3xl">
@@ -48,7 +48,7 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      <RevealSection immediate className="border-b border-neutral-200 bg-white py-14 md:py-20">
+      <RevealSection immediate className="border-b border-white/10 bg-[#080d16]/80 py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-foreground">Kunshan Workshops &amp; Photometric Laboratory</h2>
           <p className="mt-2 max-w-2xl text-sm text-muted-foreground">
@@ -56,8 +56,8 @@ export default async function AboutPage() {
           </p>
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {FACILITY_ITEMS.map((fac) => (
-              <article key={fac.step} className="overflow-hidden rounded-lg border border-neutral-200 bg-white">
-                <div className="aspect-[16/10] w-full overflow-hidden bg-white">
+              <article key={fac.step} className="overflow-hidden rounded-lg border border-white/10 bg-[#0d131f]/90">
+                <div className="aspect-[16/10] w-full overflow-hidden bg-[#0d131f]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={fac.image} alt={fac.title} loading="lazy" className="h-full w-full object-cover" />
                 </div>
@@ -75,7 +75,7 @@ export default async function AboutPage() {
         </div>
       </RevealSection>
 
-      <RevealSection className="bg-white py-14 md:py-20">
+      <RevealSection className="bg-[#0d131f] py-14 md:py-20">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
           <h2 className="text-2xl font-semibold tracking-tight text-foreground">
             Individual System Standards &amp; Product Compliance Registry
@@ -86,19 +86,19 @@ export default async function AboutPage() {
 
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {CERTIFICATIONS.map((cert) => (
-              <div key={cert.code} className="flex h-full flex-col rounded-lg border border-neutral-200 bg-white p-5">
+              <div key={cert.code} className="flex h-full flex-col rounded-lg border border-white/10 bg-[#0d131f]/90 p-5">
                 <div className="flex items-center justify-between gap-2">
                   <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-primary">
                     <ShieldCheck className="size-4" aria-hidden="true" />
                     {cert.code}
                   </span>
-                  <span className="rounded border border-neutral-200 px-2 py-0.5 font-mono text-[10px] text-muted-foreground">
+                  <span className="rounded border border-white/10 px-2 py-0.5 font-mono text-[10px] text-muted-foreground">
                     {cert.category}
                   </span>
                 </div>
                 <h3 className="mt-2.5 text-base font-semibold text-foreground">{cert.name}</h3>
                 <p className="mt-2 flex-1 text-xs leading-relaxed text-muted-foreground">{cert.scope}</p>
-                <p className="mt-4 border-t border-neutral-100 pt-3 font-mono text-[11px] text-muted-foreground">
+                <p className="mt-4 border-t border-white/10 pt-3 font-mono text-[11px] text-muted-foreground">
                   {cert.referenceBasis}
                 </p>
               </div>
@@ -115,7 +115,7 @@ export default async function AboutPage() {
             </Link>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-md border border-neutral-300 bg-white px-6 py-3 text-sm font-semibold text-foreground hover:border-primary"
+              className="inline-flex items-center gap-2 rounded-md border border-white/15 bg-[#070c14] px-6 py-3 text-sm font-semibold text-foreground hover:border-primary"
             >
               Schedule Factory Audit / Inspection
             </Link>

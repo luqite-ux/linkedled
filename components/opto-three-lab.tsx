@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import * as THREE from 'three'
 import { ArrowRight, Layers, Pause, Play, RotateCcw, Sparkles } from 'lucide-react'
 import { cn } from '@/lib/utils'
+import { prefillQuote } from '@/lib/quote-bus'
 
 type LabMode = 'extrusion' | 'glass'
 
@@ -711,14 +712,10 @@ export function OptoThreeLab() {
   const handleQuoteConfig = () => {
     const configSummary =
       mode === 'extrusion'
-        ? `${profile.label} (${profile.dims}, ${profile.ip}, ${profile.power}) · Spectrum: ${spectrum.label}`
-        : `Optoelectronic Glass ${glassPitch.label} (Pitch ${glassPitch.pitchMm}mm, ${glassPitch.transparency} Transparency, ${glassPitch.brightness}) · Spectrum: ${spectrum.label}`
+        ? `3D Lab Config — ${profile.label} (${profile.dims}, ${profile.ip}, ${profile.power}) · Spectrum: ${spectrum.label}`
+        : `3D Lab Config — Optoelectronic Glass ${glassPitch.label} (Pitch ${glassPitch.pitchMm}mm, ${glassPitch.transparency} Transparency, ${glassPitch.brightness}) · Spectrum: ${spectrum.label}`
 
-    window.dispatchEvent(new CustomEvent('linkedled:prefill-quote', { detail: { config: configSummary } }))
-    const target = document.getElementById('quote')
-    if (target) {
-      target.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'start' })
-    }
+    prefillQuote(configSummary)
   }
 
   return (

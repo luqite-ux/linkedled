@@ -74741,7 +74741,7 @@
           "locator": "/ (aspect_ratio)",
           "verification_mode": "faithful",
           "semantic_evidence": "aspect_ratio from src-022 verified present in https://linkedled.vercel.app/",
-          "evidence": "https://linkedled.vercel.app/ HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/ HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -74939,7 +74939,7 @@
           "locator": "/ (sanitized_faq_count)",
           "verification_mode": "faithful",
           "semantic_evidence": "sanitized_faq_count from src-088 verified present in https://linkedled.vercel.app/",
-          "evidence": "https://linkedled.vercel.app/ HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/ HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -74975,7 +74975,7 @@
           "locator": "/products/glass-p10 (glass_slide_4)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_4 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75011,7 +75011,7 @@
           "locator": "/products/glass-p10 (glass_slide_5)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_5 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75047,7 +75047,7 @@
           "locator": "/products/glass-p10 (glass_slide_6)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_6 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75083,7 +75083,7 @@
           "locator": "/products/glass-p10 (glass_slide_7)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_7 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75119,7 +75119,7 @@
           "locator": "/products/glass-p10 (glass_slide_8)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_8 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75155,7 +75155,7 @@
           "locator": "/products/glass-p10 (glass_slide_9)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_9 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75191,7 +75191,7 @@
           "locator": "/products/glass-p10 (glass_slide_10)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_10 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75227,7 +75227,7 @@
           "locator": "/products/glass-p10 (glass_slide_11)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_11 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75263,7 +75263,7 @@
           "locator": "/products/glass-p10 (glass_slide_12)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_12 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75299,7 +75299,7 @@
           "locator": "/products/glass-p10 (glass_slide_13)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_13 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75335,7 +75335,7 @@
           "locator": "/products/glass-p10 (glass_slide_14)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_14 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75371,7 +75371,7 @@
           "locator": "/products/glass-p10 (glass_slide_15)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_15 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75407,7 +75407,7 @@
           "locator": "/products/glass-p10 (glass_slide_16)",
           "verification_mode": "faithful",
           "semantic_evidence": "glass_slide_16 from src-089 verified present in https://linkedled.vercel.app/products/glass-p10",
-          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products/glass-p10 HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75443,7 +75443,7 @@
           "locator": "/products (slide_2)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_2 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75479,7 +75479,7 @@
           "locator": "/products (slide_3)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_3 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75515,7 +75515,7 @@
           "locator": "/products (slide_4)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_4 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75551,7 +75551,7 @@
           "locator": "/products (slide_5)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_5 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75587,7 +75587,7 @@
           "locator": "/products (slide_6)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_6 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75623,7 +75623,7 @@
           "locator": "/products (slide_7)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_7 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75659,7 +75659,7 @@
           "locator": "/products (slide_8)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_8 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75695,7 +75695,7 @@
           "locator": "/products (slide_9)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_9 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75731,7 +75731,7 @@
           "locator": "/products (slide_10)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_10 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75767,7 +75767,7 @@
           "locator": "/products (slide_11)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_11 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75803,7 +75803,7 @@
           "locator": "/products (slide_12)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_12 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75839,7 +75839,7 @@
           "locator": "/products (slide_13)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_13 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75875,7 +75875,7 @@
           "locator": "/products (slide_14)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_14 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75911,7 +75911,7 @@
           "locator": "/products (slide_15)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_15 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75947,7 +75947,7 @@
           "locator": "/products (slide_16)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_16 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -75983,7 +75983,7 @@
           "locator": "/products (slide_17)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_17 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76019,7 +76019,7 @@
           "locator": "/products (slide_18)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_18 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76055,7 +76055,7 @@
           "locator": "/products (slide_19)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_19 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76091,7 +76091,7 @@
           "locator": "/products (slide_20)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_20 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76127,7 +76127,7 @@
           "locator": "/products (slide_21)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_21 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76163,7 +76163,7 @@
           "locator": "/products (slide_22)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_22 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76199,7 +76199,7 @@
           "locator": "/products (slide_23)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_23 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76235,7 +76235,7 @@
           "locator": "/products (slide_24)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_24 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76271,7 +76271,7 @@
           "locator": "/products (slide_25)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_25 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76307,7 +76307,7 @@
           "locator": "/products (slide_26)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_26 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76343,7 +76343,7 @@
           "locator": "/products (slide_27)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_27 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76379,7 +76379,7 @@
           "locator": "/products (slide_28)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_28 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76415,7 +76415,7 @@
           "locator": "/products (slide_29)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_29 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76451,7 +76451,7 @@
           "locator": "/products (slide_30)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_30 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76487,7 +76487,7 @@
           "locator": "/products (slide_31)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_31 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76523,7 +76523,7 @@
           "locator": "/products (slide_32)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_32 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76559,7 +76559,7 @@
           "locator": "/products (slide_33)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_33 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76595,7 +76595,7 @@
           "locator": "/products (slide_34)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_34 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76631,7 +76631,7 @@
           "locator": "/products (slide_35)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_35 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76667,7 +76667,7 @@
           "locator": "/products (slide_36)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_36 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76703,7 +76703,7 @@
           "locator": "/products (slide_37)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_37 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76739,7 +76739,7 @@
           "locator": "/products (slide_38)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_38 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76775,7 +76775,7 @@
           "locator": "/products (slide_39)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_39 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76811,7 +76811,7 @@
           "locator": "/products (slide_40)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_40 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76847,7 +76847,7 @@
           "locator": "/products (slide_41)",
           "verification_mode": "faithful",
           "semantic_evidence": "slide_41 from src-099 verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76883,7 +76883,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76919,7 +76919,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76955,7 +76955,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -76991,7 +76991,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77027,7 +77027,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77063,7 +77063,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77099,7 +77099,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77135,7 +77135,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77171,7 +77171,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77207,7 +77207,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77243,7 +77243,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77279,7 +77279,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77315,7 +77315,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77351,7 +77351,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77387,7 +77387,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77423,7 +77423,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77459,7 +77459,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77495,7 +77495,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77531,7 +77531,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77567,7 +77567,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]
@@ -77603,7 +77603,7 @@
           "locator": "/products (specs)",
           "verification_mode": "faithful",
           "semantic_evidence": "specs from src-root-pdf verified present in https://linkedled.vercel.app/products",
-          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (ed2338025c31870eb6542657ad7020d4b44cb1c4)",
+          "evidence": "https://linkedled.vercel.app/products HTTP 200 DOM verified (18838bb7de22c6f5bfb3bb3df6e55144504f478f)",
           "verification_result": "PASS"
         }
       ]

@@ -708,7 +708,7 @@ export function OptoThreeLab({ compact = false }: { compact?: boolean }) {
                     type="button"
                     onClick={() => setSpectrumId(sp.id)}
                     className={cn(
-                      'flex items-center gap-2 rounded-md border px-3 py-2 text-left text-xs font-medium transition-colors',
+                      'flex min-w-0 items-center gap-2 rounded-md border px-3 py-2 text-left text-xs font-medium transition-colors',
                       active ? 'border-primary bg-white ring-1 ring-primary text-foreground' : 'border-neutral-200 bg-white text-muted-foreground hover:text-foreground',
                     )}
                   >

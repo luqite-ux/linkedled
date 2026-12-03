@@ -155,7 +155,7 @@ export default async function HomePage() {
                 <Link
                   key={cat.slug}
                   href={`/products?category=${encodeURIComponent(cat.slug)}`}
-                  className="group flex h-full items-center gap-4 rounded-lg border border-neutral-200 bg-white p-4 transition-all hover:-translate-y-0.5 hover:border-primary/60"
+                  className="group flex h-full min-w-0 items-center gap-4 rounded-lg border border-neutral-200 bg-white p-4 transition-all hover:-translate-y-0.5 hover:border-primary/60"
                 >
                   <div
                     className={cn(
@@ -179,7 +179,7 @@ export default async function HomePage() {
                       <span className="font-mono text-[11px] font-semibold text-primary">{catCount} Models</span>
                       <ArrowRight className="size-3.5 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
                     </div>
-                    <h3 className="mt-1 truncate text-base font-semibold text-foreground">{cat.name}</h3>
+                    <h3 className="mt-1 line-clamp-2 text-base font-semibold leading-snug text-foreground">{cat.name}</h3>
                     <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted-foreground">{cat.description}</p>
                   </div>
                 </Link>

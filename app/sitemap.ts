@@ -10,7 +10,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     getPublishedArticles('en'),
   ])
 
-  const host = (tenant.domain || 'linkedled.vercel.app').replace(/^https?:\/\//, '').replace(/\/$/, '')
+  const host = (tenant.domain || 'linkedled.com').replace(/^https?:\/\//, '').replace(/\/$/, '')
   const base = `https://${host}`
   const now = new Date()
 

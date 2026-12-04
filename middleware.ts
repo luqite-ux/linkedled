@@ -24,14 +24,27 @@ export async function middleware(request: NextRequest) {
     }
   }
 
+  const requestHost = (request.headers.get('x-forwarded-host') || request.headers.get('host') || '')
+    .toLowerCase()
+    .split(':')[0]
+    .trim()
+  const isPlatformPreviewHost =
+    Boolean(requestHost) && (requestHost.endsWith('.vercel.app') || requestHost === 'localhost' || requestHost === '127.0.0.1')
+
   if (!isServiceGuardExcludedPath(pathname) && !(await isWebsiteServiceAvailable())) {
     const rewrite = NextResponse.rewrite(new URL('/service-expired', request.url))
     protectPreviewResponse(rewrite.headers, hasPreviewCookie)
+    if (isPlatformPreviewHost) {
+      rewrite.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive')
+    }
     return rewrite
   }
 
   const response = NextResponse.next()
   protectPreviewResponse(response.headers, hasPreviewCookie)
+  if (isPlatformPreviewHost) {
+    response.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive')
+  }
   return response
 }
 

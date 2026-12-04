@@ -35,7 +35,7 @@ export const COMPANY = {
   brandName: 'LinkedLED',
   phone: '+86 13817689826',
   telHref: 'tel:+8613817689826',
-  email: 'andy_shen@linked-led.com',
+  email: 'info@linkedled.com',
   address: 'No. 38 Weijing Road, Qiandeng Town, Kunshan, Jiangsu, China',
   shortAddress: 'Kunshan, Jiangsu, China',
   founded: 2015,

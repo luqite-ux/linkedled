@@ -14,7 +14,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title: custom.title || 'Kunshan Factory, Optical Lab & Certifications',
     description:
       custom.description ||
-      'Founded in 2015 in Kunshan, Jiangsu, LinkedLED operates a 2,000 m² facility with automated silicone extrusion lines, EVERFINE photometry, ISO 9001:2015, and IATF 16949.',
+      'Founded in 2015 in Kunshan, LinkedLED runs a 2,000 m² facility with automated silicone extrusion, EVERFINE photometry, ISO 9001, and IATF 16949.',
+    alternates: { canonical: '/about' },
     ...(custom.robots ? { robots: custom.robots } : {}),
   }
 }

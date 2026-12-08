@@ -27,7 +27,11 @@ import { buildFaqSchema, serializeJsonLd } from '@/lib/seo-schema'
 export const revalidate = 600
 
 export async function generateMetadata() {
-  return siteContentMetadata('/', 'en')
+  const custom = await siteContentMetadata('/', 'en')
+  return {
+    ...custom,
+    alternates: { canonical: '/' },
+  }
 }
 
 export default async function HomePage() {

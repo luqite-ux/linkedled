@@ -16,7 +16,9 @@ const plexMono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], var
 
 export async function generateMetadata(): Promise<Metadata> {
   const tenant = await getTenantSiteData('en')
+  const host = (tenant.domain || 'linkedled.com').replace(/^https?:\/\//, '').replace(/\/$/, '')
   return {
+    metadataBase: new URL(`https://${host}`),
     title: {
       default: tenant.seoTitle,
       template: `%s | ${tenant.brandName}`,

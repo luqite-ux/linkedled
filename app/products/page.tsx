@@ -11,7 +11,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title: custom.title || 'Linear LED, Luminaires & Optoelectronic Glass',
     description:
       custom.description ||
-      'Browse 89 engineering specifications across LED silicone neon flex, transparent strips, flexible wall washers, COB strips, rigid linear bars, outdoor luminaires, and smart glass.',
+      'Browse 89 verified SKUs across LED silicone neon flex, transparent strips, COB strips, rigid linear bars, outdoor luminaires, and smart glass.',
+    alternates: { canonical: '/products' },
     ...(custom.robots ? { robots: custom.robots } : {}),
   }
 }

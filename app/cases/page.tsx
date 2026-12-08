@@ -13,7 +13,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title: custom.title || 'Installed Facades & OEM Illumination Cases',
     description:
       custom.description ||
-      'Architectural optoelectronic media facades, illuminated canopies, waterfront glazing, and OEM lighting programs for elevator, appliance, robotics, and automotive clients.',
+      'Architectural optoelectronic media facades, illuminated canopies, waterfront glazing, and OEM lighting programs for elevator and appliance brands.',
+    alternates: { canonical: '/cases' },
     ...(custom.robots ? { robots: custom.robots } : {}),
   }
 }

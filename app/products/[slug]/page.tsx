@@ -24,7 +24,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const compactName = baseName.length > 50 ? baseName.slice(0, 50).replace(/\s+\S*$/, '') : baseName
   return {
     title: compactName,
-    description: product.seoDescription || product.summary.slice(0, 155),
+    description: (product.seoDescription || product.summary).slice(0, 155),
+    alternates: { canonical: `/products/${product.slug}` },
     openGraph: {
       title: product.seoTitle || product.name,
       description: product.seoDescription || product.summary,

@@ -11,6 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: custom.title || 'News',
     description: custom.description || 'Engineering announcements, product bulletins, and manufacturing news from KunShan LinkedLED Optoelectronics.',
+    alternates: { canonical: '/news' },
     ...(custom.robots ? { robots: custom.robots } : {}),
   }
 }

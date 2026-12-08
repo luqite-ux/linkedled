@@ -13,6 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
     description:
       custom.description ||
       'Send architectural CAD files, OEM specifications, or sample requests directly to KunShan LinkedLED Optoelectronics Co.,Ltd in Kunshan, China.',
+    alternates: { canonical: '/contact' },
     ...(custom.robots ? { robots: custom.robots } : {}),
   }
 }

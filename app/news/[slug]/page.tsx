@@ -19,7 +19,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!article) return { title: 'News Article Not Found' }
   return {
     title: article.seoTitle || article.title,
-    description: article.seoDescription || article.excerpt,
+    description: (article.seoDescription || article.excerpt || '').slice(0, 155),
+    alternates: { canonical: `/news/${article.slug}` },
     robots: preview
       ? { index: false, follow: false }
       : { index: true, follow: true, 'max-image-preview': 'large' },

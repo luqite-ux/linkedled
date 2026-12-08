@@ -10,11 +10,13 @@ export const revalidate = 600
 
 export async function generateMetadata(): Promise<Metadata> {
   const custom = await siteContentMetadata('/about', 'en')
+  const rawDesc =
+    custom.description ||
+    'Founded in 2015 in Kunshan, LinkedLED runs a 2,000 m² facility with automated silicone extrusion, EVERFINE photometry, ISO 9001, and IATF 16949.'
+  const description = rawDesc.length > 155 ? rawDesc.slice(0, 152).replace(/\s+\S*$/, '') + '...' : rawDesc
   return {
     title: custom.title || 'Kunshan Factory, Optical Lab & Certifications',
-    description:
-      custom.description ||
-      'Founded in 2015 in Kunshan, LinkedLED runs a 2,000 m² facility with automated silicone extrusion, EVERFINE photometry, ISO 9001, and IATF 16949.',
+    description,
     alternates: { canonical: '/about' },
     ...(custom.robots ? { robots: custom.robots } : {}),
   }

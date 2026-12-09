@@ -119,7 +119,7 @@ export function HeroCarousel({
                   !active && 'hidden',
                   active && 'bg-slate-900 px-4 pb-6 pt-5 md:px-8',
                   active && 'lg:absolute lg:inset-y-0 lg:flex lg:items-center lg:bg-transparent lg:p-0',
-                  s.safeZone === 'left' ? 'lg:left-[5%] lg:w-[44%]' : 'lg:left-[55%] lg:right-[5%]',
+                  s.safeZone === 'left' ? 'lg:left-[9%] lg:w-[42%]' : 'lg:left-[57%] lg:right-[4%]',
                 )}
               >
                 <div className="max-w-xl">

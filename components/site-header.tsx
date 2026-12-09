@@ -24,7 +24,7 @@ export function SiteHeader({
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-[#070a0f]/88 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-slate-200/90 bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 md:px-8">
         <Link href="/" className="flex shrink-0 items-center gap-2.5 whitespace-nowrap" aria-label={`${brandName} home`}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -35,7 +35,7 @@ export function SiteHeader({
             height={383}
             className="h-10 w-auto object-contain"
           />
-          <span className="text-lg font-semibold tracking-tight text-foreground">{brandName}</span>
+          <span className="text-lg font-semibold tracking-tight text-slate-900">{brandName}</span>
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex">
@@ -48,7 +48,7 @@ export function SiteHeader({
                 style={navTypographyStyle}
                 className={cn(
                   'hq-typography whitespace-nowrap text-sm font-medium transition-colors',
-                  active ? 'text-primary' : 'text-muted-foreground hover:text-foreground',
+                  active ? 'text-emerald-700 font-semibold' : 'text-slate-600 hover:text-slate-950',
                 )}
               >
                 {item.label}
@@ -57,7 +57,7 @@ export function SiteHeader({
           })}
           <Link
             href="/#quote"
-            className="whitespace-nowrap rounded-md bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 shadow-[0_0_20px_rgba(16,185,129,0.28)] transition-all hover:bg-emerald-400"
+            className="whitespace-nowrap rounded-md bg-emerald-600 px-4 py-2 text-sm font-semibold text-white shadow-sm transition-all hover:bg-emerald-700"
           >
             Request a Quote
           </Link>
@@ -65,7 +65,7 @@ export function SiteHeader({
 
         <button
           type="button"
-          className="inline-flex size-10 items-center justify-center rounded-md border border-white/15 bg-[#0d131f] text-foreground lg:hidden"
+          className="inline-flex size-10 items-center justify-center rounded-md border border-slate-200 bg-white text-slate-800 lg:hidden"
           aria-expanded={open}
           aria-controls="mobile-nav"
           aria-label={open ? 'Close navigation menu' : 'Open navigation menu'}
@@ -76,19 +76,19 @@ export function SiteHeader({
       </div>
 
       {open ? (
-        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-white/10 bg-[#0a0f18] px-4 pb-5 lg:hidden">
+        <nav id="mobile-nav" aria-label="Mobile" className="border-t border-slate-200 bg-white px-4 pb-5 lg:hidden">
           <ul className="flex flex-col">
             {navItems.map((item) => {
               const active = item.href === '/' ? pathname === '/' : pathname === item.href || pathname.startsWith(`${item.href}/`)
               return (
-                <li key={item.href} className="border-b border-white/10">
+                <li key={item.href} className="border-b border-slate-100">
                   <Link
                     href={item.href}
                     style={navTypographyStyle}
                     onClick={() => setOpen(false)}
                     className={cn(
                       'hq-typography block py-3 text-sm font-medium',
-                      active ? 'text-primary' : 'text-foreground',
+                      active ? 'text-emerald-700 font-semibold' : 'text-slate-800',
                     )}
                   >
                     {item.label}
@@ -100,7 +100,7 @@ export function SiteHeader({
           <Link
             href="/#quote"
             onClick={() => setOpen(false)}
-            className="mt-4 block rounded-md bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground"
+            className="mt-4 block rounded-md bg-emerald-600 px-4 py-3 text-center text-sm font-semibold text-white"
           >
             Request a Quote
           </Link>

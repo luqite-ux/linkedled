@@ -66,11 +66,11 @@ export function InquiryCaptchaField({
 
   return (
     <div className={className}>
-      <label htmlFor={inputId} className="mb-1.5 block text-xs font-medium uppercase tracking-[0.12em] text-muted-foreground">
+      <label htmlFor={inputId} className="mb-1.5 block text-xs font-medium uppercase tracking-[0.12em] text-slate-600">
         Verification Code
       </label>
       <div className="flex flex-wrap items-center gap-3">
-        <div className="flex h-12 w-40 items-center justify-center overflow-hidden rounded-md border border-white/15 bg-white">
+        <div className="flex h-12 w-40 items-center justify-center overflow-hidden rounded-md border border-slate-300 bg-white">
           {challenge ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img
@@ -81,7 +81,7 @@ export function InquiryCaptchaField({
               className="h-full w-full object-contain"
             />
           ) : (
-            <span className="px-2 text-center text-xs text-muted-foreground">{loading ? 'Loading...' : 'Unavailable'}</span>
+            <span className="px-2 text-center text-xs text-slate-500">{loading ? 'Loading...' : 'Unavailable'}</span>
           )}
         </div>
         <input type="hidden" name={scopeName} value={scope} />
@@ -100,13 +100,13 @@ export function InquiryCaptchaField({
           spellCheck={false}
           inputMode="text"
           aria-describedby={error ? `${inputId}-error` : undefined}
-          className="h-12 w-32 rounded-md border border-white/15 bg-[#070c14] px-3 font-mono text-base uppercase tracking-[0.25em] text-foreground outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:bg-[#0b111c]"
+          className="h-12 w-32 rounded-md border border-slate-300 bg-white px-3 font-mono text-base uppercase tracking-[0.25em] text-slate-900 outline-none placeholder:text-slate-400 focus:border-emerald-600 focus:ring-2 focus:ring-emerald-600/20 disabled:cursor-not-allowed disabled:bg-slate-100"
           placeholder="4 chars"
         />
         <button
           type="button"
           onClick={() => void refresh()}
-          className="h-12 rounded-md border border-white/15 bg-[#070c14] px-3.5 text-sm font-medium text-foreground transition-colors hover:border-primary hover:text-primary"
+          className="h-12 rounded-md border border-slate-300 bg-slate-50 px-3.5 text-sm font-medium text-slate-800 transition-colors hover:border-emerald-600 hover:bg-emerald-50 hover:text-emerald-700"
         >
           Refresh
         </button>

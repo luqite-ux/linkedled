@@ -49,7 +49,7 @@ export function HeroCarousel({
     <section
       aria-roledescription="carousel"
       aria-label="Featured capabilities"
-      className="relative border-b border-white/10 bg-[#070a0f]"
+      className="relative border-b border-slate-200 bg-slate-900"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onFocusCapture={() => setHovered(true)}
@@ -78,8 +78,8 @@ export function HeroCarousel({
                 active ? 'z-10 opacity-100' : 'pointer-events-none z-0 opacity-0',
               )}
             >
-              {/* Full-bleed 2.4:1 artwork with zero distortion + optical dark edge blending */}
-              <div className="relative aspect-[2.4/1] w-full overflow-hidden bg-[#070a0f]">
+              {/* Full-bleed 2.4:1 artwork with bright clarity + subtle localized text scrim */}
+              <div className="relative aspect-[2.4/1] w-full overflow-hidden bg-slate-900">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={s.src}
@@ -88,24 +88,24 @@ export function HeroCarousel({
                   height={1600}
                   loading={i === 0 ? 'eager' : 'lazy'}
                   fetchPriority={i === 0 ? 'high' : undefined}
-                  className="h-full w-full object-cover"
+                  className="block h-full w-full object-cover brightness-[1.14] contrast-[1.03] saturate-[1.06]"
                 />
                 {/* Photo-aligned architectural DMX512 LED light-packet & neon trace overlay */}
                 {active && !reduced ? <HeroOpticalOverlay slideIndex={i} /> : null}
                 {onDark ? (
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 hidden bg-gradient-to-r from-[#050910]/90 via-[#061816]/52 to-transparent lg:block"
+                    className="pointer-events-none absolute inset-y-0 left-0 hidden w-[56%] bg-gradient-to-r from-slate-950/65 via-slate-950/32 to-transparent lg:block"
                   />
                 ) : (
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-0 hidden bg-gradient-to-l from-[#070a0f] via-[#070a0f]/92 to-transparent lg:block"
+                    className="pointer-events-none absolute inset-y-0 right-0 hidden w-[54%] bg-gradient-to-l from-slate-950/68 via-slate-950/34 to-transparent lg:block"
                   />
                 )}
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#070a0f] to-transparent"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-slate-950/25 to-transparent"
                 />
                 {/* Subtle 1px bottom hairline LED trace */}
                 <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px overflow-hidden">
@@ -113,23 +113,23 @@ export function HeroCarousel({
                 </div>
               </div>
 
-              {/* Desktop safe-zone overlay / Mobile clean below-image dark card */}
+              {/* Desktop safe-zone overlay / Mobile clean below-image card */}
               <div
                 className={cn(
                   !active && 'hidden',
-                  active && 'bg-[#070a0f] px-4 pb-6 pt-5 md:px-8',
+                  active && 'bg-slate-900 px-4 pb-6 pt-5 md:px-8',
                   active && 'lg:absolute lg:inset-y-0 lg:flex lg:items-center lg:bg-transparent lg:p-0',
                   s.safeZone === 'left' ? 'lg:left-[5%] lg:w-[44%]' : 'lg:left-[55%] lg:right-[5%]',
                 )}
               >
                 <div className="max-w-xl">
-                  <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-emerald-400">
+                  <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-300 drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)]">
                     {eyebrow}
                   </p>
                   <Heading
                     style={i === 0 ? headlineStyle : undefined}
                     className={cn(
-                      'hq-typography mt-2 text-balance font-semibold leading-[1.12] tracking-tight text-white',
+                      'hq-typography mt-2 text-balance font-semibold leading-[1.12] tracking-tight text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.55)]',
                       'text-2xl md:text-3xl lg:text-[44px]',
                     )}
                   >
@@ -138,7 +138,7 @@ export function HeroCarousel({
                   <p
                     style={i === 0 ? supportingStyle : undefined}
                     className={cn(
-                      'hq-typography mt-3 text-pretty leading-relaxed text-slate-300',
+                      'hq-typography mt-3 text-pretty leading-relaxed text-slate-100 drop-shadow-[0_1px_8px_rgba(0,0,0,0.6)]',
                       'text-sm md:text-base lg:text-[18px]',
                     )}
                   >
@@ -148,7 +148,7 @@ export function HeroCarousel({
                     <Link
                       href={s.ctaHref}
                       tabIndex={active ? 0 : -1}
-                      className="inline-flex items-center gap-2 whitespace-nowrap rounded-md bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 shadow-[0_0_24px_rgba(16,185,129,0.34)] transition-all hover:bg-emerald-400"
+                      className="inline-flex items-center gap-2 whitespace-nowrap rounded-md bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 shadow-lg transition-all hover:bg-emerald-400"
                     >
                       {ctaLabel}
                       <ArrowRight className="size-4" aria-hidden="true" />
@@ -162,9 +162,9 @@ export function HeroCarousel({
       </div>
 
       {/* Physical barriered slide controls */}
-      <div className="border-t border-white/10 bg-[#070a0f] px-4 py-2.5 lg:pointer-events-none lg:absolute lg:inset-x-0 lg:bottom-4 lg:z-20 lg:border-0 lg:bg-transparent lg:p-0">
+      <div className="border-t border-white/10 bg-slate-900 px-4 py-2.5 lg:pointer-events-none lg:absolute lg:inset-x-0 lg:bottom-4 lg:z-20 lg:border-0 lg:bg-transparent lg:p-0">
         <div className="mx-auto flex max-w-7xl items-center justify-between lg:justify-center">
-          <div className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#0d131f]/88 px-2.5 py-1 backdrop-blur-md">
+          <div className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-white/20 bg-slate-900/75 px-2.5 py-1 backdrop-blur-md">
             <button
               type="button"
               onClick={() => go(index - 1)}

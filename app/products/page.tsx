@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const custom = await siteContentMetadata('/products', 'en')
   const rawDesc =
     custom.description ||
-    'Browse 89 verified SKUs across LED silicone neon flex, transparent strips, COB strips, rigid linear bars, outdoor luminaires, and smart glass.'
+    'Browse 92 verified SKUs across LED silicone neon flex, transparent strips, COB strips, rigid linear bars, outdoor luminaires, and smart glass.'
   const description = rawDesc.length > 155 ? rawDesc.slice(0, 152).replace(/\s+\S*$/, '') + '...' : rawDesc
   return {
     title: custom.title || 'Linear LED, Luminaires & Optoelectronic Glass',
@@ -35,14 +35,14 @@ export default async function ProductsPage({
     typeof params.category === 'string' && categories.some((c) => c.slug === params.category) ? params.category : 'all'
 
   return (
-    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-[#0d131f] py-12 md:py-16">
+    <div data-hq-content-version={snapshot?.version ?? undefined} className="bg-slate-50 py-12 md:py-16">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <div className="mb-10 max-w-3xl">
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Kunshan Engineering Catalog</p>
-          <h1 className="mt-2 text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+          <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700">Kunshan Engineering Catalog</p>
+          <h1 className="mt-2 text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
             Architectural Linear LED, Outdoor Luminaires &amp; Optoelectronic Glass
           </h1>
-          <p className="mt-3 text-base leading-relaxed text-muted-foreground">
+          <p className="mt-3 text-base leading-relaxed text-slate-600">
             Filter all {products.length} verified SKUs across {categories.length} manufacturing series. Click any model for full cross-section dimensions, electrical specifications, and direct factory RFQ.
           </p>
         </div>

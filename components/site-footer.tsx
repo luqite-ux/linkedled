@@ -40,7 +40,7 @@ export function SiteFooter({
         ]
 
   return (
-    <footer className="border-t border-white/10 bg-[#05080e]/95">
+    <footer className="border-t border-slate-200 bg-slate-900 text-slate-300">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 md:grid-cols-12 md:px-8">
         <div className="md:col-span-5">
           <Link href="/" className="inline-flex items-center gap-3" aria-label={`${brandName} home`}>
@@ -54,24 +54,24 @@ export function SiteFooter({
               className="h-14 w-auto object-contain"
             />
             <div>
-              <span className="block text-xl font-semibold tracking-tight text-foreground">{brandName}</span>
-              <span className="block font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">Kunshan · Est. 2015</span>
+              <span className="block text-xl font-semibold tracking-tight text-white">{brandName}</span>
+              <span className="block font-mono text-[11px] uppercase tracking-[0.14em] text-slate-400">Kunshan · Est. 2015</span>
             </div>
           </Link>
-          <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
+          <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-300">
             {legalName} — OEM and ODM manufacturer of dual-color extruded LED silicone neon, outdoor architectural luminaires, and laminated optoelectronic glass.
           </p>
-          <address className="mt-5 space-y-1.5 text-sm not-italic leading-relaxed text-muted-foreground">
-            <div className="text-foreground">{address}</div>
+          <address className="mt-5 space-y-1.5 text-sm not-italic leading-relaxed text-slate-300">
+            <div className="text-white">{address}</div>
             <div>
               Phone:{' '}
-              <a href={`tel:${phone.replace(/\s+/g, '')}`} className="font-medium text-foreground hover:text-primary">
+              <a href={`tel:${phone.replace(/\s+/g, '')}`} className="font-medium text-white hover:text-emerald-400">
                 {phone}
               </a>
             </div>
             <div>
               Email:{' '}
-              <a href={`mailto:${email}`} className="font-medium text-foreground hover:text-primary">
+              <a href={`mailto:${email}`} className="font-medium text-white hover:text-emerald-400">
                 {email}
               </a>
             </div>
@@ -79,17 +79,17 @@ export function SiteFooter({
         </div>
 
         <div className="md:col-span-3">
-          <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Navigation</h2>
+          <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-emerald-400">Navigation</h2>
           <ul className="mt-4 flex flex-col gap-2.5 text-sm">
             {NAV_ITEMS.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="text-muted-foreground transition-colors hover:text-foreground">
+                <Link href={item.href} className="text-slate-300 transition-colors hover:text-white">
                   {item.label}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/#quote" className="text-muted-foreground transition-colors hover:text-foreground">
+              <Link href="/#quote" className="text-slate-300 transition-colors hover:text-white">
                 3D Configurator & RFQ
               </Link>
             </li>
@@ -97,13 +97,13 @@ export function SiteFooter({
         </div>
 
         <div className="md:col-span-4">
-          <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-primary">Product Series</h2>
+          <h2 className="font-mono text-xs uppercase tracking-[0.18em] text-emerald-400">Product Series</h2>
           <ul className="mt-4 flex flex-col gap-2.5 text-sm">
             {catList.slice(0, 7).map((cat) => (
               <li key={cat.slug}>
                 <Link
                   href={`/products?category=${encodeURIComponent(cat.slug)}`}
-                  className="text-muted-foreground transition-colors hover:text-foreground"
+                  className="text-slate-300 transition-colors hover:text-white"
                 >
                   {cat.name}
                 </Link>
@@ -113,8 +113,8 @@ export function SiteFooter({
         </div>
       </div>
 
-      <div className="border-t border-white/10 bg-[#04060a]">
-        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-2 px-4 py-5 text-xs text-muted-foreground sm:flex-row sm:items-center md:px-8">
+      <div className="border-t border-white/10 bg-slate-950">
+        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-2 px-4 py-5 text-xs text-slate-400 sm:flex-row sm:items-center md:px-8">
           <p>{formatCopyrightLine(legalName, year)}</p>
           <p className="font-mono">ISO 9001:2015 · IATF 16949 · IPMS GB/T 29490 · CE · RoHS · cUL/UL</p>
         </div>

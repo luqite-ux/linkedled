@@ -46,26 +46,26 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
   }
 
   return (
-    <article className="bg-[#0d131f] py-14 md:py-20">
+    <article className="bg-white py-14 md:py-20">
       <div className="mx-auto max-w-3xl px-4 md:px-8">
-        <Link href="/news" className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">
+        <Link href="/news" className="inline-flex items-center gap-1.5 text-sm font-medium text-emerald-700 hover:underline">
           <ArrowLeft className="size-4" />
           Back to News
         </Link>
-        <h1 className="mt-4 text-3xl font-semibold tracking-tight text-foreground md:text-4xl">{article.title}</h1>
+        <h1 className="mt-4 text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">{article.title}</h1>
         {article.publishedAt ? (
-          <p className="mt-2 font-mono text-xs text-muted-foreground">
+          <p className="mt-2 font-mono text-xs text-slate-500">
             Published {new Date(article.publishedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
           </p>
         ) : null}
         {article.featuredImage ? (
-          <div className="mt-8 aspect-[16/10] w-full overflow-hidden rounded-lg border border-white/10 bg-[#0d131f]/90">
+          <div className="mt-8 aspect-[16/10] w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-100">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={article.featuredImage} alt={article.title} className="h-full w-full object-cover" />
+            <img src={article.featuredImage} alt={article.title} className="block h-full w-full object-cover" />
           </div>
         ) : null}
         <div
-          className="prose prose-neutral mt-8 max-w-none text-base leading-relaxed text-foreground"
+          className="prose prose-slate mt-8 max-w-none text-base leading-relaxed text-slate-800"
           dangerouslySetInnerHTML={{ __html: article.content }}
         />
       </div>

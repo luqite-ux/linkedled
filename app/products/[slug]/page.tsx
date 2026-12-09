@@ -75,25 +75,25 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   })
 
   return (
-    <div className="bg-[#0d131f] py-10 md:py-16">
+    <div className="bg-slate-50 py-10 md:py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(productSchema) }} />
 
       <div className="mx-auto max-w-7xl px-4 md:px-8">
-        <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
-          <Link href="/" className="hover:text-foreground">
+        <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs text-slate-500">
+          <Link href="/" className="hover:text-slate-900">
             Home
           </Link>
           <span>/</span>
-          <Link href="/products" className="hover:text-foreground">
+          <Link href="/products" className="hover:text-slate-900">
             Products
           </Link>
           <span>/</span>
-          <Link href={`/products?category=${encodeURIComponent(product.categorySlug)}`} className="hover:text-foreground">
+          <Link href={`/products?category=${encodeURIComponent(product.categorySlug)}`} className="hover:text-slate-900">
             {product.categoryName}
           </Link>
           <span>/</span>
-          <span className="font-mono font-semibold text-foreground">{product.sku}</span>
+          <span className="font-mono font-semibold text-slate-900">{product.sku}</span>
         </nav>
 
         <ProductDetailClient

@@ -96,8 +96,8 @@ export default async function RootLayout({
   })
 
   return (
-    <html lang="en" className={`${manrope.variable} ${plexMono.variable} dark bg-[#070a0f]`}>
-      <body className="min-h-screen bg-[#070a0f] font-sans text-foreground antialiased selection:bg-emerald-500/30 selection:text-emerald-100">
+    <html lang="en" className={`${manrope.variable} ${plexMono.variable} bg-[#f8fafc]`}>
+      <body className="min-h-screen bg-[#f8fafc] font-sans text-foreground antialiased selection:bg-emerald-500/20 selection:text-emerald-950">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(orgSchema) }} />
         <OpticalStarfieldBg />
         <div className="relative z-10 flex min-h-screen flex-col">

@@ -90,9 +90,9 @@ export function OpticalStarfieldBg() {
     }
 
     const palette = {
-      emerald: [52, 211, 153],
-      warm: [253, 212, 138],
-      ice: [186, 230, 253],
+      emerald: [16, 185, 129],
+      warm: [148, 163, 184],
+      ice: [14, 165, 233],
     } as const
 
     const renderFrame = (timeMs: number) => {
@@ -154,7 +154,7 @@ export function OpticalStarfieldBg() {
     <canvas
       ref={canvasRef}
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-0 opacity-90"
+      className="pointer-events-none fixed inset-0 z-0 opacity-20"
     />
   )
 }

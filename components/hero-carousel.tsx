@@ -100,7 +100,7 @@ export function HeroCarousel({
                 ) : (
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-y-0 right-0 hidden w-[54%] bg-gradient-to-l from-slate-950/68 via-slate-950/34 to-transparent lg:block"
+                    className="pointer-events-none absolute inset-y-0 right-0 hidden w-[54%] bg-gradient-to-l from-slate-950/78 via-slate-950/50 to-transparent lg:block"
                   />
                 )}
                 <div
@@ -123,7 +123,7 @@ export function HeroCarousel({
                 )}
               >
                 <div className="max-w-xl">
-                  <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-300 drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)]">
+                  <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-200 drop-shadow-[0_1px_6px_rgba(0,0,0,0.8)]">
                     {eyebrow}
                   </p>
                   <Heading

@@ -53,7 +53,7 @@ export function ProductDetailClient({
           <div
             className={cn(
               'relative aspect-square w-full overflow-hidden rounded-xl border border-slate-200 shadow-sm',
-              images[activeImg].includes('/pdf-products/') && !images[activeImg].includes('-v2.') ? 'bg-white p-6' : 'bg-[#f6f8fb] p-0',
+              images[activeImg].includes('/pdf-products/') && !/-v\d+\./.test(images[activeImg]) ? 'bg-white p-6' : 'bg-[#f6f8fb] p-0',
             )}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -64,7 +64,7 @@ export function ProductDetailClient({
               fetchPriority="high"
               className={cn(
                 'block h-full w-full cursor-zoom-in',
-                images[activeImg].includes('/pdf-products/') && !images[activeImg].includes('-v2.') ? 'object-contain' : 'object-cover',
+                images[activeImg].includes('/pdf-products/') && !/-v\d+\./.test(images[activeImg]) ? 'object-contain' : 'object-cover',
               )}
               onClick={() => openLightbox(activeImg)}
             />
@@ -249,7 +249,7 @@ export function ProductDetailClient({
                     alt={product.name}
                     className={cn(
                       'block h-full w-full',
-                      product.image.includes('/pdf-products/') && !product.image.includes('-v2.') ? 'object-contain p-1.5 bg-white' : 'object-cover',
+                      product.image.includes('/pdf-products/') && !/-v\d+\./.test(product.image) ? 'object-contain p-1.5 bg-white' : 'object-cover',
                     )}
                   />
                 </div>

@@ -125,7 +125,7 @@ export function ProductCatalogClient({ categories, products, initialCategory = '
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {filtered.map((product) => {
             const specEntries = Object.entries(product.specs).slice(0, 3)
-            const isContainPdf = product.image.includes('/pdf-products/') && !product.image.includes('-v2.')
+            const isContainPdf = product.image.includes('/pdf-products/') && !/-v\d+\./.test(product.image)
             return (
               <li key={product.slug} className="h-full">
                 <article className="flex h-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition-all hover:-translate-y-1 hover:border-emerald-500/50 hover:shadow-md">

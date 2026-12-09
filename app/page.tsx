@@ -109,21 +109,17 @@ export default async function HomePage() {
       {/* 3. Pure Procedural Three.js 3D Optical Chamber (Signature Dark Tech Band) */}
       <RevealSection id="three-lab" className="border-b border-slate-800 bg-slate-950 py-16 text-white md:py-24">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="mb-8 grid gap-6 md:grid-cols-12 md:items-end">
-            <div className="md:col-span-3">
-              <p className="font-mono text-xs uppercase tracking-[0.18em] text-emerald-400">Optical Lab 3D</p>
-            </div>
-            <div className="md:col-span-9">
-              <h2
-                style={labTitleStyle}
-                className="hq-typography text-balance text-3xl font-semibold tracking-tight text-white md:text-4xl"
-              >
-                {labTitle}
-              </h2>
-              <p className="mt-3 max-w-2xl text-pretty text-base leading-relaxed text-slate-300">
-                Inspect luminous silicone co-extrusion arcs, anodized 6063 aluminum bars, and P4–P60 starlight optoelectronic glass interactively in our dark optical chamber.
-              </p>
-            </div>
+          <div className="mb-8 max-w-3xl">
+            <p className="font-mono text-xs uppercase tracking-[0.18em] text-emerald-400">Optical Lab 3D</p>
+            <h2
+              style={labTitleStyle}
+              className="hq-typography mt-2.5 text-balance text-3xl font-semibold tracking-tight text-white md:text-4xl"
+            >
+              {labTitle}
+            </h2>
+            <p className="mt-3 max-w-2xl text-pretty text-base leading-relaxed text-slate-300">
+              Inspect luminous silicone co-extrusion arcs, anodized 6063 aluminum bars, and P4–P60 starlight optoelectronic glass interactively in our dark optical chamber.
+            </p>
           </div>
           <OptoThreeLab />
         </div>
@@ -132,31 +128,29 @@ export default async function HomePage() {
       {/* 4. 9 Product Categories Overview Grid */}
       <RevealSection className="border-b border-slate-200 bg-slate-50 py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="grid gap-6 md:grid-cols-12 md:items-end">
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700 md:col-span-3">Product Architecture</p>
-            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end md:col-span-9">
-              <div>
-                <h2 className="text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
-                  Nine Core Illumination &amp; Optoelectronic Glass Series
-                </h2>
-                <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
-                  Structured from flexible 4.5 mm contour neon and bare SMD rolls up to IP67 outdoor facade luminaires and P4–P60 laminated display glass.
-                </p>
-              </div>
-              <Link
-                href="/products"
-                className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-600"
-              >
-                All {products.length} Specifications
-                <ArrowRight className="size-4" aria-hidden="true" />
-              </Link>
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div className="max-w-3xl">
+              <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700">Product Architecture</p>
+              <h2 className="mt-2.5 text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
+                Nine Core Illumination &amp; Optoelectronic Glass Series
+              </h2>
+              <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
+                Structured from flexible 4.5 mm contour neon and bare SMD rolls up to IP67 outdoor facade luminaires and P4–P60 laminated display glass.
+              </p>
             </div>
+            <Link
+              href="/products"
+              className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-600"
+            >
+              All {products.length} Specifications
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
           </div>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {categories.map((cat) => {
               const catCount = products.filter((p) => p.categorySlug === cat.slug).length
-              const isContainPdf = (cat.image || '').includes('/pdf-products/') && !(cat.image || '').includes('-v2.')
+              const isContainPdf = (cat.image || '').includes('/pdf-products/') && !/-v\d+\./.test(cat.image || '')
               return (
                 <Link
                   key={cat.slug}
@@ -198,16 +192,14 @@ export default async function HomePage() {
       {/* 5. Featured Products Interactive Series Preview */}
       <RevealSection className="border-b border-slate-200 bg-white py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="grid gap-6 md:grid-cols-12">
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700 md:col-span-3">Specification Library</p>
-            <div className="md:col-span-9">
-              <h2 className="text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
-                Representative Series with Verified Engineering Data
-              </h2>
-              <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
-                Every luminaire, silicone strip, and laminated glass SKU retains its authentic cross-section geometry, electrical wattage, IP rating, and color spectrum.
-              </p>
-            </div>
+          <div className="max-w-3xl">
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700">Specification Library</p>
+            <h2 className="mt-2.5 text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
+              Representative Series with Verified Engineering Data
+            </h2>
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
+              Every luminaire, silicone strip, and laminated glass SKU retains its authentic cross-section geometry, electrical wattage, IP rating, and color spectrum.
+            </p>
           </div>
           <HomeProductPreview categories={categories} products={products} />
         </div>
@@ -216,16 +208,14 @@ export default async function HomePage() {
       {/* 6. Target Industry Scenarios & Verified OEM Partners */}
       <RevealSection className="border-b border-slate-200 bg-slate-50 py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="grid gap-6 md:grid-cols-12">
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700 md:col-span-3">Industries &amp; OEM Clients</p>
-            <div className="md:col-span-9">
-              <h2 className="text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
-                Proven Across Elevator Cabins, Appliances, Automotive &amp; Facades
-              </h2>
-              <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
-                Engineered to meet stringent OEM tolerances for leading domestic manufacturers and European architectural lighting partners.
-              </p>
-            </div>
+          <div className="max-w-3xl">
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700">Industries &amp; OEM Clients</p>
+            <h2 className="mt-2.5 text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
+              Proven Across Elevator Cabins, Appliances, Automotive &amp; Facades
+            </h2>
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
+              Engineered to meet stringent OEM tolerances for leading domestic manufacturers and European architectural lighting partners.
+            </p>
           </div>
 
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -266,22 +256,20 @@ export default async function HomePage() {
       {/* 7. Architectural Project Cases Module */}
       <RevealSection className="border-b border-slate-200 bg-white py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="grid gap-6 md:grid-cols-12 md:items-end">
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700 md:col-span-3">Project Cases</p>
-            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end md:col-span-9">
-              <div>
-                <h2 className="text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
-                  Built Installations in Optoelectronic Glass &amp; Facade Lighting
-                </h2>
-                <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
-                  Curated architectural glazing pavilions, commercial curtain walls, waterfront balustrades, and flagship interiors using LinkedLED hardware.
-                </p>
-              </div>
-              <Link href="/cases" className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-600">
-                View All Project Cases
-                <ArrowRight className="size-4" aria-hidden="true" />
-              </Link>
+          <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div className="max-w-3xl">
+              <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700">Project Cases</p>
+              <h2 className="mt-2.5 text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
+                Built Installations in Optoelectronic Glass &amp; Facade Lighting
+              </h2>
+              <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
+                Curated architectural glazing pavilions, commercial curtain walls, waterfront balustrades, and flagship interiors using LinkedLED hardware.
+              </p>
             </div>
+            <Link href="/cases" className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-600">
+              View All Project Cases
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </Link>
           </div>
 
           <div className="mt-10 grid gap-6 md:grid-cols-3">
@@ -314,16 +302,14 @@ export default async function HomePage() {
       {/* 8. Individual Certifications (All 7 Individually Displayed) & EVERFINE Optical Lab */}
       <RevealSection className="border-b border-slate-200 bg-slate-50 py-16 md:py-24">
         <div className="mx-auto max-w-7xl px-4 md:px-8">
-          <div className="grid gap-6 md:grid-cols-12">
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700 md:col-span-3">Quality &amp; Compliance</p>
-            <div className="md:col-span-9">
-              <h2 className="text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
-                Individual System Certifications, Product Listings &amp; EVERFINE QC
-              </h2>
-              <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
-                Every management standard, national qualification, and product compliance mark is presented individually alongside our Kunshan integrating-sphere photometry laboratory.
-              </p>
-            </div>
+          <div className="max-w-3xl">
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700">Quality &amp; Compliance</p>
+            <h2 className="mt-2.5 text-3xl font-semibold tracking-tight text-slate-900 md:text-4xl">
+              Individual System Certifications, Product Listings &amp; EVERFINE QC
+            </h2>
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
+              Every management standard, national qualification, and product compliance mark is presented individually alongside our Kunshan integrating-sphere photometry laboratory.
+            </p>
           </div>
 
           <div className="mt-10 grid gap-8 lg:grid-cols-12">

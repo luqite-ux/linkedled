@@ -97,16 +97,13 @@ export function HeroCarousel({
                     aria-hidden="true"
                     className="pointer-events-none absolute inset-y-0 left-0 hidden w-[56%] bg-gradient-to-r from-slate-950/65 via-slate-950/32 to-transparent lg:block"
                   />
-                ) : (
+                ) : null}
+                {onDark ? (
                   <div
                     aria-hidden="true"
-                    className="pointer-events-none absolute inset-y-0 right-0 hidden w-[54%] bg-gradient-to-l from-slate-950/78 via-slate-950/50 to-transparent lg:block"
+                    className="pointer-events-none absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-slate-950/25 to-transparent"
                   />
-                )}
-                <div
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-0 bottom-0 h-10 bg-gradient-to-t from-slate-950/25 to-transparent"
-                />
+                ) : null}
                 {/* Subtle 1px bottom hairline LED trace */}
                 <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px overflow-hidden">
                   <div className="hero-edge-beam h-full w-[36%] bg-[linear-gradient(90deg,transparent_0%,rgba(16,185,129,0.4)_30%,rgba(167,243,208,0.95)_52%,rgba(56,189,248,0.65)_75%,transparent_100%)]" />
@@ -117,19 +114,30 @@ export function HeroCarousel({
               <div
                 className={cn(
                   !active && 'hidden',
-                  active && 'bg-slate-900 px-4 pb-6 pt-5 md:px-8',
+                  active && (onDark ? 'bg-slate-900' : 'bg-white'),
+                  active && 'px-4 pb-6 pt-5 md:px-8',
                   active && 'lg:absolute lg:inset-y-0 lg:flex lg:items-center lg:bg-transparent lg:p-0',
                   s.safeZone === 'left' ? 'lg:left-[9%] lg:w-[42%]' : 'lg:left-[57%] lg:right-[4%]',
                 )}
               >
                 <div className="max-w-xl">
-                  <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-200 drop-shadow-[0_1px_6px_rgba(0,0,0,0.8)]">
+                  <p
+                    className={cn(
+                      'font-mono text-[11px] font-semibold uppercase tracking-[0.18em]',
+                      onDark
+                        ? 'text-emerald-200 drop-shadow-[0_1px_6px_rgba(0,0,0,0.8)]'
+                        : 'text-emerald-700',
+                    )}
+                  >
                     {eyebrow}
                   </p>
                   <Heading
                     style={i === 0 ? headlineStyle : undefined}
                     className={cn(
-                      'hq-typography mt-2 text-balance font-semibold leading-[1.12] tracking-tight text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.55)]',
+                      'hq-typography mt-2 text-balance font-semibold leading-[1.12] tracking-tight',
+                      onDark
+                        ? 'text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.55)]'
+                        : 'text-slate-900',
                       'text-2xl md:text-3xl lg:text-[44px]',
                     )}
                   >
@@ -138,7 +146,10 @@ export function HeroCarousel({
                   <p
                     style={i === 0 ? supportingStyle : undefined}
                     className={cn(
-                      'hq-typography mt-3 text-pretty leading-relaxed text-slate-100 drop-shadow-[0_1px_8px_rgba(0,0,0,0.6)]',
+                      'hq-typography mt-3 text-pretty leading-relaxed',
+                      onDark
+                        ? 'text-slate-100 drop-shadow-[0_1px_8px_rgba(0,0,0,0.6)]'
+                        : 'text-slate-700',
                       'text-sm md:text-base lg:text-[18px]',
                     )}
                   >

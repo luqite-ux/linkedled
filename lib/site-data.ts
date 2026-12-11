@@ -211,7 +211,7 @@ export const CASES: CaseProject[] = [
     category: 'Smart Optoelectronic Glass',
     pitchSpec: 'P10 · 10 mm Pixel Pitch',
     transmittance: '93% Transparency',
-    image: R2.glassP10,
+    image: R2.glassP08,
     summary: 'High-density P10 pixel glass delivering crisp commercial graphics at medium viewing distances while maintaining 93% daylight openness.',
     engineeringNotes: [
       'SMD2121 / SMD1515 RGB encapsulated pixels',

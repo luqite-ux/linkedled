@@ -28,6 +28,8 @@ export const R2 = {
   glassBund: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-static-bund-balustrade.jpg',
   glassSculptural: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-static-sculptural-wall.jpg',
   glassEtched: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-static-etched-panels.jpg',
+  certUlMain: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/certifications/ul-e490306-certificate-main.jpg',
+  certUlAddendum: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/certifications/ul-e490306-certificate-addendum.jpg',
 } as const
 
 export const COMPANY = {
@@ -261,12 +263,19 @@ export const CASES: CaseProject[] = [
   },
 ]
 
+export interface CertificationDocument {
+  label: string
+  image: string
+  alt: string
+}
+
 export interface CertificationCard {
   code: string
   category: 'Management System' | 'Enterprise Qualification' | 'Product Compliance'
   name: string
   scope: string
   referenceBasis: string
+  documents?: CertificationDocument[]
 }
 
 export const CERTIFICATIONS: CertificationCard[] = [
@@ -313,11 +322,23 @@ export const CERTIFICATIONS: CertificationCard[] = [
     referenceBasis: 'Listed Material Compliance across Linear & Silicone Families',
   },
   {
-    code: 'cUL / UL Listed',
+    code: 'UL / cUL Recognized · E490306',
     category: 'Product Compliance',
-    name: 'North American Safety Listing',
-    scope: 'Safety listing coverage for designated silicone neon flex and architectural strip configurations serving North American specification projects.',
-    referenceBasis: 'Listed UL / cUL Product Family Compliance in Excel & PPTX2',
+    name: 'UL 879 & CAN/CSA-C22.2 No. 207-15',
+    scope: 'UL Recognized Electric Sign Components (USR / CNR) covering LED Modules (MIBxx, MISxx, MPSxx), LED Neon, LED Strip, and MAC series tested to UL 879 and CAN/CSA-C22.2 No. 207-15.',
+    referenceBasis: 'UL LLC Certificate of Compliance E490306 · Report Ref. E490306-20170310 (Issued Dec 9, 2021)',
+    documents: [
+      {
+        label: 'Certificate E490306 (Main)',
+        image: R2.certUlMain,
+        alt: 'UL Certificate of Compliance E490306 issued to Kunshan LinkedLED Optoelectronics Co Ltd for UL 879 and CAN/CSA-C22.2 No. 207-15',
+      },
+      {
+        label: 'Addendum (Covered Models)',
+        image: R2.certUlAddendum,
+        alt: 'UL Certificate of Compliance E490306 Addendum listing USR/CNR LED Module models MIBxx, MISxx, MPSxx, LED Neon, LED Strip, and MAC',
+      },
+    ],
   },
 ]
 

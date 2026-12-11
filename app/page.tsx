@@ -7,6 +7,7 @@ import { HomeProductPreview } from '@/components/home-product-preview'
 import { FaqSectionClient } from '@/components/faq-section-client'
 import { RfqQuoteForm } from '@/components/rfq-quote-form'
 import { RevealSection } from '@/components/reveal-section'
+import { CertificateDocumentStrip } from '@/components/certificate-document-strip'
 import { CountUpMetric } from '@/components/CountUpMetric'
 import {
   CASES,
@@ -321,19 +322,26 @@ export default async function HomePage() {
                   className={cn(
                     'flex h-full flex-col rounded-xl border border-slate-200 bg-white p-4 shadow-sm transition-colors hover:border-emerald-500/40',
                     idx === CERTIFICATIONS.length - 1 && CERTIFICATIONS.length % 2 === 1 && 'sm:col-span-2',
+                    cert.documents?.length && 'gap-4 sm:flex-row sm:items-center sm:justify-between border-emerald-200/80',
                   )}
                 >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-emerald-700">
-                      <ShieldCheck className="size-4 shrink-0" aria-hidden="true" />
-                      {cert.code}
-                    </span>
-                    <span className="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">
-                      {cert.category}
-                    </span>
+                  <div className="flex flex-1 flex-col">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-emerald-700">
+                        <ShieldCheck className="size-4 shrink-0" aria-hidden="true" />
+                        {cert.code}
+                      </span>
+                      <span className="rounded border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-[10px] text-slate-600">
+                        {cert.category}
+                      </span>
+                    </div>
+                    <h3 className="mt-2 text-sm font-semibold text-slate-900">{cert.name}</h3>
+                    <p className="mt-1.5 flex-1 text-xs leading-relaxed text-slate-600">{cert.scope}</p>
+                    {cert.documents?.length ? (
+                      <p className="mt-3 font-mono text-[11px] text-slate-500">{cert.referenceBasis}</p>
+                    ) : null}
                   </div>
-                  <h3 className="mt-2 text-sm font-semibold text-slate-900">{cert.name}</h3>
-                  <p className="mt-1.5 flex-1 text-xs leading-relaxed text-slate-600">{cert.scope}</p>
+                  {cert.documents?.length ? <CertificateDocumentStrip documents={cert.documents} compact /> : null}
                 </div>
               ))}
             </div>

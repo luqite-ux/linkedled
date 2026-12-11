@@ -4,6 +4,7 @@ import { ArrowRight, ShieldCheck } from 'lucide-react'
 import { CERTIFICATIONS, COMPANY, FACILITY_ITEMS, KPI_METRICS } from '@/lib/site-data'
 import { RevealSection } from '@/components/reveal-section'
 import { CountUpMetric } from '@/components/CountUpMetric'
+import { CertificateDocumentStrip } from '@/components/certificate-document-strip'
 import { getSiteContent, siteContentMetadata } from '@/lib/site-content/site-content'
 
 export const revalidate = 600
@@ -88,24 +89,37 @@ export default async function AboutPage() {
           </p>
 
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {CERTIFICATIONS.map((cert) => (
-              <div key={cert.code} className="flex h-full flex-col rounded-xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-emerald-700">
-                    <ShieldCheck className="size-4" aria-hidden="true" />
-                    {cert.code}
-                  </span>
-                  <span className="rounded border border-slate-200 bg-white px-2 py-0.5 font-mono text-[10px] text-slate-600">
-                    {cert.category}
-                  </span>
+            {CERTIFICATIONS.map((cert) => {
+              const hasDocs = Boolean(cert.documents?.length)
+              return (
+                <div
+                  key={cert.code}
+                  className={
+                    hasDocs
+                      ? 'flex h-full flex-col gap-6 rounded-xl border border-emerald-200/80 bg-slate-50/70 p-5 shadow-sm sm:col-span-2 lg:col-span-3 lg:flex-row lg:items-center lg:justify-between'
+                      : 'flex h-full flex-col rounded-xl border border-slate-200 bg-slate-50/70 p-5 shadow-sm'
+                  }
+                >
+                  <div className="flex flex-1 flex-col">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center gap-1.5 font-mono text-xs font-semibold text-emerald-700">
+                        <ShieldCheck className="size-4" aria-hidden="true" />
+                        {cert.code}
+                      </span>
+                      <span className="rounded border border-slate-200 bg-white px-2 py-0.5 font-mono text-[10px] text-slate-600">
+                        {cert.category}
+                      </span>
+                    </div>
+                    <h3 className="mt-2.5 text-base font-semibold text-slate-900">{cert.name}</h3>
+                    <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600">{cert.scope}</p>
+                    <p className="mt-4 border-t border-slate-200 pt-3 font-mono text-[11px] text-slate-500">
+                      {cert.referenceBasis}
+                    </p>
+                  </div>
+                  {cert.documents?.length ? <CertificateDocumentStrip documents={cert.documents} /> : null}
                 </div>
-                <h3 className="mt-2.5 text-base font-semibold text-slate-900">{cert.name}</h3>
-                <p className="mt-2 flex-1 text-xs leading-relaxed text-slate-600">{cert.scope}</p>
-                <p className="mt-4 border-t border-slate-200 pt-3 font-mono text-[11px] text-slate-500">
-                  {cert.referenceBasis}
-                </p>
-              </div>
-            ))}
+              )
+            })}
           </div>
 
           <div className="mt-12 flex flex-wrap gap-4">

@@ -19,6 +19,7 @@ export const R2 = {
   glassP06: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p06.jpg',
   glassP08: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p08.jpg',
   glassP10: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p10.jpg',
+  glassP10Lit: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p10-lit.jpg',
   glassP16: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p16.jpg',
   glassP16Day: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p16-day.jpg',
   glassP25: 'https://pub-c7a22068052144a5805830c30d280128.r2.dev/site-assets/linkedled/assets/glass/glass-p25.jpg',
@@ -211,7 +212,7 @@ export const CASES: CaseProject[] = [
     category: 'Smart Optoelectronic Glass',
     pitchSpec: 'P10 · 10 mm Pixel Pitch',
     transmittance: '93% Transparency',
-    image: R2.glassP08,
+    image: R2.glassP10Lit,
     summary: 'High-density P10 pixel glass delivering crisp commercial graphics at medium viewing distances while maintaining 93% daylight openness.',
     engineeringNotes: [
       'SMD2121 / SMD1515 RGB encapsulated pixels',

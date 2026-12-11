@@ -23,7 +23,7 @@ const ARCH_GALLERY = [
   { label: 'P4 Fine-Pitch Indoor Partition', pitch: '85% Clarity', src: R2.glassP04 },
   { label: 'P6 Commercial Display Glazing', pitch: '89% Clarity', src: R2.glassP06 },
   { label: 'P8 Flagship Interior Media Wall', pitch: '90% Clarity', src: R2.glassP08 },
-  { label: 'P10 Atrium Media Curtain Glass', pitch: '93% Clarity', src: R2.glassP10 },
+  { label: 'P10 Atrium Media Curtain Glass', pitch: '93% Clarity', src: R2.glassP10Lit },
   { label: 'P16 Architectural Pavilion Day View', pitch: '95% Clarity', src: R2.glassP16Day },
   { label: 'P25 Large-Span Building Facade', pitch: '98% Clarity', src: R2.glassP25 },
   { label: 'P30 Transparent Skybridge Span', pitch: '98%+ Clarity', src: R2.glassP30 },
